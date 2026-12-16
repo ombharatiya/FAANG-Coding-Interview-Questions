@@ -23,15 +23,17 @@
 
 - **✨ Curated by Industry Expert**: Selected by a former Google and Amazon engineer based on real interview experience
 - **🎯 Maximum Coverage**: Covers all major algorithmic patterns and data structures
-- **⚡ Efficient Preparation**: Focus on quality over quantity - 150 problems vs. 4,000+ on LeetCode (4,100 as of November 2026)
+- **⚡ Efficient Preparation**: Focus on quality over quantity - 150 problems vs. 4,000+ on LeetCode (4,143 as of December 2026)
 - **📈 Proven Success**: Used by thousands to land offers at top tech companies
 - **🎥 Video Solutions**: Comprehensive video explanations available for every problem
 
-### October 2026 note: how NeetCode 150 fits 2026 prep
+<a name="october-2026-note-how-neetcode-150-fits-2026-prep"></a>
 
-- Still the right first pass. Checked October 2026: all 150 problems are live on LeetCode and every difficulty label below matches LeetCode's current rating.
+### December 2026 note: how NeetCode 150 fits 2026 prep
+
+- Still the right first pass. Checked December 2026: all 150 problems are live on LeetCode and every difficulty label below matches LeetCode's current rating.
 - Seven problems are LeetCode Premium: Encode and Decode Strings, Walls and Gates, Number of Connected Components in an Undirected Graph, Graph Valid Tree, Alien Dictionary, Meeting Rooms, Meeting Rooms II. [NeetCode.io](https://neetcode.io/practice?tab=neetcode150) hosts its own free version of each.
-- AI-assisted rounds exist but have not replaced pattern rounds. Meta announced in July 2025 that it is testing a coding interview in which the candidate works with an AI assistant. Prepare for it as an extra format (debug and extend an unfamiliar codebase, explain every change), not as a reason to skip the problems here.
+- AI-assisted rounds are now common (Meta, Google, LinkedIn, Stripe, DoorDash and others), but they sit next to pattern rounds rather than replacing them. Treat them as an extra format to practice, not as a reason to skip the problems here: candidates who pass them say you need to be able to solve the problem yourself first. The [AI-round preparation guide](./FAANG-Recent-Questions.md#how-to-prepare-for-ai-assisted-interview-rounds-2026-guide) covers the formats.
 - Less than four weeks before a loop: do the Easy and Medium rows in your three weakest categories, then move to [Latest company questions](./FAANG-Recent-Questions.md). Finished all 150 with time to spare: NeetCode 250, on the same practice page, adds 100 more in the same category order.
 
 ## Problem Categories and Distribution
@@ -57,7 +59,7 @@
 | **Math & Geometry** | 8 | 2 Easy, 6 Medium | Number Theory, Computational Geometry |
 | **Bit Manipulation** | 7 | 5 Easy, 2 Medium | Bitwise Operations, XOR Tricks |
 
-Totals: 28 Easy, 101 Medium, 21 Hard (LeetCode difficulty ratings checked October 2026).
+Totals: 28 Easy, 101 Medium, 21 Hard (LeetCode difficulty ratings checked December 2026).
 
 ---
 
@@ -267,7 +269,9 @@ Totals: 28 Easy, 101 Medium, 21 Hard (LeetCode difficulty ratings checked Octobe
 | 128 | [Partition Labels](https://leetcode.com/problems/partition-labels/) | Medium | Greedy | Amazon, Google |
 | 129 | [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) | Medium | Greedy | Google, Meta |
 
-### Intervals (5 Problems)
+<a name="intervals-5-problems"></a>
+
+### Intervals (6 Problems)
 
 | No. | Problem | Difficulty | Pattern | Company Tags |
 |-----|---------|------------|---------|--------------|

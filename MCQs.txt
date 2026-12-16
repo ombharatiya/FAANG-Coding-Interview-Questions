@@ -174,7 +174,7 @@ D) i-c, ii-a, iii-b
 C) Circular waits
 B) Disk scheduling
 A) Seek time
-A) SCAN
+B) C-SCAN
 B) SSTF
 A) Multithreading
 B) i-True, ii-True
@@ -322,7 +322,7 @@ C) Session Layer
 A) Telnet
 A) Physical layer
 D) Mesh
-B) Baud
+C) Bits per second
 B) Half-duplex
 A) Attenuation
 A) FTP
@@ -467,7 +467,7 @@ C) Having
 B) is a standard …... accessible parts.
 C) Structured query language
 B) Information
-B) SQL server service manager
+A) SQL server Profile
 A) record
 B) Operational database
 C) Multiple databases

@@ -54,7 +54,7 @@ LeetCode runs Python 3.14 as of October 2026 and preinstalls `sortedcontainers`,
 | ---- | --------- | ---- |
 | Counting | `collections.Counter` | `most_common(k)` solves top-K questions directly |
 | Queue or deque | `collections.deque` | O(1) `popleft()`. A plain list is O(n) |
-| Heap | `heapq` | Min-heap only. Push `-x` for a max-heap |
+| Heap | `heapq` | Min-heap by default. Push `-x` for a max-heap, or use `heapq.heappush_max` and `heappop_max` on Python 3.14+ |
 | Sorted insert | `bisect` | `bisect_left` finds the slot in O(log n). `insort` still shifts the list, so each insert is O(n) |
 | Default values | `collections.defaultdict` | Avoids `KeyError` in graph adjacency lists |
 | Grouping | `itertools.groupby` | Input must already be sorted by the key |
