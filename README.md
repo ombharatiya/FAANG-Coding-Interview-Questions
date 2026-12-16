@@ -40,6 +40,7 @@
 - [Complete ML Interview Preparation Guide](./ML_INTERVIEW_PREP.md)
 - [LLM and Generative AI Interview Questions](./ML_INTERVIEW_PREP.md#llm-and-generative-ai-interview-questions)
 - [Guide to Building AI Agents](./AGENT_BUILDING_GUIDE.md)
+- [AI Evals: How to Test LLMs, RAG and Agents](https://www.aievals.co), a separate site by the maintainer of this repo (most chapters need a free account)
 
 **Programming Resources**
 - [Python Resources](./PythonResources.md)
