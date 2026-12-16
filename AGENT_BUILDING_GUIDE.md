@@ -4,7 +4,7 @@
 
 A comprehensive guide to building effective AI agents.
 
-Last reviewed October 2026. Code samples target LangChain 1.4 and LangGraph 1.2 (September 2026 releases) and the MCP specification dated 2026-07-28.
+Last reviewed December 2026. The LangChain samples were run against LangChain 1.7 and LangGraph 1.3 (December 2026 releases, Python 3.11 or newer). MCP sections follow the specification dated 2026-07-28. Preparing for an interview rather than building? See the [AI-round preparation guide](./FAANG-Recent-Questions.md#how-to-prepare-for-ai-assisted-interview-rounds-2026-guide).
 
 ## Table of Contents
 
@@ -35,7 +35,9 @@ An AI agent is an autonomous or semi-autonomous software system that perceives i
 6. **Reasoning**: Following logical thought processes to make decisions
 7. **Learning**: Improving performance over time through feedback
 
-### Evolution of AI Agents (2020-2025)
+<a name="evolution-of-ai-agents-2020-2025"></a>
+
+### Evolution of AI Agents (2020-2026)
 
 | Year | Key Milestones |
 |------|----------------|
@@ -45,7 +47,7 @@ An AI agent is an autonomous or semi-autonomous software system that perceives i
 | 2023 | Function-calling capabilities, multi-agent systems emerge |
 | 2024 | Reasoning models with built-in chain of thought, first computer-use agents, Model Context Protocol (MCP) published in November |
 | 2025 | MCP adopted by Claude, ChatGPT, VS Code and Cursor; LangChain 1.0 on LangGraph; vendor agent SDKs (OpenAI Agents SDK, Google ADK, Claude Agent SDK, Microsoft Agent Framework); open-weight reasoning models (gpt-oss, Qwen3, DeepSeek) |
-| 2026 | 1M-token context windows standard on frontier models, effort and adaptive-thinking controls, MCP 2026-07-28 spec with Tasks, Apps and Skills extensions, hosted agent runtimes (Managed Agents, Foundry Hosted Agents, ADK 2.0) |
+| 2026 | 1M-token context windows on most frontier models, effort and adaptive-thinking controls, MCP 2026-07-28 spec with Tasks, Apps and Skills extensions, hosted agent runtimes (Managed Agents, Foundry Hosted Agents, ADK 2.0) |
 
 ## Key Components of an AI Agent
 
@@ -55,13 +57,15 @@ The foundation of modern AI agents is a powerful language model that enables und
 
 | Model Type | Advantages | Disadvantages | Best For |
 |------------|------------|---------------|----------|
-| OpenAI GPT-6 family (gpt-6-astra, gpt-6-sol, gpt-6-luna) | Top-tier reasoning with selectable effort (low to max), large tool ecosystem | Closed weights, cost at high effort | Production agents on the OpenAI platform; gpt-6-luna for high-volume focused tasks |
-| Anthropic Claude (Opus 5.5, Sonnet 5.5, Haiku 4.5; Fable 5.1 for the hardest reasoning) | 1M-token context on Opus, Sonnet and Fable, adaptive thinking, strong long-horizon agentic coding | Closed weights, Haiku capped at 200K context | Long-running coding and knowledge-work agents, context-heavy workloads |
-| Google Gemini 3.x (3.8 Flash stable, 3.1 Pro preview) | Fast Flash tier built for long-horizon software engineering, native multimodal, Live voice variants | Closed weights, Pro tier still in preview | Google Cloud deployments, voice and multimodal agents |
-| Mistral Large 3 / Medium 3.5 | Large 3 ships open weights under Apache 2.0; Medium 3.5 tuned for agentic and coding work | Medium is commercial-only; smaller ecosystem than the three above | European data residency, self-hosted frontier-class open weights |
-| Llama 4 (Scout, Maverick) | Open weights, mixture-of-experts, up to 10M-token context on Scout | Llama community license (not OSI), no newer generation since April 2025 | Self-hosted agents, fine-tuned domain models |
-| DeepSeek V4 (V4-Pro, V4.1-Flash) and Qwen3 | Low API cost, Qwen3 open weights under Apache 2.0, strong reasoning for the price | Hosting region and data-handling review needed for many enterprises | Cost-sensitive agents, local or private deployments |
+| OpenAI GPT-6 family (`gpt-6.3-astra`, `gpt-6.2-sol`, `gpt-6-luna`) | Top-tier reasoning with selectable effort, large tool ecosystem | Closed weights, cost at high effort | Production agents on the OpenAI platform; Luna for high-volume focused tasks |
+| Anthropic Claude (Opus 5.5, Sonnet 5.5, Haiku 5.5; Fable 5.2 for the hardest reasoning) | 1M-token context on every current model, adaptive thinking, strong long-horizon agentic coding | Closed weights, cost at the top tiers | Long-running coding and knowledge-work agents, context-heavy workloads |
+| Google Gemini 4 (Carbon, Neon, Hydrogen) | Native multimodal input, a fast everyday tier (Hydrogen), Live variants for voice | Closed weights; model names changed several times in 2026, so pin the model code | Google Cloud deployments, voice and multimodal agents |
+| Mistral Large 4 and Small 4 | Open weights: Small 4 under Apache 2.0, Large 4 under Mistral's own license | Large 4 has about 1T parameters, so self-hosting it is a serious project; smaller ecosystem than the three above | European data residency, self-hosted open weights |
+| Meta Muse open weights (Muse Glimmer 30B, Muse Spark Open) and Llama 4 | Muse Glimmer is Apache 2.0 and small enough for one server; Llama 4 Scout takes up to 10M tokens | Muse Spark Open and Llama 4 use Meta's own licenses; no new Llama generation since April 2025 | Self-hosted agents, fine-tuned domain models |
+| DeepSeek V4 (V4-Pro, V4.1-Flash) and Qwen (3.8, 4) | Low API cost, DeepSeek V4 under MIT, Qwen3.8-27B and Qwen4-35B-A3B under Apache 2.0 | Hosting region and data-handling review needed for many enterprises | Cost-sensitive agents, local or private deployments |
 | OpenAI gpt-oss (120B, 20B) | Apache 2.0 open weights from OpenAI, 5.1B active parameters on the 120B model | Behind the closed GPT-6 tier on hard reasoning | Local and air-gapped agents that still want OpenAI-style tool calling |
+
+Model names checked against each vendor's documentation on December 16, 2026. They change every few weeks: confirm on the [OpenAI](https://developers.openai.com/api/docs/models), [Claude](https://platform.claude.com/docs/en/about-claude/models/overview) and [Gemini](https://ai.google.dev/gemini-api/docs/models) model pages before you pin one.
 
 ### 2. Memory Systems
 
@@ -143,14 +147,14 @@ Current specification: 2026-07-28. Optional extensions, negotiated at initializa
 
 | Framework | MCP support |
 |-----------|-------------|
-| LangChain 1.4+ | `pip install "langchain[mcp]"`, `MCPAdapter` returns tools for `create_agent` |
+| LangChain 1.4+ (beta module) | `pip install "langchain[mcp]"`, `MCPAdapter` returns tools for `create_agent` |
 | OpenAI Agents SDK | MCP servers as tool sources alongside function and hosted tools |
 | Google ADK | MCP tools plus the A2A protocol for agent-to-agent calls |
 | Claude Agent SDK | MCP servers configured per session, same mechanism as Claude Code |
 | Pydantic AI | Built-in MCP capability |
 | Haystack | Pipelines and agents exposed as MCP servers through Hayhooks |
 
-Example (LangChain 1.4, Python 3.10+):
+Example (LangChain 1.4 or newer, Python 3.11+):
 
 ```python
 # Requires: pip install "langchain[mcp]>=1.4.0" langchain-anthropic
@@ -198,15 +202,15 @@ print(asyncio.run(main()))
 
 | Framework | Company | License | Key Features | Best For |
 |-----------|---------|---------|--------------|----------|
-| LangChain / LangGraph (1.4 / 1.2) | LangChain | MIT | `create_agent` built on LangGraph, checkpointers for durable state, MCP via `langchain[mcp]`, widest integration catalog | General-purpose and stateful agents in Python or JS |
+| LangChain / LangGraph (1.7 / 1.3) | LangChain | MIT | `create_agent` built on LangGraph, middleware for tool search, model fallback and summarization, checkpointers for durable state, MCP via `langchain[mcp]` | General-purpose and stateful agents in Python or JS |
 | OpenAI Agents SDK | OpenAI | MIT | Agents, handoffs, guardrails, sessions, tracing, MCP; works with 100+ non-OpenAI models | Python or TypeScript agents that start on OpenAI models |
-| Google ADK 2.0 | Google | Apache 2.0 | Python, TypeScript, Go, Java and Kotlin; graph workflows; MCP and A2A; model-agnostic | Multi-agent systems, Gemini-first teams, Google Cloud deployment |
+| Google ADK 2.x | Google | Apache 2.0 | Python, TypeScript, Go, Java and Kotlin; graph workflows; MCP and A2A; model-agnostic | Multi-agent systems, Gemini-first teams, Google Cloud deployment |
 | Claude Agent SDK | Anthropic | Commercial terms | Claude Code's loop as a library: file and shell tools, subagents, hooks, permissions, sessions, MCP | Coding and operations agents running on Claude |
-| Microsoft Agent Framework 1.0 | Microsoft | MIT | Successor to Semantic Kernel and AutoGen; Python, .NET and Go; sequential, concurrent, handoff and group workflows | Enterprise and Azure AI Foundry workloads |
+| Microsoft Agent Framework 1.x | Microsoft | MIT | Successor to Semantic Kernel and AutoGen; Python, .NET and Go; sequential, concurrent, handoff and group workflows | Enterprise and Azure AI Foundry workloads |
 | CrewAI | CrewAI | MIT | Crews (role-based teams) and Flows (event-driven control); standalone, no LangChain dependency | Role-based multi-agent teams |
 | LlamaIndex | LlamaIndex | MIT | FunctionAgent, AgentWorkflow, deep retrieval and indexing stack | Knowledge-intensive, RAG-heavy agents |
 | Pydantic AI | Pydantic | MIT | Type-checked tools and outputs, provider swapped with a string, MCP | Python teams that want typed contracts around model calls |
-| Haystack 2.x | deepset | Apache 2.0 | Pipelines plus Agent component, Hayhooks serves agents as REST or MCP | Search and retrieval products |
+| Haystack 3.x | deepset | Apache 2.0 | Pipelines plus Agent component, Hayhooks serves agents as REST or MCP | Search and retrieval products |
 | smolagents | Hugging Face | Apache 2.0 | CodeAgent writes Python as its actions, about 1,000 lines of core code, any model via LiteLLM | Small, inspectable agents on open models |
 | Vercel AI SDK | Vercel | Apache 2.0 | TypeScript, ToolLoopAgent, streaming UI hooks, MCP tools | Web applications with agent features |
 
@@ -242,12 +246,12 @@ Prepare your development environment:
 # Create a new project
 mkdir my-ai-agent && cd my-ai-agent
 
-# Set up a virtual environment
-python -m venv venv
+# Set up a virtual environment (Python 3.11 or newer)
+python3 -m venv venv
 source venv/bin/activate  # On Windows: venv\Scripts\activate
 
 # Install necessary packages
-pip install langchain openai pinecone-client python-dotenv
+pip install langchain langchain-openai python-dotenv streamlit
 
 # Create environment file for API keys
 touch .env
@@ -256,93 +260,81 @@ touch .env
 Example `.env` file:
 ```
 OPENAI_API_KEY=sk-...
-ANTHROPIC_API_KEY=sk-ant-...   # only if you use anthropic:* model strings
-PINECONE_API_KEY=...
+ANTHROPIC_API_KEY=sk-ant-...   # only if you use anthropic:* model strings (pip install langchain-anthropic)
 ```
 
 ### 4. Implement Core Components
 
 #### Base Agent Setup (LangChain example):
 
-```python
-import os
-from dotenv import load_dotenv
-from langchain.agents import AgentExecutor, create_react_agent
-from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
-from langchain.tools import Tool
+`create_agent` runs the whole loop: call the model, run the tools it asks for, feed the results back, stop when there is nothing left to call. Older tutorials use `AgentExecutor`, `create_react_agent`, `langchain.memory` and `langchain.chains`. Those modules are gone in LangChain 1.x and the imports fail.
 
-# Load environment variables
+```python
+# agent.py
+from dotenv import load_dotenv
+from langchain.agents import create_agent
+from langchain.tools import tool
+from langgraph.checkpoint.memory import InMemorySaver
+
 load_dotenv()
 
-# Initialize the LLM
-llm = ChatOpenAI(model="gpt-4o", temperature=0.3)
 
-# Define agent tools
-tools = [
-    # Example search tool
-    Tool(
-        name="Search",
-        func=lambda q: "Search results for: " + q,
-        description="Useful for searching information on the internet"
-    ),
-    # Add more tools as needed
-]
+@tool
+def search_docs(query: str) -> str:
+    """Search the internal documentation and return the best matching passage."""
+    # Replace this stub with a real search client.
+    return f"Top result for: {query}"
 
-# Create agent prompt
-prompt = PromptTemplate.from_template("""
-You are a helpful AI assistant.
 
-{chat_history}
+agent = create_agent(
+    model="openai:gpt-6.2-sol",
+    tools=[search_docs],
+    system_prompt="You are a helpful assistant. Use your tools when you need facts you do not have.",
+    checkpointer=InMemorySaver(),  # short-term memory, one history per thread_id
+)
 
-When presented with a user query, analyze it and determine if you need to use any tools.
 
-{agent_scratchpad}
-"""
-
-# Create the agent
-agent = create_react_agent(llm, tools, prompt)
-
-# Create the agent executor
-agent_executor = AgentExecutor(agent=agent, tools=tools, verbose=True)
-
-# Run the agent
-def run_agent(query):
-    return agent_executor.invoke({"input": query, "chat_history": []})
+def run_agent(query: str, thread_id: str = "default") -> str:
+    result = agent.invoke(
+        {"messages": [{"role": "user", "content": query}]},
+        config={"configurable": {"thread_id": thread_id}},
+    )
+    return result["messages"][-1].content
 ```
 
 #### Adding Memory (LangChain example):
 
+There are two kinds. The checkpointer above keeps the history of one conversation. A store keeps facts that should survive into the next one.
+
 ```python
-from langchain.memory import ConversationBufferMemory
-from langchain.chains import ConversationChain
+from langchain.tools import tool
+from langgraph.store.memory import InMemoryStore
 
-# Initialize memory
-memory = ConversationBufferMemory()
+# Short-term: the same thread_id continues the conversation.
+#   run_agent("My name is Sam.", thread_id="chat-1")
+#   run_agent("What is my name?", thread_id="chat-1")   # knows the name
+#   run_agent("What is my name?", thread_id="chat-2")   # a new conversation, does not
 
-# Create conversation chain with memory
-conversation = ConversationChain(
-    llm=llm,
-    memory=memory,
-    verbose=True
-)
+# Long-term: give the agent tools that write to and read from a store.
+store = InMemoryStore()
+NAMESPACE = ("users", "user-42")
 
-# For more advanced vector-based memory:
-from langchain.vectorstores import Pinecone
-from langchain.embeddings import OpenAIEmbeddings
-import pinecone
 
-# Initialize Pinecone
-pinecone.init(
-    api_key=os.getenv("PINECONE_API_KEY"),
-    environment=os.getenv("PINECONE_ENVIRONMENT")
-)
+@tool
+def remember(key: str, value: str) -> str:
+    """Save a fact about the user for later conversations."""
+    store.put(NAMESPACE, key, {"value": value})
+    return "Saved."
 
-# Create vector store
-embeddings = OpenAIEmbeddings()
-index_name = "agent-memory"
-vectorstore = Pinecone.from_existing_index(index_name, embeddings)
+
+@tool
+def recall(key: str) -> str:
+    """Look up a fact that was saved in an earlier conversation."""
+    item = store.get(NAMESPACE, key)
+    return item.value["value"] if item else "Nothing saved under that key."
 ```
+
+Both in-memory classes lose everything on restart. In production, use a database-backed checkpointer and store, and add a vector index only when you need to search memories by meaning rather than by key.
 
 ### 5. Implement a Web Interface
 
@@ -350,6 +342,8 @@ For user interaction, create a simple web interface using Streamlit:
 
 ```python
 # app.py
+import uuid
+
 import streamlit as st
 from agent import run_agent
 
@@ -358,6 +352,7 @@ st.title("AI Agent Interface")
 # Initialize chat history
 if "messages" not in st.session_state:
     st.session_state.messages = []
+    st.session_state.thread_id = str(uuid.uuid4())  # one conversation per browser session
 
 # Display chat history
 for message in st.session_state.messages:
@@ -376,7 +371,7 @@ if prompt := st.chat_input("What can I help you with?"):
     # Generate response
     with st.chat_message("assistant"):
         with st.spinner("Thinking..."):
-            response = run_agent(prompt)
+            response = run_agent(prompt, st.session_state.thread_id)
             st.markdown(response)
     
     # Add assistant response to chat history
@@ -458,7 +453,7 @@ Example implementation (LangChain):
 # LangChain 1.x: no chain class is needed, call the chat model directly.
 from langchain.chat_models import init_chat_model
 
-llm = init_chat_model("openai:gpt-6-sol", temperature=0)
+llm = init_chat_model("openai:gpt-6.2-sol")
 
 PLANNER_PROMPT = """You are a planning agent. Given a complex task, break it down into a sequence of steps.
 
@@ -527,7 +522,7 @@ Example implementation (CrewAI):
 # llm accepts a model-name string or a crewai.LLM object.
 from crewai import Crew, Agent, Task
 
-llm = "gpt-6-sol"
+llm = "gpt-6.2-sol"
 
 # Define specialized agents
 researcher = Agent(
@@ -707,7 +702,7 @@ def monitored_agent_run(query):
         start_time = time.time()
         
         # Track API call
-        api_calls.labels(model="gpt-6-sol", endpoint="responses").inc()
+        api_calls.labels(model="gpt-6.2-sol", endpoint="responses").inc()
         
         # Run agent
         response = run_agent(query)
@@ -767,10 +762,17 @@ def monitored_agent_run(query):
 Example privacy implementation:
 
 ```python
+import hashlib
+import hmac
+import os
+import time
+
 from cryptography.fernet import Fernet
 
-# Generate encryption key
-key = Fernet.generate_key()
+# Load both secrets from a secrets manager in production. A key generated at startup
+# is lost on restart, and everything encrypted with it becomes unreadable.
+key = os.environ.get("DATA_KEY") or Fernet.generate_key()
+pseudonym_key = os.environ.get("PSEUDONYM_KEY", "dev-only").encode()
 cipher_suite = Fernet(key)
 
 # Encrypt sensitive data
@@ -781,7 +783,13 @@ def encrypt_data(data):
 def decrypt_data(encrypted_data):
     return cipher_suite.decrypt(encrypted_data.encode()).decode()
 
-# Anonymize user data
+# Replace an ID with a keyed hash. Python's built-in hash() is not suitable: it changes
+# between runs for strings and is not a security function.
+def pseudonymize(user_id):
+    return hmac.new(pseudonym_key, str(user_id).encode(), hashlib.sha256).hexdigest()
+
+# Remove direct identifiers. This is pseudonymization, not full anonymization:
+# the remaining fields can still identify someone in combination.
 def anonymize_user_data(user_data):
     # Remove direct identifiers
     anonymized = user_data.copy()
@@ -791,7 +799,7 @@ def anonymize_user_data(user_data):
     
     # Hash user ID
     if "user_id" in anonymized:
-        anonymized["user_id"] = hash(anonymized["user_id"])
+        anonymized["user_id"] = pseudonymize(anonymized["user_id"])
     
     return anonymized
 
@@ -799,9 +807,8 @@ def anonymize_user_data(user_data):
 def process_user_query(user_id, query):
     # Log anonymized interaction
     anonymized_log = {
-        "anonymized_user_id": hash(user_id),
+        "user": pseudonymize(user_id),
         "query_length": len(query),
-        "query_topic": classify_topic(query),
         "timestamp": time.time()
     }
     
@@ -819,7 +826,7 @@ def process_user_query(user_id, query):
 |------------|-------------|----------|
 | Self-Improvement | Agents that revise their own prompts, tools and skills from run outcomes | Skills and memory files are standard in 2026; closed-loop self-tuning is still research and limited production |
 | Meta-Learning | Agents that learn how to learn more effectively | Research systems in 2026; no commercial products yet |
-| Multimodal Integration | Text, image, audio and video in one agent loop | Image input is standard on every frontier model in 2026; live voice (Gemini Live, GPT-Realtime) is in production; video understanding is still preview-grade |
+| Multimodal Integration | Text, image, audio and video in one agent loop | Image input is standard on every frontier model in 2026; live voice (Gemini Live, GPT-Realtime) is in production; video input is arriving model by model |
 | Collective Intelligence | Many agents coordinating over open protocols (MCP for tools, A2A for agent-to-agent) | Multi-agent orchestration frameworks shipped in 2025; cross-vendor agent networks are early in 2026 |
 | Embodied Agents | Integration with robots and physical systems | Industry pilots in 2026; consumer products not expected before 2028 |
 
@@ -838,7 +845,7 @@ def process_user_query(user_id, query):
 | Year | Predicted Developments |
 |------|------------------------|
 | 2025 (observed) | MCP adopted by Claude, ChatGPT, VS Code and Cursor; every major lab shipped an agent SDK; AutoGen and Semantic Kernel folded into Microsoft Agent Framework; coding agents became the first mass-market agent category |
-| 2026 (observed so far) | 1M-token context windows and effort controls on frontier models; MCP 2026-07-28 with Tasks, Apps and Skills extensions; hosted agent runtimes from Anthropic, Microsoft and Google; A2A for agent-to-agent calls |
+| 2026 (observed) | 1M-token context windows and effort controls on frontier models; MCP 2026-07-28 with Tasks, Apps and Skills extensions; hosted agent runtimes from Anthropic, OpenAI, Microsoft and Google; A2A for agent-to-agent calls; coding agents allowed or required in interviews at Meta, Stripe, DoorDash and others |
 | 2027 | Household agent hubs, enhanced sensory integration, collaborative swarms solving complex problems |
 | 2028 | General-purpose agents managing business operations, agent-to-agent economies, strong personalization |
 | 2030 | Agent operating systems, multimodal interaction by default, agents as the primary computing interface |
@@ -848,24 +855,25 @@ def process_user_query(user_id, query):
 ### 1. Books and Papers
 
 | Resource | Author/Publisher | Focus Area |
-|----------|------------------|------------|
-| "Building Autonomous AI Agents" | Harrison Chase (2024) | Practical agent development |
-| "Designing Agent-Based Systems" | Sasha Luccioni, Hugging Face (2024) | System architecture |
-| "Multi-Agent Systems: Theory and Applications" | MIT Press (2023) | Academic foundations |
-| "ReAct: Synergizing Reasoning and Acting in Language Models" | Yao et al. (2022) | Foundational agent technique |
-| "LLM Powered Autonomous Agents" | Lilian Weng (2023) | Survey of agent techniques |
-| "Language Models as Agent Models" | Jacob Andreas (2022) | Theoretical foundations |
+| -------- | ---------------- | ---------- |
+| [Building Effective Agents](https://www.anthropic.com/engineering/building-effective-agents) | Anthropic (2024) | When to use a workflow instead of an agent, and the five common patterns. Read this first |
+| [LLM Powered Autonomous Agents](https://lilianweng.github.io/posts/2023-06-23-agent/) | Lilian Weng (2023) | Survey of planning, memory and tool use |
+| [ReAct: Synergizing Reasoning and Acting in Language Models](https://arxiv.org/abs/2210.03629) | Yao et al. (2022) | Foundational agent technique |
+| [Language Models as Agent Models](https://arxiv.org/abs/2212.01681) | Jacob Andreas (2022) | Theoretical foundations |
+| [AI Agents in Action](https://www.manning.com/books/ai-agents-in-action) | Micheal Lanham, Manning (2025) | Hands-on agent building |
+| [An Introduction to MultiAgent Systems](https://www.cs.ox.ac.uk/people/michael.wooldridge/pubs/imas/IMAS2e.html) | Michael Wooldridge, Wiley (2nd edition, 2009) | Academic foundations from before LLMs: coordination, negotiation, game theory |
 
 ### 2. Online Courses and Tutorials
 
 | Resource | Provider | Level |
-|----------|----------|-------|
-| "Building AI Agents with LLMs" | DeepLearning.AI | Beginner to Intermediate |
-| "Advanced LLM Agent Engineering" | Stanford Online | Intermediate to Advanced |
-| "AI Agent Development Specialization" | Hugging Face | All Levels |
-| "Multi-Agent Systems Programming" | MIT OpenCourseWare | Advanced |
-| "LangChain for LLM Application Development" | Harrison Chase, LangChain | Beginner to Intermediate |
-| "Autonomous AI Systems" | Berkeley AI Research | Advanced |
+| -------- | -------- | ----- |
+| [AI Agents Course](https://huggingface.co/learn/agents-course/unit0/introduction) | Hugging Face (free) | Beginner to Intermediate |
+| [Agentic AI](https://www.deeplearning.ai/courses/agentic-ai/) | DeepLearning.AI | Intermediate |
+| [AI Agents in LangGraph](https://www.deeplearning.ai/short-courses/ai-agents-in-langgraph/) | DeepLearning.AI | Intermediate |
+| [MCP: Build Rich-Context AI Apps with Anthropic](https://www.deeplearning.ai/short-courses/mcp-build-rich-context-ai-apps-with-anthropic/) | DeepLearning.AI | Intermediate |
+| [Introduction to LangGraph](https://academy.langchain.com/courses/intro-to-langgraph) | LangChain Academy (free) | Beginner to Intermediate |
+| [Large Language Model Agents](https://llmagents-learning.org/f24) | UC Berkeley lecture series (free) | Advanced |
+| [Agentic AI (CS294/194-196)](https://rdi.berkeley.edu/agentic-ai/f25) | UC Berkeley (free) | Advanced |
 
 ### 3. Tools and Frameworks
 
@@ -884,13 +892,10 @@ def process_user_query(user_id, query):
 ### 4. Communities and Forums
 
 | Community | Platform | Focus |
-|-----------|----------|-------|
-| AI Agent Builders | Discord | Practical implementation discussions |
-| r/LangChain | Reddit | LangChain-specific development |
-| HuggingFace Forums | Web | Model and agent implementation |
-| AI Agents & Autonomous Systems | LinkedIn Group | Professional networking and discussion |
-| LLM Engineering Community | Discord | LLM application development |
-| AGI Innovations | Discord | Cutting-edge agent research |
+| --------- | -------- | ----- |
+| [LangChain Forum](https://forum.langchain.com/) | Web | LangChain and LangGraph questions |
+| [r/LangChain](https://www.reddit.com/r/LangChain/) | Reddit | LangChain-specific development |
+| [Hugging Face Forums](https://discuss.huggingface.co/) | Web | Model and agent implementation |
 
 ---
 
@@ -929,4 +934,4 @@ This guide is maintained by the community. If you have suggestions, corrections,
 
 ## License
 
-This guide is released under the MIT License. See the LICENSE file for details.
+This guide is part of this repository and is released under GPL-3.0. See the [LICENSE](LICENSE) file for details.

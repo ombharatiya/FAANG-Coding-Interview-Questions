@@ -54,7 +54,7 @@ The original author curated this list based on:
 | **Heap** | 3 | 1 Medium, 2 Hard | 0 |
 | **Total** | 75 unique | 19 Easy, 49 Medium, 7 Hard | 6 |
 
-Counts and difficulty labels were checked against LeetCode on October 1, 2026. The tables below have 76 rows because Merge k Sorted Lists is listed under both Linked List and Heap.
+Counts and difficulty labels were checked against LeetCode on December 16, 2026. The tables below have 76 rows because Merge k Sorted Lists is listed under both Linked List and Heap.
 
 ---
 
@@ -85,7 +85,9 @@ Counts and difficulty labels were checked against LeetCode on October 1, 2026. T
 | 14 | [Missing Number](https://leetcode.com/problems/missing-number/) | Easy | XOR/Math | All FAANG | Multiple approaches |
 | 15 | [Reverse Bits](https://leetcode.com/problems/reverse-bits/) | Easy | Bit Manipulation | Apple, Amazon | Bit reversal |
 
-### Dynamic Programming (9 Problems)
+<a name="dynamic-programming-9-problems"></a>
+
+### Dynamic Programming (11 Problems)
 
 | No. | Problem | Difficulty | Pattern | Companies | Notes |
 |-----|---------|------------|---------|-----------|-------|
@@ -159,7 +161,9 @@ Counts and difficulty labels were checked against LeetCode on October 1, 2026. T
 | 58 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | Medium | Expand Centers | Amazon, Google | Count palindromes |
 | 59 | [Encode and Decode Strings](https://leetcode.com/problems/encode-and-decode-strings/) | Medium | String Encoding | Google, Meta | **Premium problem** |
 
-### Tree (13 Problems)
+<a name="tree-13-problems"></a>
+
+### Tree (14 Problems)
 
 | No. | Problem | Difficulty | Pattern | Companies | Notes |
 |-----|---------|------------|---------|-----------|-------|

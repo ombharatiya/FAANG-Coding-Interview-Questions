@@ -2,7 +2,7 @@
 
 <div align="center">
 
-  <p><strong>A curated collection of coding, system design, and ML interview questions from top tech companies.</strong><br/>Continuously updated with 2025-2026 interview questions across 44 companies: FAANG, frontier AI labs, and AI-first startups. Last updated November 2026.</p>
+  <p><strong>A curated collection of coding, system design, and ML interview questions from top tech companies.</strong><br/>Continuously updated with 2025-2026 interview questions across 54 companies: FAANG, frontier AI labs, and AI-first startups. Last updated December 2026.</p>
 
   <a href="https://github.com/ombharatiya/FAANG-Coding-Interview-Questions/stargazers">
     <img src="https://img.shields.io/github/stars/ombharatiya/FAANG-Coding-Interview-Questions?style=flat" alt="GitHub stars" />
@@ -31,7 +31,8 @@
 
 **Company-Specific Questions**
 - [Latest Interview Questions at FAANG/MAANG+ Companies](./FAANG-Recent-Questions.md)
-- [AI Labs & AI Companies Interview Questions](./AI-Companies-Interview-Questions.md): DeepMind, xAI, Mistral, Perplexity, Scale AI, Cohere, Cursor, Waymo and 12 more
+- [How to Prepare for AI-Assisted Interview Rounds (2026 Guide)](./FAANG-Recent-Questions.md#how-to-prepare-for-ai-assisted-interview-rounds-2026-guide)
+- [AI Labs & AI Companies Interview Questions](./AI-Companies-Interview-Questions.md): DeepMind, xAI, Mistral, Perplexity, Scale AI, Cohere, Cursor, Waymo and 15 more
 - [System Design Interview Guide](./SYSTEM_DESIGN_INTERVIEW.md)
 
 **AI & Machine Learning**
@@ -50,11 +51,14 @@
 
 The interview format shifted more this past year than in the previous five. The headline: **AI-assisted rounds went mainstream**, and where AI is allowed the rubric moved to *verification*: test before you trust the output, and be able to explain it.
 
-- **Meta** rolled out an AI-enabled coding round (3-panel CoderPad), now reaching SWE and EM roles up through E7/M2. **Google** is piloting an AI-assisted code-comprehension round with Gemini, while simultaneously bringing back an in-person round to curb cheating. **LinkedIn** made its AI-enabled round standard. **DoorDash** publicly rebuilt its interviews around AI.
-- **OpenAI** added an agentic coding round in beta, the only *live* round where AI is allowed (the take-home also permits it for Applied AI roles). **Anthropic** runs a split policy (AI permitted on the take-home, banned in most live rounds, though some 2026 onsites now include a pull-request review round with Claude Code allowed) and has redesigned that take-home three times because Claude kept beating it. **Sierra** dropped algorithm interviews entirely.
-- **ByteDance** and **Palantir** explicitly ban AI use. **Apple** reports no AI round at all. **Amazon** is mixed: some 2026 OAs replace one coding question with a 60-minute AI-assisted repository-debugging task (VS Code-like environment, Spring Boot or MERN app, failing tests, built-in assistant), while other candidates in the same season still get two traditional questions.
-- **Work trials are the AI-startup norm**: Cursor runs paid 8-9 hour onsite projects; OpenAI's take-home is a paid (~$1,000) work trial.
+- **Meta** now expects you to use the assistant in its AI-Native Coding Interview, and runs design interviews in CoderPad with the same assistant. **Google's** code comprehension round with Gemini has spread beyond the first pilot teams, and AI fluency is a stated requirement for every software engineering job. **LinkedIn** made its AI round standard. **DoorDash** rebuilt its interviews around your own coding agent.
+- **Stripe** added an AI programming exercise to the onsite while keeping Integration and Bug Squash AI-free. **Amazon** puts a repository-debugging task with a built-in assistant into some online assessments. **Rippling** lets you choose, and grades you differently if you use AI. **Microsoft** depends on the team.
+- **OpenAI** lets some candidates pick an agentic coding round for the technical screen; its other coding rounds are AI-free. **Anthropic** bans AI unless told otherwise, allows it on the performance take-home, and has an onsite round where you review four pull requests with an assistant. **Sierra** dropped algorithm interviews entirely.
+- **In-person rounds are back.** **NVIDIA** requires an onsite interview before any offer, **Snowflake** holds one coding interview in person, and **Google** has at least one in-person round in many loops. **ByteDance** and **Palantir** ban AI. **Apple** has AI rounds only on a few teams, and **Uber** says AI is off unless your recruiter tells you otherwise.
+- **Work trials are common at AI startups**: OpenAI's take-home is a paid (~$1,000) work trial, and Cursor, now owned by SpaceX, built its loop around a paid onsite project.
 - **Netflix** introduced formal engineering levels (E1-E7). The same answer is now scored against your target level.
+
+**New: [how to prepare for AI-assisted rounds](./FAANG-Recent-Questions.md#how-to-prepare-for-ai-assisted-interview-rounds-2026-guide)**: the four formats, how each is graded, a 60-minute plan and a two-week practice plan.
 
 Full breakdown in [FAANG-Recent-Questions.md](./FAANG-Recent-Questions.md#the-single-biggest-change-in-2026-ai-assisted-rounds) and the [AI Labs guide](./AI-Companies-Interview-Questions.md#2026-ai-interview-trends).
 
@@ -87,13 +91,15 @@ Full breakdown in [FAANG-Recent-Questions.md](./FAANG-Recent-Questions.md#the-si
 | 21. | [Anduril](./FAANG-Recent-Questions.md#anduril) |
 | 22. | [Figma](./FAANG-Recent-Questions.md#figma) |
 | 23. | [Ramp](./FAANG-Recent-Questions.md#ramp) |
+| 24. | [Rippling](./FAANG-Recent-Questions.md#rippling) |
+| 25. | [Pinterest, Reddit, Roblox, Coinbase, Datadog, Robinhood, Snap, Instacart, Harvey](./FAANG-Recent-Questions.md#more-companies-questions-reported-october-to-december-2026) |
 
 **AI Labs & AI Companies**: [full guide](./AI-Companies-Interview-Questions.md)
 
 | SNo. | Company | Signature Round |
 | ---- | ------- | --------------- |
 | 1. | [Google DeepMind](./AI-Companies-Interview-Questions.md#google-deepmind) | 2-hour rapid-fire technical quiz (CS + math + stats + ML) |
-| 2. | [xAI](./AI-Companies-Interview-Questions.md#xai) | Proctored CodeSignal; concurrency-at-scale extensions |
+| 2. | [xAI (now SpaceXSI)](./AI-Companies-Interview-Questions.md#xai) | Proctored CodeSignal; concurrency-at-scale extensions |
 | 3. | [Mistral AI](./AI-Companies-Interview-Questions.md#mistral-ai) | LLM knowledge quiz; ML coding from scratch |
 | 4. | [Meta Superintelligence Labs](./AI-Companies-Interview-Questions.md#meta-superintelligence-labs) | AI-enabled coding round |
 | 5. | [Amazon AGI](./AI-Companies-Interview-Questions.md#amazon-agi) | Transformer debugging + Leadership Principles |
@@ -101,18 +107,19 @@ Full breakdown in [FAANG-Recent-Questions.md](./FAANG-Recent-Questions.md#the-si
 | 7. | [Scale AI](./AI-Companies-Interview-Questions.md#scale-ai) | Card-game OOP simulation; debugging round |
 | 8. | [Cohere](./AI-Companies-Interview-Questions.md#cohere) | Production infra code (Python/Go), no LeetCode tricks |
 | 9. | [Hugging Face](./AI-Companies-Interview-Questions.md#hugging-face) | Open-source take-home (Spaces demo) |
-| 10. | [Cursor (Anysphere)](./AI-Companies-Interview-Questions.md#cursor-anysphere) | Paid 8-9 hour onsite project on the real codebase |
-| 11. | [Together AI](./AI-Companies-Interview-Questions.md#together-ai) | CUDA kernel take-home |
-| 12. | [Groq](./AI-Companies-Interview-Questions.md#groq) | Compiler/LPU depth (NDA before first interview) |
-| 13. | [Cerebras](./AI-Companies-Interview-Questions.md#cerebras) | Two LC Mediums in 45 minutes |
-| 14. | [ElevenLabs](./AI-Companies-Interview-Questions.md#elevenlabs) | Product decomposition round |
-| 15. | [Waymo](./AI-Companies-Interview-Questions.md#waymo) | Modern C++; correctness over speed |
-| 16. | [Character.AI](./AI-Companies-Interview-Questions.md#characterai) | ML coding + real-time chat design |
-| 17. | [Sierra AI](./AI-Companies-Interview-Questions.md#sierra-ai) | Plan -> Build (2h with AI) -> Review; no algorithms |
-| 18. | [Glean](./AI-Companies-Interview-Questions.md#glean) | 2-hour on-the-spot build assignment |
-| 19. | [Runway](./AI-Companies-Interview-Questions.md#runway) | Craft deep-dive; GPU pipeline design |
-| 20. | [Snowflake](./AI-Companies-Interview-Questions.md#snowflake-aidata) | Data-processing twists; Cortex/AI platform design |
-| 21. | [Safe Superintelligence & Thinking Machines Lab](./AI-Companies-Interview-Questions.md#safe-superintelligence--thinking-machines-lab) | No verified question bank; network-driven hiring (what is known) |
+| 10. | [Cursor (Anysphere, owned by SpaceX)](./AI-Companies-Interview-Questions.md#cursor-anysphere) | Paid 8-9 hour onsite project on the real codebase |
+| 11. | [Cognition (Devin)](./AI-Companies-Interview-Questions.md#cognition-devin) | Build your own coding agent in 6 to 8 hours |
+| 12. | [Together AI](./AI-Companies-Interview-Questions.md#together-ai) | CUDA kernel take-home |
+| 13. | [Groq](./AI-Companies-Interview-Questions.md#groq) | Compiler/LPU depth (NDA before first interview) |
+| 14. | [Cerebras](./AI-Companies-Interview-Questions.md#cerebras) | Two LC Mediums in 45 minutes |
+| 15. | [ElevenLabs](./AI-Companies-Interview-Questions.md#elevenlabs) | Product decomposition round |
+| 16. | [Waymo](./AI-Companies-Interview-Questions.md#waymo) | Modern C++; correctness over speed |
+| 17. | [Character.AI](./AI-Companies-Interview-Questions.md#characterai) | Filed for bankruptcy in October 2026; historical notes only |
+| 18. | [Sierra AI](./AI-Companies-Interview-Questions.md#sierra-ai) | Plan -> Build (2h with AI) -> Review; no algorithms |
+| 19. | [Glean](./AI-Companies-Interview-Questions.md#glean) | 2-hour on-the-spot build assignment |
+| 20. | [Runway](./AI-Companies-Interview-Questions.md#runway) | Craft deep-dive; GPU pipeline design |
+| 21. | [Snowflake](./AI-Companies-Interview-Questions.md#snowflake-aidata) | Data-processing twists; one in-person coding interview, no AI |
+| 22. | [Safe Superintelligence & Thinking Machines Lab](./AI-Companies-Interview-Questions.md#safe-superintelligence--thinking-machines-lab) | No verified question bank; network-driven hiring (what is known) |
 
 ## Quick Start Guide
 
@@ -193,7 +200,7 @@ Sessions cover FAANG, AI lab and startup loops, including the AI-assisted rounds
 <details>
 <summary>View 45 Problems (2025-2026 Most Frequent)</summary>
 
-**2026 changes**: an AI-assisted "code comprehension" round is piloting, in which you debug and optimize an existing codebase with **Gemini available**; interviewers score AI fluency (prompting, output validation, debugging AI output). An **in-person round has been reinstated** to curb AI-assisted cheating. The Googleyness round is now part-technical. Roughly 19% of reported problems are Hard. Segment tree / BIT problems are a Google-distinctive category.
+**2026 changes**: an AI-assisted "code comprehension" round, still labeled a pilot but used more broadly since October, in which you debug and optimize an existing codebase with **Gemini available**; interviewers score AI fluency (prompting, output validation, debugging AI output). An **in-person round has been reinstated** to curb AI-assisted cheating. The Googleyness round is now part-technical. Roughly 19% of reported problems are Hard. Segment tree / BIT problems are a Google-distinctive category.
 
 | No. | Problem | Difficulty | Category |
 | --- | ------- | ---------- | -------- |
@@ -243,7 +250,7 @@ Sessions cover FAANG, AI lab and startup loops, including the AI-assisted rounds
 | 44 | [Range Sum Query - Mutable](https://leetcode.com/problems/range-sum-query-mutable) | Medium | Segment Tree / BIT |
 | 45 | [Best Meeting Point](https://leetcode.com/problems/best-meeting-point) | Hard | Math / Median |
 
-**Custom problems**: restaurant waitlist data structure; number of lakes on an island; root an undirected acyclic graph as a binary tree; top-K most talkative users from chat logs; network of teleporters; car rental booking overlap.
+**Custom problems**: restaurant waitlist data structure; number of lakes on an island; root an undirected acyclic graph as a binary tree; top-K most talkative users from chat logs; network of teleporters; car rental booking overlap. **Reported November and December 2026**: minimum hand movements on a piano; winning Mahjong hand; moving pieces past walls and around a circular board; consolidate employee shifts; swipe keyboard word matching; top K largest files through a two-call file API.
 
 </details>
 
@@ -252,7 +259,7 @@ Sessions cover FAANG, AI lab and startup loops, including the AI-assisted rounds
 <details>
 <summary>View 45 Problems (2025-2026 Most Frequent)</summary>
 
-**2026 changes**: The **AI-enabled coding round** is rolling out to all SWE roles, 60 min in a 3-panel CoderPad (file explorer, editor, AI chat; GPT-5, Claude Sonnet, Gemini, Llama 4 available; AI reads files but cannot edit). Three phases: fix a bug -> build a 120+ line feature -> optimize for larger datasets. Scored on problem solving, code quality, **verification**, and communication. For E4-E5 it randomly replaces one of the two coding rounds; at E6 it also replaces one of two, so a traditional CoderPad round normally remains. Behavioral weight increased, it can single-handedly downlevel E5 to E4. Candidates increasingly get *variants* of tagged problems.
+**2026 changes**: The **AI-enabled coding round**, now called the AI-Native Coding Interview: 60 min in a 3-panel CoderPad (file explorer, editor, AI chat with Claude, ChatGPT, Gemini or Meta's own models). Three phases: fix a bug -> build a 120+ line feature -> optimize for larger datasets. Scored on problem solving, code quality, **verification**, and communication. Through E6 it normally replaces one of the two onsite coding rounds, so a traditional round remains, but ask: some 2026 loops had two AI rounds. The behavioral round can downlevel E5 to E4 on its own. Candidates increasingly get *variants* of tagged problems.
 
 | No. | Problem | Difficulty | Category |
 | --- | ------- | ---------- | -------- |
@@ -370,7 +377,7 @@ Sessions cover FAANG, AI lab and startup loops, including the AI-assisted rounds
 <details>
 <summary>View 30 Problems (2025-2026 Most Frequent)</summary>
 
-**Still radically team-dependent. No unified loop**: some teams ask standard LC mediums, embedded/hardware teams ask C/C++ memory questions, services teams ask API design or debug-broken-code. **2026**: design-style coding questions are disproportionately common; loops for experienced hires run 8-9 rounds over several weeks. **No AI-assisted rounds reported**: human-only interviews graded on correctness, memory behavior, and boundary handling.
+**There is still no single loop, and teams differ widely**: some teams ask standard LC mediums, embedded/hardware teams ask C/C++ memory questions, services teams ask API design or debug-broken-code. **2026**: design-style coding questions are disproportionately common; loops for experienced hires run 8-9 rounds over several weeks. **AI rounds are rare and team-specific**: most interviews are human-only and graded on correctness, memory behavior, and boundary handling.
 
 | No. | Problem | Difficulty | Category |
 | --- | ------- | ---------- | -------- |
@@ -405,7 +412,7 @@ Sessions cover FAANG, AI lab and startup loops, including the AI-assisted rounds
 | 29 | [Minimum Unique Word Abbreviation](https://leetcode.com/problems/minimum-unique-word-abbreviation) | Hard | Backtracking / Bitmask |
 | 30 | [H-Index](https://leetcode.com/problems/h-index) | Medium | Sorting |
 
-**Custom problems**: memory-efficient ProRAW image decoder (<=1GB RAM); lock-free queue for watchOS sensor data; debug a PyTorch U-Net shape mismatch; Bag-of-Words similarity search; Library Management System OOP design.
+**Custom problems**: memory-efficient ProRAW image decoder (<=1GB RAM); lock-free queue for watchOS sensor data; debug a PyTorch U-Net shape mismatch; Bag-of-Words similarity search; Library Management System OOP design. **Reported October and November 2026**: thread-safe linked list; count the nodes in a chain by message passing; diagonal walk probability on a 3D grid.
 
 </details>
 
@@ -414,7 +421,7 @@ Sessions cover FAANG, AI lab and startup loops, including the AI-assisted rounds
 <details>
 <summary>View 22 Problems (2025-2026 Most Frequent)</summary>
 
-**Biggest 2026 change: formal engineering levels.** Netflix moved from a single "Senior Engineer" rung to an explicit multi-band ladder (~E1/L4-E7). The same coding answer is now scored against your target level, so an answer that passes at E4 can fail at E6 for being "too tactical." Loops are decentralized and team-owned; the hiring manager is involved from the first screen. Coding favors practical mediums re-skinned with Netflix domain (shows, playlists, watch history). The culture/Keeper Test round is mandatory in every loop.
+**Biggest 2026 change: formal engineering levels.** Netflix moved from a single "Senior Engineer" rung to an explicit multi-band ladder (~E1/L4-E7). The same coding answer is now scored against your target level, so an answer that passes at E4 can fail at E6 for being "too tactical". Loops are decentralized and team-owned; the hiring manager is involved from the first screen. Coding favors practical mediums re-skinned with Netflix domain (shows, playlists, watch history). The culture/Keeper Test round is mandatory in every loop.
 
 | No. | Problem | Difficulty | Category |
 | --- | ------- | ---------- | -------- |
@@ -441,7 +448,7 @@ Sessions cover FAANG, AI lab and startup loops, including the AI-assisted rounds
 | 21 | [Alien Dictionary](https://leetcode.com/problems/alien-dictionary) | Hard | Topological Sort |
 | 22 | [Parallel Courses](https://leetcode.com/problems/parallel-courses) | Medium | Topological Sort |
 
-**Custom problems**: TTL Cache with LRU eviction; Weighted Eviction Cache; Versioned Key-Value Store; Streaming Word Counter; group users by overlapping last-K watched movies; playlist add/remove/shuffle; rate limiter with graceful degradation when the limiter itself fails.
+**Custom problems**: TTL Cache with LRU eviction; Weighted Eviction Cache; Versioned Key-Value Store; Streaming Word Counter; group users by overlapping last-K watched movies; playlist add/remove/shuffle; rate limiter with graceful degradation when the limiter itself fails. **Reported October and November 2026**: weight-limited cache; auto-expiring cache; command log with undo filtered by tag; data model for an ads platform.
 
 </details>
 
@@ -496,7 +503,7 @@ Sessions cover FAANG, AI lab and startup loops, including the AI-assisted rounds
 <details>
 <summary>View 30 Problems (2025-2026 Most Frequent)</summary>
 
-**2026 changes**: The **AI-enabled coding round is now standard**: one of two coding rounds, on CoderPad with an AI chat panel (Claude/Opus tiers). The AI **cannot edit code**: you paste and verify. Graded on a **4-point scale where 3 passes**, relative to other candidates. **The follow-ups are the real bar**: after working code, questioning pivots to concurrency/thread safety, scaling, malformed input, and production readiness.
+**2026 changes**: The **AI-enabled coding round is now standard**: one of two coding rounds, on CoderPad with an AI chat panel (Claude/Opus tiers). In most reports the AI answers in chat and you paste and verify. Graded on a **4-point scale where 3 passes**, relative to other candidates. **The follow-ups are the real bar**: after working code, questioning pivots to concurrency/thread safety, scaling, malformed input, and production readiness.
 
 | No. | Problem | Difficulty | Category |
 | --- | ------- | ---------- | -------- |
@@ -531,7 +538,7 @@ Sessions cover FAANG, AI lab and startup loops, including the AI-assisted rounds
 | 29 | [Generate Random Point in a Circle](https://leetcode.com/problems/generate-random-point-in-a-circle) | Medium | Math / Randomized |
 | 30 | [Valid Perfect Square](https://leetcode.com/problems/valid-perfect-square) | Easy | Binary Search |
 
-**Custom problems**: structured data processing from scratch (parse JSON-like objects, AI-round staple); Merge Intervals reframed as a data-structure-choice design problem; LRU Cache with thread-safety and scaling follow-ups; merge two n-ary trees by key rules; count trips from vehicle logs.
+**Custom problems**: structured data processing from scratch (parse JSON-like objects, AI-round staple); Merge Intervals reframed as a data-structure-choice design problem; LRU Cache with thread-safety and scaling follow-ups; merge two n-ary trees by key rules; count trips from vehicle logs. **Reported October 2026**: nearest fire station for every home, with AI; pull request approval service design.
 
 </details>
 
@@ -540,9 +547,9 @@ Sessions cover FAANG, AI lab and startup loops, including the AI-assisted rounds
 <details>
 <summary>View Problems (2025-2026 -- Production-Oriented)</summary>
 
-OpenAI interviews focus on practical engineering over LeetCode puzzles. Problems are drawn from a bank of ~8 core challenges with progressive difficulty layers, and the bank churns. Python is strongly recommended.
+OpenAI interviews focus on practical engineering over LeetCode puzzles. Problems come from a rotating bank with progressive difficulty layers. Python is strongly recommended.
 
-**New in 2026**: (1) **Agentic coding round (beta)**: you get an existing codebase and must add features scoped "too large and complex to tackle by hand," so you're *expected* to drive an AI coding agent. This is the only *live* round where AI is permitted. Every other interview strictly prohibits it (the take-home is the one other carve-out, and only for Applied AI roles). (2) The 48-hour take-home is now a **paid work trial (~$1,000)** under NDA, graded like a senior engineer's PR review, **"missing test coverage" is the single most-cited rejection reason**. (3) Loop = 2 coding + 1 system design + behavioral + hiring manager, plus a 45-min project presentation round.
+**New in 2026**: (1) **Agentic coding round (beta)**: you get an existing codebase and must add features scoped "too large and complex to tackle by hand", so you're *expected* to drive an AI coding agent. It is the live format where AI is permitted, and since October some candidates can choose it for the technical screen. Traditional coding rounds prohibit AI (the take-home is the other carve-out, for Applied AI roles). (2) The 48-hour take-home is now a **paid work trial (~$1,000)** under NDA, graded like a senior engineer's PR review. **"Missing test coverage" is the single most-cited rejection reason**. (3) Loop = 2 coding + 1 system design + behavioral + hiring manager, plus a 45-min project presentation round.
 
 **Core Custom Problems (Most Frequently Reported)**
 
@@ -585,7 +592,7 @@ OpenAI interviews focus on practical engineering over LeetCode puzzles. Problems
 <details>
 <summary>View Interview Guide (2025-2026 -- Custom Problems + Concurrency Round)</summary>
 
-Anthropic uses a CodeSignal OA followed by a 4-6 hour onsite with 4-6 rounds. Python expected. Problems are drawn from a bank of ~6 core custom challenges with progressive difficulty layers, and **recruiters tell you which prompt family you'll get days beforehand**.
+Anthropic uses a CodeSignal OA followed by a 4-6 hour onsite with 4-6 rounds. Python expected. Problems are drawn from a small bank of custom challenges with progressive difficulty layers, and **recruiters tell you which prompt family you'll get days beforehand**.
 
 **Split AI policy**: AI tools are prohibited in most live interviews (candidates have been dropped for using them), but **explicitly permitted on the performance take-home**. Since mid-2026 some onsites include a round where you review four pull requests with Claude Code available, then improve one. Google/Stack Overflow are allowed in live coding.
 
@@ -719,7 +726,7 @@ Databricks has a unique **dedicated concurrency/multithreading round** (1 hour),
 | 29 | [Design Tic-Tac-Toe](https://leetcode.com/problems/design-tic-tac-toe) | Medium | Design (variable board + win condition) |
 | 30 | [Top K Frequent Words](https://leetcode.com/problems/top-k-frequent-words) | Medium | Heap (in a stream, memory-bounded) |
 
-**Custom problems**: **SnapshotSet / versioned iterator** (iterator reflects state at creation time, most-reported); **Lazy Array** (chained `map` + `indexOf`); Revenue System with referral chains; in-place delta encoding (+ "distribute with Spark"); replaying shell commands (`cp`/`ls`/`mv`/`!<index>`); SMS message splitting; lamps on a number line; multi-threaded logger; token-bucket rate limiter with burst probing.
+**Custom problems**: **SnapshotSet / versioned iterator** (iterator reflects state at creation time, most-reported); **Lazy Array** (chained `map` + `indexOf`); Revenue System with referral chains; in-place delta encoding (+ "distribute with Spark"); replaying shell commands (`cp`/`ls`/`mv`/`!<index>`); SMS message splitting; lamps on a number line; multi-threaded logger; token-bucket rate limiter with burst probing. **Reported October and November 2026**: optimal commute on a grid; durable log writer used by thousands of threads.
 
 </details>
 
@@ -730,7 +737,7 @@ Databricks has a unique **dedicated concurrency/multithreading round** (1 hour),
 
 Stripe does NOT use traditional LeetCode-style interviews. Problems model real engineering work -- payment processing, debugging, API integration. Code quality valued over algorithmic cleverness. Unique rounds: **Bug Squash** (debug a GitHub repo), **Integration** (build with Stripe API), **API Design** (REST resource modeling).
 
-**2026 changes**: The new-grad OA is now a **single 60-minute multi-part question on HackerRank**: "measuring true coding ability with one question." **Integration round rules clarified: web/docs search is allowed, but AI coding assistants are NOT permitted.** Bug Squash now focuses sharply on financial-logic bugs: race conditions, missing idempotency checks, non-atomic check-then-act, unvalidated refund logic (~5-7 bugs in ~200 lines).
+**2026 changes**: The new-grad OA is now a **single 60-minute multi-part question on HackerRank**: "measuring true coding ability with one question." **New since mid-2026: a separate AI programming exercise** on HackerRank with an embedded assistant, where interviewers ask why you trust code you did not write. The Integration round allows web and docs search but not AI assistants. Bug Squash now focuses sharply on financial-logic bugs: race conditions, missing idempotency checks, non-atomic check-then-act, unvalidated refund logic (~5-7 bugs in ~200 lines).
 
 **LeetCode-Mapped Practice Problems**
 
@@ -756,7 +763,7 @@ Stripe does NOT use traditional LeetCode-style interviews. Problems model real e
 | 18 | [Single-Threaded CPU](https://leetcode.com/problems/single-threaded-cpu) | Medium | Heap (notification scheduler analogue) |
 | 19 | [LFU Cache](https://leetcode.com/problems/lfu-cache) | Hard | Design (idempotency store analogue) |
 
-**Custom Problems**: **Accept-Language header parser** (parse q-values, sort by quality, the long-standing screen); **currency conversion string parsing** (`"USD:CAD:DHL:5,..."` -> multi-hop -> best rate over all paths); card range obfuscation; fraud detection stream (CHARGE/DISPUTE, per-MCC thresholds); subscription notification scheduler; CSV parse + validate with circular dependency detection; invoice reconciliation; request deduplication (idempotency); webhook handler debugging; payment retry with exponential backoff; shipping cost calculator.
+**Custom Problems**: **Accept-Language header parser** (parse q-values, sort by quality, the long-standing screen); **currency conversion string parsing** (`"USD:CAD:DHL:5,..."` -> multi-hop -> best rate over all paths); card range obfuscation; fraud detection stream (CHARGE/DISPUTE, per-MCC thresholds); subscription notification scheduler; CSV parse + validate with circular dependency detection; invoice reconciliation; request deduplication (idempotency); webhook handler debugging; payment retry with exponential backoff; shipping cost calculator. **Reported October to December 2026**: transaction rule parser (AI round); request replay and bike map (integration); incident monitor; RBAC role resolver; linked merchant matching; split tender payments; reliable LLM API call; deployment window scheduler.
 
 </details>
 
@@ -765,7 +772,7 @@ Stripe does NOT use traditional LeetCode-style interviews. Problems model real e
 <details>
 <summary>View 25 Problems (2025-2026 -- GPU/Performance Focus)</summary>
 
-NVIDIA interviews emphasize performance awareness (cache hierarchies, memory bandwidth, parallelization). After solving the baseline, expect: "How does this behave under memory pressure? How would you parallelize across 10,000 threads?" C++ essential for systems/GPU roles.
+NVIDIA requires an in-person interview at one of its offices before any offer, and unapproved AI tools disqualify you. Interviews emphasize performance awareness (cache hierarchies, memory bandwidth, parallelization). After solving the baseline, expect: "How does this behave under memory pressure? How would you parallelize across 10,000 threads?" C++ essential for systems/GPU roles.
 
 **2026 changes**: Loops are team-scoped with a **"build from scratch" preference: interviewers prefer you avoid built-in library functions**. Candidates report bespoke variants over tagged problems. Classic problems now get systems extensions: LRU Cache follow-ups ask you to make it thread-safe with a read-write lock (and justify RW lock vs mutex), or relate it to GPU memory caching. **AI-infra system design is the new senior bar**: batch inference APIs on GPU clusters, tensor+pipeline parallelism across H100s, TensorRT-LLM/vLLM tradeoffs.
 
@@ -810,7 +817,7 @@ NVIDIA interviews emphasize performance awareness (cache hierarchies, memory ban
 
 Uber interviews reflect the product domain -- routing, dispatch, surge pricing map to graph traversal, streaming aggregation, and sliding-window patterns. Code readability is explicitly evaluated.
 
-**2026 changes**: **Machine-coding / LLD rounds are the differentiator at senior levels**: coding is the primary gate while system-design quality decides leveling (L5a/L5b/Senior/Staff). Original non-LeetCode problems appear in "Hack2Hire" assessments. Questions cluster into four families: graphs/BFS-DFS, sliding window/two pointers, heaps/streaming, and cache/design, with domain-flavored twists (quadtrees for geo points, rate limiters, autocomplete).
+**2026 changes**: AI tools are off unless your recruiter says otherwise. **Machine-coding / LLD rounds are the differentiator at senior levels**: coding is the primary gate while system-design quality decides leveling (L5a/L5b/Senior/Staff). Original non-LeetCode problems appear in "Hack2Hire" assessments. Questions cluster into four families: graphs/BFS-DFS, sliding window/two pointers, heaps/streaming, and cache/design, with domain-flavored twists (quadtrees for geo points, rate limiters, autocomplete).
 
 | No. | Problem | Difficulty | Category |
 | --- | ------- | ---------- | -------- |
@@ -839,7 +846,7 @@ Uber interviews reflect the product domain -- routing, dispatch, surge pricing m
 | 23 | [Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree) | Hard | Tree Encoding |
 | 24 | [Design Search Autocomplete System](https://leetcode.com/problems/design-search-autocomplete-system) | Hard | Trie / Design (Uber Eats framing) |
 
-**Custom Problems**: thread-safe token-bucket rate limiter (machine coding); expiry counter (TTL-based driver sessions); geo heatmap builder (aggregate ride pings); driver-rider matching engine; surge pricing calculator; referral revenue tracker; deep equality of nested records; sort a string of clothing sizes ("XS < S < M"); earliest full connectivity timestamp; adaptive bitrate selector.
+**Custom Problems**: thread-safe token-bucket rate limiter (machine coding); expiry counter (TTL-based driver sessions); geo heatmap builder (aggregate ride pings); driver-rider matching engine; surge pricing calculator; referral revenue tracker; deep equality of nested records; sort a string of clothing sizes ("XS < S < M"); earliest full connectivity timestamp; adaptive bitrate selector. **Reported October to December 2026**: parking lot with spot compatibility rules; minimum of a convex function you can only call; distinct travelers per three-city sequence.
 
 </details>
 
@@ -927,7 +934,7 @@ Airbnb's most distinctive rule is **no pseudocode: your code must actually run a
 <details>
 <summary>View 17 Problems + AI-Assisted Interview Format (2025-2026)</summary>
 
-DoorDash **publicly rebuilt its engineering interviews around AI**. The new format is a 60-min AI-assisted working session in your own IDE, where free tiers of the common agent tools suffice and all agent features are allowed. You're graded on pragmatic tradeoffs, turning ambiguity into a plan, minimal-repro validation, and narrating reasoning. The policy is transitional: traditional algorithm rounds still ban AI, while the working session mandates it. Loop: **CodeCraft** (build a business module, extend as requirements arrive), **Debugging** (subtle bugs in an unfamiliar codebase), System Design, Behavioral.
+DoorDash **publicly rebuilt its engineering interviews around AI**. The new format is a 60-min AI-assisted working session in your own IDE, where free tiers of the common agent tools suffice and all agent features are allowed. You're graded on pragmatic tradeoffs, turning ambiguity into a plan, minimal-repro validation, and narrating reasoning. Traditional rounds still ban AI, while the working session ("AI Code Craft") requires a real coding agent and full screen share. Loop: **CodeCraft** (build a business module, extend as requirements arrive), **Debugging** (subtle bugs in an unfamiliar codebase), System Design, Behavioral.
 
 | No. | Problem | Difficulty | Category |
 | --- | ------- | ---------- | -------- |
@@ -949,7 +956,7 @@ DoorDash **publicly rebuilt its engineering interviews around AI**. The new form
 | 16 | [Jump Game](https://leetcode.com/problems/jump-game) | Medium | Greedy / DP |
 | 17 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix) | Easy | String |
 
-**Custom problems**: Nearest DashMart (multi-source BFS on a city grid); Dasher pay module with rule stacking (CodeCraft); support-ticket workflow automation engine (AI working session); debugging an unfamiliar codebase with planted bugs.
+**Custom problems**: Nearest DashMart (multi-source BFS on a city grid); Dasher pay module with rule stacking (CodeCraft); support-ticket workflow automation engine (AI working session); debugging an unfamiliar codebase with planted bugs. **Reported October to December 2026**: bootstrap API with partial failures; live Dasher tracking over server-sent events (AI round); order refund workflow engine (AI round); restaurant order system with failing tests.
 
 </details>
 
@@ -1020,7 +1027,7 @@ Flipkart's loop is built around a **machine coding round**: about 90 minutes to 
 
 ## About This Repository
 
-This repository covers **1,530+ problem listings across 44 companies** (384 unique LeetCode problems, plus 100+ company-specific custom problems that never appear on LeetCode), organized by company and topic, spanning FAANG/MAANG+, frontier AI labs (OpenAI, Anthropic, DeepMind, xAI, Mistral), and AI-first companies (Perplexity, Scale AI, Cursor, Cohere, Waymo, Sierra, Glean). Includes NeetCode 150, Blind 75, system design guides, and ML/AI interview resources.
+This repository covers **1,550+ problem listings across 54 companies** (398 unique LeetCode problems, plus 500+ company-specific custom problems that never appear on LeetCode), organized by company and topic, spanning FAANG/MAANG+, frontier AI labs (OpenAI, Anthropic, DeepMind, xAI, Mistral), and AI-first companies (Perplexity, Scale AI, Cursor, Cohere, Waymo, Sierra, Glean). Includes NeetCode 150, Blind 75, system design guides, and ML/AI interview resources.
 
 Every LeetCode link is validated against LeetCode's live problem list.
 

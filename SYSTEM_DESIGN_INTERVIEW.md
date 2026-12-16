@@ -74,7 +74,7 @@ These questions reflect the shift toward AI-native architectures in 2026 intervi
 
 ### System Design Prompts Reported in H2 2026
 
-Prompts with a named company, interview stage and month from July to September 2026. Three of the six are durable asynchronous job systems (schedulers, worker pools, long-running queries): that pattern now shows up more often than classic consumer products at AI-native companies.
+Prompts with a named company, interview stage and month, July to December 2026. Two patterns stand out: durable asynchronous work (schedulers, worker pools, long-running agent queries) and metering something other than requests, such as tokens, credits or ad impressions.
 
 | # | Problem | Company | Stage | When | Source |
 |---|---------|---------|-------|------|--------|
@@ -84,6 +84,18 @@ Prompts with a named company, interview stage and month from July to September 2
 | 4 | Design a Long-Running Query Service: durable async jobs, status and result polling, resource limits, clear retry, cancel and failure semantics | Perplexity | Onsite | Sep 2026 | [PracHub](https://prachub.com/interview-questions/design-a-long-running-query-service) |
 | 5 | Design a Visa-Style Card Payment Processing System: scope as the card network between banks or as a merchant-side payment service | Databricks | Onsite | Sep 2026 | [PracHub](https://prachub.com/interview-questions/design-a-visa-style-card-payment-processing-system) |
 | 6 | Design an Enterprise AI Research Agent: internal plus web retrieval, synthesis with citations, respects per-user permissions | Cohere | Onsite | Sep 2026 | [PracHub](https://prachub.com/interview-questions/design-an-enterprise-ai-research-agent-with-internal-and-web-retrieval-and-citations) |
+| 7 | Design a Rate Limiter for AI-Agent Billing Tokens: the limit applies to model tokens, and true usage is known only after the call | Google | Onsite | Oct 2026 | [DarkInterview](https://darkinterview.com/collections/google) |
+| 8 | Design Customer Service with a Virtual Agent and Human Escalation: carry the conversation across the handoff | Google | Onsite | Oct 2026 | [DarkInterview](https://darkinterview.com/collections/google) |
+| 9 | Design an Ad Click and Impression Aggregator: windowed counts, late and duplicate events | Meta | Phone and onsite | Nov 2026 | [DarkInterview](https://darkinterview.com/collections/meta) |
+| 10 | Design an Agent That Triages Issues for a Large Pipeline: tool access, evidence, escalation | Meta | Onsite | Nov 2026 | [DarkInterview](https://darkinterview.com/collections/meta) |
+| 11 | Design an Ads Frequency Cap System: per-user limits inside a time window, checked at serving latency | Netflix | Onsite | Nov 2026 | [DarkInterview](https://darkinterview.com/collections/netflix) |
+| 12 | Design a Role and Permission Check System where roles inherit through a graph | Apple | Onsite | Oct 2026 | [DarkInterview](https://darkinterview.com/collections/apple) |
+| 13 | Design a Ledger Service: append-only records of every money movement for merchants | Stripe | Phone and onsite | Nov 2026 | [DarkInterview](https://darkinterview.com/collections/stripe) |
+| 14 | Make Agentic Query Execution Durable: checkpoints, resumable streams, safe retries of tool calls | Perplexity | Onsite | Nov 2026 | [DarkInterview](https://darkinterview.com/collections/perplexity) |
+| 15 | Design an Agent Memory System: what is stored, when it is recalled, how it is corrected or deleted | Perplexity | Onsite | Nov 2026 | [DarkInterview](https://darkinterview.com/collections/perplexity) |
+| 16 | Design a Three-Day Charity Donation Drive: ten charities, an outside payment processor, no double charges | DoorDash | Phone and onsite | Dec 2026 | [DarkInterview](https://darkinterview.com/collections/doordash) |
+| 17 | Design a Distributed File System: directories, uploads and downloads, metadata vs data path | Databricks | Phone and onsite | Nov 2026 | [DarkInterview](https://darkinterview.com/collections/databricks) |
+| 18 | Design an LLM Gateway that prioritizes some products over others across several model providers | Harvey | Onsite | Dec 2026 | [DarkInterview](https://darkinterview.com/collections/harvey) |
 
 ### Emerging System Design Trends in 2025-2026
 
@@ -401,15 +413,15 @@ Implement an algorithm that can schedule optimal maintenance windows for a syste
 
 | Company | Question | Difficulty | Pattern |
 |---------|----------|------------|---------|
-| Google | Timed train schedule reachability: can you get from station A to B given trains as (from, to, departure, arrival)? (onsite, Oct 2026) | Medium | Graph / Earliest-Arrival BFS |
-| Meta | Maze solver with path printing, built and then optimised in the AI-enabled round (2026) | Medium-Hard | BFS / AI-Assisted Coding |
+| Google | Minimum hand movements to play a sequence of piano notes when one hand covers a fixed span (phone and onsite, Dec 2026) | Medium | Greedy |
+| Meta | Maze solver in an existing codebase: fix the rendering bug, implement the search, then optimize (AI-native round, Nov 2026) | Medium-Hard | BFS / AI-Assisted Coding |
 | Amazon | Fix planted bugs in an existing service with an embedded assistant, against visible and hidden tests (OA, 2026) | Medium | Debugging / AI-Assisted |
 | Microsoft | Build a CSV query engine that parses rows and supports filtered queries (Jan 2026) | Medium | Parsing / Design |
-| OpenAI | Fault-tolerant task queue where workers can crash or hang and no task may be lost, then retries, a dead-letter queue and dependencies (Oct 2026) | Hard | Concurrency / Design |
+| OpenAI | Board of rectangles with point queries, then undo, then replace (phone and onsite, Nov 2026) | Medium-Hard | Design / State |
 | Anthropic | Review four pull requests with Claude Code available, then improve one (onsite, Aug 2026) | Hard | AI-Assisted Code Review |
 | Apple | Time-to-live token manager with generate, renew while unexpired, and count_unexpired (tech screen, Sep 2026) | Medium | Hash Map / Design |
-| Netflix | TTL cache with LRU eviction (Jul 2026) | Medium-Hard | Design / Caching |
-| Uber | Thread-safe token-bucket rate limiter (machine coding, Senior+, Jun 2026) | Hard | Concurrency |
+| Netflix | Cache whose capacity is a total weight budget instead of an entry count (phone and onsite, Nov 2026) | Medium-Hard | Design / Caching |
+| Uber | Minimum of a strictly convex function you can only call, first on an integer interval, then on a 2D rectangle (phone screen, Oct 2026) | Medium-Hard | Ternary / Binary Search |
 
 Full per-company lists, with many more 2026 reports, are in [FAANG-Recent-Questions.md](./FAANG-Recent-Questions.md).
 
@@ -438,7 +450,8 @@ Full per-company lists, with many more 2026 reports, are in [FAANG-Recent-Questi
 - **AI/ML Algorithms**: Familiarity with fundamental ML algorithms and data structures.
 - **Distributed Systems Coding**: Problems involving distributed data structures and algorithms.
 - **Concurrency follow-ups**: Thread safety, locks and race conditions now follow ordinary problems at LinkedIn, Databricks, Anthropic and xAI.
-- **Reading and debugging unfamiliar code**: Debugging and AI-assisted rounds at Meta, Amazon, Stripe and DoorDash hand you an existing codebase rather than a blank editor.
+- **Reading and debugging unfamiliar code**: Debugging and AI-assisted rounds at Meta, Google, Amazon, Stripe and DoorDash hand you an existing codebase rather than a blank editor. The [AI-round preparation guide](./FAANG-Recent-Questions.md#how-to-prepare-for-ai-assisted-interview-rounds-2026-guide) covers each format.
+- **Designing with an assistant in the room**: Meta now runs design interviews in CoderPad with Mermaid and its built-in AI assistant. Practice drawing a design as a text diagram, and decide beforehand what you would delegate and what you would reason through yourself.
 
 By focusing on these patterns and topics, you'll be well-prepared for coding interviews at top tech companies in 2026.
 

@@ -1,6 +1,6 @@
 # FAANG / MAANG+ Most Recently Asked Coding Interview Questions
 
-> A comprehensive list of the most recently asked coding interview questions at top tech companies (2025-2026). Questions are organized by company and topic to help you prepare effectively. Last updated November 2026.
+> A comprehensive list of the most recently asked coding interview questions at top tech companies (2025-2026). Questions are organized by company and topic to help you prepare effectively. Last updated December 2026.
 >
 > **Looking for AI labs?** DeepMind, xAI, Mistral, Perplexity, Scale AI, Cohere, Cursor, Waymo, Sierra, Glean and more live in the companion [AI Labs & AI Companies guide](./AI-Companies-Interview-Questions.md).
 
@@ -8,28 +8,95 @@
 
 ## The Single Biggest Change in 2026: AI-Assisted Rounds
 
-The format shifted more in the last year than in the previous five. What changed, and where:
+The format shifted more in the last year than in the previous five. The table covers what each company allows, checked in December 2026. Links go to the company's own page or to the press report; everything else comes from candidate reports, so confirm with your recruiter.
 
 | Company | AI policy in interviews |
 | ------- | ----------------------- |
-| **Meta** | AI-enabled coding round rolling out to all SWE roles, 3-panel CoderPad, AI reads files but can't edit. For E6+ it *is* the coding round. |
-| **Google** | Piloting an AI-assisted "code comprehension" round with Gemini; simultaneously reinstated an in-person round to curb cheating. |
-| **LinkedIn** | AI-enabled round is now standard: one of two coding rounds, scored 1-4, where 3 passes. |
-| **DoorDash** | Publicly rebuilding interviews around AI: a 60-min AI-assisted working session in your own IDE. |
-| **OpenAI** | Agentic coding round in beta (drive an AI agent on a real codebase). The *only* round where AI is allowed. |
-| **Anthropic** | Prohibited in most live interviews, permitted on the performance take-home. Since mid-2026 some onsites include a round reviewing four pull requests with Claude Code allowed, and in October 2026 one engineering manager said he has dropped traditional coding interviews for his team. |
-| **Sierra** | Removed algorithm interviews entirely. Plan -> Build (2h with any AI) -> Review. |
-| **Microsoft** | Team-dependent (CoreAI/Copilot teams may allow GitHub Copilot). Ask your recruiter. |
-| **Tesla** | Googling allowed; LLM use at interviewer discretion. |
-| **Amazon** | AI-assisted repository debugging now appears in the SDE OA for some roles and regions (fix bugs in an existing app with an embedded assistant, visible and hidden tests). Live coding rounds still ban AI. |
-| **Apple** | AI-assisted coding round added to SWE full-time loops from late April 2026, tooling is the candidate's choice; reports describe it drifting into a design conversation about using AI agents for testing. |
-| **ByteDance, Palantir, Uber, Airbnb** | No AI-assisted round reported; ByteDance and Palantir explicitly ban AI use. |
+| **Meta** | Using the assistant is expected in the AI-Native Coding Interview: CoderPad with Claude, ChatGPT, Gemini or Meta's own models, and no outside tools. [Meta's hiring page](https://www.metacareers.com/hiring-process/) says design interviews run in CoderPad with Mermaid and the same assistant. Through E6 the round usually replaces one of two onsite coding rounds. Some 2026 loops were described as two AI rounds, and E7+ reports describe a single coding round that is AI-enabled. |
+| **Google** | A "code comprehension" round with Gemini as the only assistant. Google still calls it a pilot, but it has [rolled out more broadly](https://www.businessinsider.com/google-interview-process-ai-gemini-coding-comprehension-software-engineer-2026-10) since May 2026, and AI fluency is now a stated requirement for every software engineering job. Other rounds are AI-free, and many loops include at least one in-person round. |
+| **Amazon** | The SDE online assessment can include a repository-debugging task with a built-in assistant ([Amazon's announcement](https://www.aboutamazon.com/news/workplace/artificial-intelligence-resume-jobs-hiring-amazon)). In most reports it explains code and errors but will not write the fix. Live coding rounds still ban AI. |
+| **Apple** | Nothing published, and it varies by team. An AI-assisted round has been reported in some SWE loops since late April 2026, usually closer to a design conversation about using agents than to live prompting. Most loops still have none. |
+| **Netflix** | Nothing published. Some early-career loops open with a two-part CodeSignal assessment, one part of which may be AI-assisted. |
+| **Microsoft** | Team-dependent: mostly CoreAI, Copilot and GitHub teams, usually in your own IDE. Ask your recruiter. |
+| **LinkedIn** | "Coding with AI" is one of two onsite coding rounds, scored 1-4, where 3 passes. [LinkedIn's guide](https://careers.linkedin.com/Howwehire/ai-usage) bans AI in any live interview where it was not announced in advance. |
+| **OpenAI** | [OpenAI's guide](https://openai.com/interview-guide/) says some formats allow AI, others test you without it, and your prep material says which. The live format that allows it is the agentic coding round, which some candidates can now choose for the technical screen. Take-homes allow AI for Applied AI roles. |
+| **Anthropic** | [Off unless told otherwise](https://www.anthropic.com/candidate-ai-guidance). Allowed on the performance take-home and in an onsite round where you review four pull requests and then improve one. |
+| **Stripe** | Since mid-2026 the onsite, and some senior phone screens, include an AI Programming Exercise on HackerRank with an embedded assistant. Integration and Bug Squash stay AI-free. |
+| **DoorDash** | "AI Code Craft": 60 minutes in your own IDE with a real coding agent and full screen share. A chat tab is not enough. Every other live round bans AI. |
+| **Uber** | [Uber's guide](https://jobs.uber.com/en/uber-interview-guide/backend-engineering-interview-guide/) says AI is off unless your recruiter says otherwise, and that some technical interviews provide an AI agent in the coding environment. |
+| **Databricks** | No AI round reported in standard SWE loops. Solutions architect and forward-deployed loops include a vibe coding round, and November 2026 intern invites list an "AI-Assisted Algorithms" round. |
 | **Rippling** | AI is optional in every round and the choice changes the rubric: AI-assisted work is graded against AI-assisted expectations. The phone screen runs in your own IDE with your own tools; pasting model output without tests or a defense is a rejection. |
+| **Sierra** | Removed algorithm interviews entirely. Plan -> Build (2h with any AI) -> Review. |
+| **Tesla** | Googling allowed; LLM use at interviewer discretion. |
+| **NVIDIA** | Unapproved tools such as ChatGPT disqualify you, and you complete an in-person interview at an NVIDIA office before any offer ([NVIDIA's hiring page](https://www.nvidia.com/en-us/about-nvidia/careers/how-we-hire/)). |
+| **ByteDance / TikTok** | Banned in the online assessment and in most technical rounds. One July 2026 TikTok screen was announced as AI-assisted in the candidate's own IDE, so read the invitation. |
+| **Palantir, Airbnb** | No AI-assisted round reported. Palantir bans AI explicitly. |
 
-Where AI is allowed, the rubric moved to **verification**: test before you trust, and explain the output. Where it's banned, expect proctoring, in-person rounds, and debug-the-supplied-code formats instead.
+**Outside this list**: Atlassian, Bloomberg (two AI codebase rounds in the 2027 campus loop), Canva, Coinbase, Datadog, Instacart and Shopify also run AI rounds. Snowflake, Lyft and Robinhood tell candidates not to use AI in live interviews.
+
+Where AI is allowed, the rubric moved to **verification**: test before you trust, and explain the output. Where it is banned, expect proctoring, in-person rounds, and debug-the-supplied-code formats instead.
+
+## How to Prepare for AI-Assisted Interview Rounds (2026 Guide)
+
+"AI round" now means at least four different interviews. Practice for the wrong one is mostly wasted, so find out which one you have first.
+
+### Ask Your Recruiter These Questions First
+
+- Which of my rounds allow AI, and is using it expected or optional? Using AI in a round where it was not announced gets you rejected almost everywhere.
+- Whose assistant is it: one built into CoderPad or HackerRank, or my own editor and agent?
+- Can the assistant edit files and run tests, or does it only answer in a chat panel?
+- Is there a practice environment, and can I open it before the day?
+- Which rounds are in person, and what do I write on: a whiteboard, a supplied laptop or my own machine?
+
+Watch the names. For some ML and research roles at Meta, a round called "AI coding" was ordinary algorithms with no assistant at all.
+
+### The Four Formats and How Each Is Graded
+
+| Format | Where it is reported | What you do | What decides it |
+| ------ | -------------------- | ----------- | --------------- |
+| Repository debugging | Amazon online assessment, Meta's first phase, Bloomberg's first campus round | Fix planted bugs until visible and hidden tests pass | Reading the code before editing, reproducing the bug, covering cases the visible tests miss |
+| Extend a supplied codebase in stages | Meta, Google, LinkedIn, Atlassian, Stripe | Each stage adds a requirement or a larger input | Keeping the design open, verifying each change, explaining why the code is correct |
+| Build with your own agent | DoorDash, OpenAI's agentic round, Rippling, Shopify, Sierra | Scope an ambiguous feature, direct the agent, ship something that runs | Requirements and output format agreed up front, tests, small reviewable changes |
+| Pull request review | Anthropic, Datadog, a Sierra pilot | Explain what each change does, decide what blocks a merge, then improve one | Tracing the call path yourself before repeating a bug the assistant claims to have found |
+
+### A 60-Minute Plan That Works in Most AI Rounds
+
+1. **Minutes 0-8: read.** Open the README, the entry point and the tests. Say out loud what each module does. Candidates who skipped this step name it as their biggest regret.
+2. **Minutes 8-12: agree on the contract.** Restate the requirement, the output format and the edge cases, including empty input. One DoorDash candidate lost ground for never defining the output format.
+3. **Minutes 12-20: first bug or first stage, mostly by hand.** Some interviewers ask you not to use the assistant here, and solving it yourself builds confidence early.
+4. **Minutes 20-45: build in small steps.** Name the algorithm yourself, then ask for one function at a time. Read every line before you accept it. A change too large to review is a change you cannot defend.
+5. **Minutes 45-55: test and scale.** Write the test that would prove the change wrong, run it, then discuss complexity, concurrency and failure handling.
+6. **Minutes 55-60: summarize.** Say what you would refactor, what you did not verify, and why.
+
+Pick the fastest model that is good enough. LinkedIn candidates and interviewers both report that the largest model can be too slow to finish, and Stripe candidates report the page slowing down under heavy use. Keep a plan for the assistant stalling or being wrong.
+
+### Questions You Will Be Asked About Your Use of AI
+
+- Why do you trust this code when you did not write it? (Stripe)
+- Why did you write this part by hand instead of using the assistant? (Stripe)
+- Walk through a concrete AI-assisted workflow: what you delegated, what context you protected, how you verified the output. (Amazon)
+- Do you ever give an assistant full ownership of a project, and how do you use it for debugging? (Google)
+- How do you choose between models and tools? (DoorDash)
+
+Prepare two real examples: one where the assistant saved you time, and one where it was wrong and you caught it.
+
+### Two-Week Practice Plan
+
+1. **Days 1-3**: solve medium problems without AI. If you cannot solve a problem alone, the assistant rarely rescues you, and candidates who passed these rounds say so themselves.
+2. **Days 4-7**: take a small open-source project with tests, break three things, and fix them with an assistant that is only allowed to explain.
+3. **Days 8-10**: build a multi-file feature in 60 minutes with the tool your company uses, recording your screen. Watch it back and count the changes you accepted without reading.
+4. **Days 11-12**: review four real pull requests in 55 minutes, then improve one.
+5. **Days 13-14**: one mock interview with a person who asks "why?" after every accepted change.
+
+### In-Person Rounds Are Back
+
+The other answer to AI cheating is a room with a whiteboard. NVIDIA requires an in-person interview before any offer. Snowflake holds one of its coding interviews in person. Google has put at least one in-person round back into many loops, and late-2026 reports describe two virtual rounds followed by two onsite. Practice on a whiteboard or on paper: no autocomplete, no test runner, and you trace the code by hand.
+
+**Sources**: the company pages linked in the table above, plus [Datadog's AI guidelines](https://careers.datadoghq.com/candidate-experience/interviewing-at-datadog-ai-guidelines/), [Canva on AI interviews](https://www.canva.dev/blog/engineering/ai-interview-success/), [DoorDash's AI policy](https://careersatdoordash.com/blog/doordash-stance-ai-interviewing/), [Coinbase on rebuilding its loop](https://www.coinbase.com/blog/interviewing-engineers-in-the-ai-era-lessons-from-a-year-of-rebuilding) and the [Nyrion AI coding interview index](https://nyrion.ai/companies) (CC BY 4.0).
 
 ## Table of Contents
 
+- [How to Prepare for AI-Assisted Interview Rounds (2026 Guide)](#how-to-prepare-for-ai-assisted-interview-rounds-2026-guide)
 - [Meta (formerly Facebook)](#meta-formerly-facebook)
   - [Arrays and Strings](#meta-arrays-and-strings)
   - [Linked Lists](#meta-linked-lists)
@@ -38,6 +105,8 @@ Where AI is allowed, the rubric moved to **verification**: test before you trust
   - [Sorting and Searching](#meta-sorting-and-searching)
   - [Dynamic Programming](#meta-dynamic-programming)
   - [Design](#meta-design)
+  - [Custom and AI-Round Problems](#meta-custom-and-ai-round-problems-2026)
+  - [System Design](#meta-system-design-2026-reports)
 - [Amazon](#amazon)
   - [Arrays and Strings](#amazon-arrays-and-strings)
   - [Sliding Window and Two Pointers](#amazon-sliding-window-and-two-pointers)
@@ -45,27 +114,39 @@ Where AI is allowed, the rubric moved to **verification**: test before you trust
   - [Heaps and Priority Queues](#amazon-heaps-and-priority-queues)
   - [Dynamic Programming](#amazon-dynamic-programming)
   - [Design](#amazon-design)
+  - [Custom OA Problems](#amazon-custom-oa-problems-2026-hackerrank)
+  - [System Design](#amazon-system-design)
 - [Apple](#apple)
   - [Arrays and Strings](#apple-arrays-and-strings)
   - [Trees and Graphs](#apple-trees-and-graphs)
   - [Design and System Coding](#apple-design-and-system-coding)
+  - [Custom Problems](#apple-custom-problems)
+  - [System Design](#apple-system-design)
 - [Netflix](#netflix)
   - [System Design Coding](#netflix-system-design-coding)
   - [Algorithms](#netflix-algorithms)
+  - [Custom Problems](#netflix-custom-problems)
+  - [System Design](#netflix-system-design)
 - [Google](#google)
   - [Arrays and Strings](#google-arrays-and-strings)
   - [Trees and Graphs](#google-trees-and-graphs)
   - [Dynamic Programming](#google-dynamic-programming)
   - [Binary Search and Special Topics](#google-binary-search-and-special-topics)
+  - [Custom Problems](#google-custom-problems)
+  - [System Design](#google-system-design)
 - [Microsoft](#microsoft)
   - [Arrays and Strings](#microsoft-arrays-and-strings)
   - [Linked Lists](#microsoft-linked-lists)
   - [Trees and Graphs](#microsoft-trees-and-graphs)
   - [Design and Hard Problems](#microsoft-design-and-hard-problems)
+  - [Custom Problems](#microsoft-custom-problems-2025-2026)
+  - [System Design](#microsoft-system-design)
 - [LinkedIn](#linkedin)
   - [Data Structure Design](#linkedin-data-structure-design)
   - [Trees and Graphs](#linkedin-trees-and-graphs)
   - [Arrays and DP](#linkedin-arrays-and-dp)
+  - [Custom Problems](#linkedin-custom-problems)
+  - [System Design](#linkedin-system-design)
 - [OpenAI](#openai)
   - [Core Custom Problems](#openai-core-custom-problems)
   - [LeetCode-Equivalent Problems](#openai-leetcode-equivalent-problems)
@@ -95,12 +176,16 @@ Where AI is allowed, the rubric moved to **verification**: test before you trust
   - [Bug Squash and API Design](#stripe-bug-squash-and-api-design)
 - [NVIDIA](#nvidia)
   - [Algorithms](#nvidia-algorithms)
+  - [Custom Problems](#nvidia-custom-problems-2026)
   - [GPU and Systems](#nvidia-gpu-and-systems)
+  - [System Design](#nvidia-system-design)
 - [Uber](#uber)
   - [Algorithms](#uber-algorithms)
+  - [Custom Problems (Machine Coding)](#uber-custom-problems-machine-coding)
   - [System Design](#uber-system-design)
 - [ByteDance / TikTok](#bytedance--tiktok)
   - [Algorithms](#bytedance-algorithms)
+  - [Custom Problems](#bytedance-custom-problems)
   - [System Design](#bytedance-system-design)
 - [Airbnb](#airbnb)
   - [Algorithms](#airbnb-algorithms)
@@ -108,6 +193,7 @@ Where AI is allowed, the rubric moved to **verification**: test before you trust
 - [DoorDash](#doordash)
   - [Algorithms](#doordash-algorithms)
   - [AI-Assisted and Custom Rounds](#doordash-ai-assisted-and-custom-rounds)
+  - [System Design](#doordash-system-design)
 - [Anduril](#anduril)
   - [Custom Problems](#anduril-custom-problems)
   - [LeetCode Practice](#anduril-leetcode-practice-mapped-to-reported-topics)
@@ -126,13 +212,25 @@ Where AI is allowed, the rubric moved to **verification**: test before you trust
   - [LeetCode Practice](#rippling-leetcode-practice-mapped-to-reported-topics)
   - [System Design](#rippling-system-design)
 - [AI Labs & AI Companies](./AI-Companies-Interview-Questions.md), separate guide: DeepMind, xAI, Mistral, Perplexity, Scale AI, Cohere, Cursor, Waymo, and 10+ more
+- [More Companies: Questions Reported October to December 2026](#more-companies-questions-reported-october-to-december-2026)
 - [Topic-wise Questions](#topic-wise-questions)
+  - [Array Manipulation](#array-manipulation)
+  - [Trees and Graphs](#trees-and-graphs)
+  - [Dynamic Programming](#dynamic-programming)
+  - [Design](#design)
+  - [Concurrency and Systems (Rising Category)](#concurrency-and-systems-rising-category)
+  - [Machine Learning](#machine-learning)
+  - [ML Coding From Scratch (Asked at AI Labs)](#ml-coding-from-scratch-asked-at-ai-labs)
 
 ---
 
 ## Meta (formerly Facebook)
 
-> **2025-2026 Trends**: De-emphasis of DP, rise of expression parsing/stack problems, streaming and sparse data, speed and clean code prioritized over brute force. ~26% Easy, 60% Medium, 14% Hard. **New in 2026**: AI-Enabled Coding Round rolling out to all SWE roles, 60 min in a 3-panel CoderPad (file explorer, editor, AI chat; GPT-5, Claude Sonnet, Gemini, Llama 4 available; AI reads files but cannot edit). Three phases: (1) fix a non-algorithmic bug, (2) build a 120+ line feature with AI expected, (3) optimize for larger datasets. Scored on problem solving, code quality, **verification of AI output**, and communication, for E4-E5 it randomly replaces one of the two coding rounds; at E6 it also replaces one of two, so a traditional CoderPad round normally remains. Rollout now covers SWE and EM roles up through E7/M2. Reports differ for E7 and above: several 2026 guides say those loops have a single coding round and it is the AI-enabled one. Candidates report the in-interview AI is weaker than in practice mode. Behavioral round weight increased, it can single-handedly downlevel E5 to E4. Candidates increasingly get *variants* of tagged problems rather than the originals. Two problems in 35 minutes for traditional rounds -- speed is king.
+> **2025-2026 Trends**: De-emphasis of DP, rise of expression parsing/stack problems, streaming and sparse data, speed and clean code prioritized over brute force. ~26% Easy, 60% Medium, 14% Hard.
+>
+> **New in 2026**: the AI-enabled coding round, which Meta now calls the AI-Native Coding Interview. 60 min in a 3-panel CoderPad (file explorer, editor, AI chat) with Claude, ChatGPT, Gemini or Meta's own models. Most reports say the assistant answers in chat and you paste; a few newer ones say it edits files, so check in the practice pad. Three phases: (1) fix a non-algorithmic bug, (2) build a 120+ line feature with AI expected, (3) optimize for larger datasets. Scored on problem solving, code quality, **verification of AI output**, and communication. Through E6 it normally replaces one of the two onsite coding rounds, so a traditional round remains. Rollout covers SWE and EM roles up through E7/M2. Reports differ for E7 and above: several 2026 guides say those loops have a single coding round and it is the AI-enabled one. Candidates report the in-interview AI is weaker than in practice mode. The behavioral round carries more weight than before and can downlevel E5 to E4 on its own. Candidates increasingly get *variants* of tagged problems rather than the originals. Two problems in 35 minutes for traditional rounds -- speed is king.
+>
+> **October-November 2026**: Meta's hiring page says candidates are expected to use the assistant, lists nine supported languages, and says design interviews run in CoderPad with Mermaid and the same assistant. One recruiter described an "AI native" E5/E6 loop with two AI coding rounds, so ask how many of yours are AI-enabled. The name can mislead: two ML and research candidates sat an "AI coding" round that was conventional algorithms with no assistant.
 
 ### Meta Arrays and Strings
 
@@ -244,13 +342,21 @@ Where AI is allowed, the rubric moved to **verification**: test before you trust
 
 | No. | Problem | Category | Description |
 | --- | ------- | -------- | ----------- |
-| 1 | Maze Solver with Path Printing | AI-Enabled Round | Multi-phase build with directional gates; ~9 problems in rotation |
+| 1 | Maze Solver with Path Printing | AI-Enabled Round | The most reported AI-round problem, still in use Nov 2026. A ladder inside an existing codebase: fix a rendering bug, implement the search, then add directional gates, keys and larger inputs |
 | 2 | Maximize Unique Characters from Word List | AI-Enabled Round | Staged build + optimization (greedy -> trie switch forced by tests) |
-| 3 | Card Game: Find Three Cards Summing to 15 | AI-Enabled Round | Feature build with progressive test cases |
+| 3 | Card Game: Find Three Cards Summing to 15 | AI-Enabled Round | Fix a bug in a supplied simulator, write a strategy, benchmark how good it is, then improve it (still in use Nov 2026) |
 | 4 | Friend Recommendation System | AI-Enabled Round / Graphs | Build then optimize for larger datasets |
 | 5 | Task Management System | OOP / Design | Design and implement a small task manager class |
 | 6 | Merge 3 Sorted Arrays | Arrays | Merge-k variant restricted to 3 arrays; follow-ups on duplicates |
 | 7 | Minimum element per binary-tree level | Trees / BFS | Reported in late-2025 infra screens with matrix distance calculation |
+| 8 | Kitchen Orders | AI-Enabled Round | An order has several dishes, each dish is a fixed sequence of station steps, and every step belongs to one of three chefs; schedule the whole order (onsite, Nov 2026) |
+| 9 | Compiler time and memory cost | AI-Enabled Round | Estimate the cost of compiling a set of modules with dependencies (2026) |
+| 10 | Dot product of run-length encoded vectors | Arrays / Two Pointers | Vectors stored as [value, count] runs; multiply two of them without expanding (onsite, Oct and Nov 2026) |
+| 11 | Shortest unique prefix of every word | Trie / Strings | For each word return the shortest prefix no other word shares (phone screen, Oct 2026) |
+| 12 | Same-length word with one wrong character | Strings / Hashing | Given a typed word, find a dictionary word of equal length that differs in exactly one position, then improve the time complexity (ML onsite, Oct 2026) |
+| 13 | In-memory banking system | OA (CodeSignal) | One class, 90 minutes, four levels, each adding behavior to the last; the most reported Meta online assessment (Nov 2026) |
+| 14 | Multi-head attention from scratch | ML Coding | Scaled dot-product attention, then the forward pass of a multi-head layer (Nov 2026) |
+| 15 | Why do classifier logits differ slightly between batched and sequential inputs? | ML Debugging | Diagnose the numerical difference and say how you would handle it (ML onsite, Oct 2026) |
 
 ### Meta System Design (2026 reports)
 
@@ -261,12 +367,25 @@ Where AI is allowed, the rubric moved to **verification**: test before you trust
 | 3 | Design a reliable notification system | Storage choices, recipient fanout, behavior under high traffic, idempotent delivery (Senior+, Aug 2026) |
 | 4 | Scale a cache or rate limiter across machines | Pick one, define its single-node behavior, then shard, replicate and handle hot keys (Aug 2026) |
 | 5 | Design ride requests, driver matching and trip state | Request to match to pickup to completion, recording the trip outcome, consistency of state transitions (Sep 2026) |
+| 6 | Design an ad click and impression aggregator | Ingest at Meta scale, aggregate by window, serve counts to advertisers; late and duplicate events (phone and onsite, Nov 2026) |
+| 7 | Design an ML system that detects weapon sales in ads or marketplace posts | Define the policy target first: an offer to sell needs different labels from any depiction of a weapon (ML design, Nov 2026) |
+| 8 | Design nearby place recommendations for moving users | Fresh location signal, candidate generation by distance, ranking, cold start (ML design, Oct 2026) |
+| 9 | Design copyright-infringement detection for uploaded images or video | Fingerprinting vs embeddings, reference catalog scale, precision and appeals (ML design, Nov 2026) |
+| 10 | Design an agent that investigates and triages issues for a large pipeline | Tool access, evidence gathering, when to escalate to a person, evaluation (AI design, Nov 2026) |
 
 ---
 
 ## Amazon
 
-> **2025-2026 Trends**: Practical, real-world framing. Heap-based reasoning emphasized. OA structure: Q1 is Array/String/Sliding Window, Q2 is Graph/Trees/DP/Heap. ~19% Easy, 60% Medium, 21% Hard. **New in 2026**: HackerRank OA = 2 coding problems (~70 min) + Work Simulation (~20 min) + Work Style Assessment (~10-20 min); the SDE II OA adds a 20-minute System Design scenario section. ~75-80% of OA problems are Medium, wrapped in Amazon-themed framing (servers, warehouses, parcels). Onsite is ~50/50 coding vs Leadership Principles in every round, plus Bar Raiser. Rising: weighted-shortest-path/Dijkstra problems; system design now probes deployment topology and on-call readiness. **AI-assisted OA section reported since mid-2026**: some SDE I, intern, and SDE II candidates (July 2026 reports from India and the US) get a repository-debugging task alongside the DSA questions: fix several bugs in an existing application with an embedded assistant and pass visible plus hidden tests that encode validation, idempotency, authorization, and state-transition requirements. The format is not universal and differs by country; live coding rounds remain AI-free. Amazon also rotates custom OA problem sets aggressively, so pattern prep beats memorization. Under-prepared LPs to watch: "Have Backbone, Disagree & Commit", "Are Right A Lot", "Frugality". **Late-September 2026 OA report (Software Engineer, AI roles)**: the OA paired an AI-assisted Spring Boot bug-fix task (a movie search that must satisfy five rules, tests first, no endpoint contract changes) with two Hard algorithm problems (maximize bitwise AND under an increment budget; minimum-conflict string interleaving). New-grad screens in August 2026 included a full-stack debugging task (repair a Django POST endpoint and its React contract) and a question asking you to walk through a concrete AI-assisted engineering workflow: what you delegated, what context you protected, how you verified the output.
+> **2025-2026 Trends**: Practical, real-world framing. Heap-based reasoning emphasized. OA structure: Q1 is Array/String/Sliding Window, Q2 is Graph/Trees/DP/Heap. ~19% Easy, 60% Medium, 21% Hard.
+>
+> **New in 2026**: HackerRank OA = 2 coding problems (~70 min) + Work Simulation (~20 min) + Work Style Assessment (~10-20 min); the SDE II OA adds a 20-minute System Design scenario section. ~75-80% of OA problems are Medium, wrapped in Amazon-themed framing (servers, warehouses, parcels). Onsite is ~50/50 coding vs Leadership Principles in every round, plus Bar Raiser. Rising: weighted-shortest-path/Dijkstra problems; system design now probes deployment topology and on-call readiness.
+>
+> **AI-assisted OA section reported since mid-2026**: some SDE I, intern, and SDE II candidates (July 2026 reports from India and the US) get a repository-debugging task alongside the DSA questions: fix several bugs in an existing application with an embedded assistant and pass visible plus hidden tests that encode validation, idempotency, authorization, and state-transition requirements. The format is not universal and differs by country; live coding rounds remain AI-free. Amazon also rotates custom OA problem sets aggressively, so pattern prep beats memorization. Under-prepared LPs to watch: "Have Backbone, Disagree & Commit", "Are Right A Lot", "Frugality".
+>
+> **Late-September 2026 OA report (Software Engineer, AI roles)**: the OA paired an AI-assisted Spring Boot bug-fix task (a movie search that must satisfy five rules, tests first, no endpoint contract changes) with two Hard algorithm problems (maximize bitwise AND under an increment budget; minimum-conflict string interleaving). New-grad screens in August 2026 included a full-stack debugging task (repair a Django POST endpoint and its React contract) and a question asking you to walk through a concrete AI-assisted engineering workflow: what you delegated, what context you protected, how you verified the output.
+>
+> **October-November 2026**: in most reports the OA assistant explains code and errors but declines to write the fix. A perfect score is not required: one candidate passed three of six tests on the AI task and still got the offer.
 
 ### Amazon Arrays and Strings
 
@@ -345,6 +464,7 @@ Where AI is allowed, the rubric moved to **verification**: test before you trust
 | 7 | [Burst Balloons](https://leetcode.com/problems/burst-balloons) | Hard |
 | 8 | [Decode Ways](https://leetcode.com/problems/decode-ways) | Medium |
 | 9 | [Word Break](https://leetcode.com/problems/word-break) | Medium |
+| 10 | [Maximal Square](https://leetcode.com/problems/maximal-square) (onsite, Oct 2026) | Medium |
 
 ### Amazon Design
 
@@ -368,7 +488,7 @@ Amazon rotates a large bank of themed OA problems. Reported in 2026:
 | 2 | Warehouse Distribution, maximize sum of the k/2 least-stocked warehouses from allocation logs | Medium | Binary search + greedy |
 | 3 | Minimum Array Operations, min ops so every subarray of length > 1 has non-negative sum | Medium | Prefix-sum state reset |
 | 4 | Bug Sorting by Frequency & Code, sort bug reports by frequency desc, then code asc | Medium | Hash + custom comparator |
-| 5 | Server Security Level Grouping. Minimize groups of equal/near-equal size per security level | Medium | Greedy / counting |
+| 5 | Server Security Level Grouping, minimize groups of equal/near-equal size per security level | Medium | Greedy / counting |
 | 6 | Get DNA Sequence | Medium | Pattern matching |
 | 7 | Distribute Parcels / Minimize Maximum Parcels | Medium | Load balancing / binary search |
 | 8 | Suitable Warehouse Locations | Medium | Greedy / sorting |
@@ -386,6 +506,8 @@ Amazon rotates a large bank of themed OA problems. Reported in 2026:
 | 20 | Repair a Django POST endpoint and its React contract | Medium | Full-stack debugging (new grad, Aug 2026): validate required fields, resolve the user from the X-User-Id header, persist, return 201 in the shape React expects |
 | 21 | Merge sorted event streams through an iterator | Medium | Heap-backed k-way merge exposed as next() and hasNext() without materializing all events (Sep 2026) |
 | 22 | Message rate limiter over a timestamp stream | Medium | Decide per message whether it may print inside the window; Logger Rate Limiter re-skin (new grad, Aug 2026) |
+| 23 | Priority message buffer with a size cap: when a new message overflows it, evict low priority first, then high, until it fits; drain() returns messages up to a total size limit | Medium | Queues / Design (onsite, Oct 2026) |
+| 24 | Pizza price calculator: keep base, toppings, size and tax separate so the pricing rules can change | Medium | Object-oriented design (onsite, Oct 2026) |
 
 ### Amazon System Design
 
@@ -398,12 +520,24 @@ Amazon rotates a large bank of themed OA problems. Reported in 2026:
 | 5 | Design a parking lot (OOD) | Object modeling |
 | 6 | Real-time error-log monitoring, 1M+ writes/sec with sub-second alerting | Kafka/Flink/Elasticsearch |
 | 7 | Planet-scale storage; 100x traffic-spike handling; active-active global systems | Senior/Staff prompts |
+| 8 | Design a video service with selectable resolutions | Transcoding, storage tiers, adaptive delivery (onsite, Oct 2026) |
+| 9 | Design an inventory management system | Reservations, concurrent updates, preventing overselling (onsite, Oct 2026) |
 
 ---
 
 ## Apple
 
-> **2025-2026 Trends**: Practical/applied problems over pure algo puzzles, real Apple workload framing (file dedup, iOS task simulation, API throttling). Stricter expectations on edge cases and memory behavior. Design-oriented coding (LRU Cache is most frequently reported). **Still radically team-dependent. No unified loop**: some teams ask standard LC mediums, embedded/hardware teams ask C/C++ memory/optimization, services teams ask API design or debug-broken-code, some skip LeetCode entirely for architecture or take-homes. **New in 2026**: design-style coding questions are disproportionately common (Time Based KV Store, Design Hit Counter, BST iterators); loops for experienced hires are getting longer, 8-9 rounds over several weeks reported; ICT4 candidates report up to 3 phone screens before onsite. **No AI-assisted rounds reported** as of October 2026. All experiences describe human-only interviews graded on correctness, memory behavior, and boundary handling rather than Hards. **September 2026 reports**: a Senior SWE candidate interviewing with Core Services and Apple Ads confirmed there was no AI-assisted round; an Austin IS&T ICT3 loop ran four rounds across one week (coding, technical, behavioral with the manager, system design), and IS&T and Ads teams can require Java on CoderPad. Technical screens lean on concurrency: a TTL token manager with a thread-safety follow-up (framed around an LLM application) and a first-successful-result-under-a-global-timeout problem were both reported in September 2026.
+> **2025-2026 Trends**: Practical/applied problems over pure algo puzzles, real Apple workload framing (file dedup, iOS task simulation, API throttling). Stricter expectations on edge cases and memory behavior. Design-oriented coding (LRU Cache is most frequently reported).
+>
+> **There is still no single loop, and teams differ widely**: some teams ask standard LC mediums, embedded/hardware teams ask C/C++ memory/optimization, services teams ask API design or debug-broken-code, some skip LeetCode entirely for architecture or take-homes.
+>
+> **New in 2026**: design-style coding questions are disproportionately common (Time Based KV Store, Design Hit Counter, BST iterators); loops for experienced hires are getting longer, 8-9 rounds over several weeks reported; ICT4 candidates report up to 3 phone screens before onsite.
+>
+> **AI rounds are rare and team-specific**: most 2026 reports describe human-only interviews graded on correctness, memory behavior, and boundary handling rather than Hards. The exception is an AI-assisted round added to some SWE loops from late April 2026, which tends to become a design conversation about using agents.
+>
+> **September 2026 reports**: a Senior SWE candidate interviewing with Core Services and Apple Ads confirmed there was no AI-assisted round; an Austin IS&T ICT3 loop ran four rounds across one week (coding, technical, behavioral with the manager, system design), and IS&T and Ads teams can require Java on CoderPad. Technical screens lean on concurrency: a TTL token manager with a thread-safety follow-up (framed around an LLM application) and a first-successful-result-under-a-global-timeout problem were both reported in September 2026.
+>
+> **October-November 2026**: phone screens lean on LeetCode mediums with extensions (count subarrays with product below k, then equal to k, then print them), and onsite design prompts stay close to Apple's own stack: notifications that only target Apple devices, a sink service for hardware signals, role checks over an inheritance graph. One ICT3 candidate had an extra "AI" behavioral interview added after the main loop was finished.
 
 ### Apple Arrays and Strings
 
@@ -426,6 +560,8 @@ Amazon rotates a large bank of themed OA problems. Reported in 2026:
 | 15 | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array) | Medium |
 | 16 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array) | Medium |
 | 17 | [Permutations](https://leetcode.com/problems/permutations) | Medium |
+| 18 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water) (phone screen, Nov 2026) | Medium |
+| 19 | [Subarray Product Less Than K](https://leetcode.com/problems/subarray-product-less-than-k) (phone screen, Nov 2026; then count products equal to k, then print the subarrays) | Medium |
 
 ### Apple Trees and Graphs
 
@@ -444,6 +580,8 @@ Amazon rotates a large bank of themed OA problems. Reported in 2026:
 | 11 | [Coin Change](https://leetcode.com/problems/coin-change) | Medium |
 | 12 | [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence) | Medium |
 | 13 | [House Robber](https://leetcode.com/problems/house-robber) (circular II extension probed) | Medium |
+| 14 | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree) (phone screen, Nov 2026) | Medium |
+| 15 | [Evaluate Division](https://leetcode.com/problems/evaluate-division) (phone screen, Nov 2026) | Medium |
 
 ### Apple Design and System Coding
 
@@ -460,6 +598,7 @@ Amazon rotates a large bank of themed OA problems. Reported in 2026:
 | 9 | [Design Add and Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure) | Medium |
 | 10 | [Binary Search Tree Iterator](https://leetcode.com/problems/binary-search-tree-iterator) (lazy inorder traversal) | Medium |
 | 11 | [Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks) | Easy |
+| 12 | [Design a Food Rating System](https://leetcode.com/problems/design-a-food-rating-system) (phone screen, Nov 2026) | Medium |
 
 ### Apple Custom Problems
 
@@ -476,6 +615,9 @@ Amazon rotates a large bank of themed OA problems. Reported in 2026:
 | 9 | Time-to-live token manager with renewal | Concurrency / Design (tech screen, Sep 2026) | generate, renew (only while unexpired) and count_unexpired, expiry wins ties at the same timestamp; part 2 makes it thread-safe under heavy concurrent reads and writes. Interviewer framed it around an LLM application |
 | 10 | First successful result from parallel API calls under a global timeout | Concurrency (tech screen, Sep 2026) | Start all slow, failure-prone calls at once, return the first success, one deadline across all waits, tell "all failed" from "timed out", cancel in-flight work; follow-ups on hedged requests and capping concurrency at k |
 | 11 | Merge two strings by longest suffix-prefix overlap | Strings (OA, Sep 2026) | Try both orders, keep the larger overlap, prefer the original order on ties, linear time (prefix function) |
+| 12 | Count the nodes in a chain | Distributed / Message Passing (phone screen, Oct 2026) | Each node can talk only to its left and right neighbor and there is no coordinator; any node may be asked for the length |
+| 13 | Diagonal walk on an 8 x 8 x 8 grid | DP / Probability (phone screen, Oct 2026) | A walker takes N random diagonal steps (N < 20) from a given cell; compute the probability with DP over position and steps left |
+| 14 | Thread-safe linked list | Concurrency (onsite, Oct 2026) | insert, delete and read must be safe under many threads; start with one lock, then make it finer |
 
 ### Apple System Design
 
@@ -485,12 +627,23 @@ Amazon rotates a large bank of themed OA problems. Reported in 2026:
 | 2 | Unified privacy framework for HealthKit data across iOS/watchOS/ResearchKit | Encryption, compliance, sync (ICT4) |
 | 3 | Monolith-to-microservices migration with data migration at scale | ICT3/4 |
 | 4 | "Redesign Xcode for the next decade of platforms" / "Design a feature for 2030" | Open-ended innovation rounds |
+| 5 | Design a log processing system that counts errors in real time | Continuous ingestion from a large fleet, windowed counts, dashboard and alerts (onsite, Oct 2026) |
+| 6 | Design Dropbox | Sync protocol, chunking and dedup, conflict handling across devices (onsite, Oct 2026) |
+| 7 | Design a notification system that only targets Apple devices | Device registration, fan-out, delivery guarantees, token expiry (onsite, Nov 2026) |
+| 8 | Design a role and permission check system | Roles form a directed graph and inherit from each other; fast checks, cycles, cache invalidation (onsite, Oct 2026) |
+| 9 | Design a sink service that writes hardware signals to object storage | A low-rate stream turned into efficient batches without losing data (onsite, Oct 2026) |
 
 ---
 
 ## Netflix
 
-> **2025-2026 Trends**: Streaming/recommendation-themed problem wrappers. Graph-heavy focus (topological sort, shortest path, CDN routing). System design is the pass/fail determinant. Concurrency and rate limiting emphasized. Code must compile and run with unit tests. **Biggest 2026 change: formal engineering levels.** Netflix moved away from the single "Senior Engineer" rung to an explicit multi-band ladder (roughly E1/L4-E7). The same coding answer is now scored against the target level, so an answer that passes at E4 can fail at E6 for being "too tactical." Loops are decentralized and team-owned: hiring manager is involved from the first screen; 4-6 rounds; tech screen is 45 min on CodeSignal or 60 min on CoderPad depending on team; 1-2 directors often sit in onsites. Coding style favors practical mediums over puzzles, streaming aggregation, rate limiting, caching/TTL behavior, parsing, concurrency, frequently re-skinned with Netflix domain (shows, playlists, watch history). The culture/Keeper Test round remains mandatory in every loop. **September 2026 technical screens** stayed on-theme: a movie playlist that serves the highest-scoring unserved title with live score updates and a thread-safety follow-up, a custom record parser whose grammar is left deliberately underspecified, and a key-value cache with per-entry time limits.
+> **2025-2026 Trends**: Streaming/recommendation-themed problem wrappers. Graph-heavy focus (topological sort, shortest path, CDN routing). System design is the pass/fail determinant. Concurrency and rate limiting emphasized. Code must compile and run with unit tests.
+>
+> **Biggest 2026 change: formal engineering levels.** Netflix moved away from the single "Senior Engineer" rung to an explicit multi-band ladder (roughly E1/L4-E7). The same coding answer is now scored against the target level, so an answer that passes at E4 can fail at E6 for being "too tactical". Loops are decentralized and team-owned: hiring manager is involved from the first screen; 4-6 rounds; tech screen is 45 min on CodeSignal or 60 min on CoderPad depending on team; 1-2 directors often sit in onsites. Coding style favors practical mediums over puzzles, streaming aggregation, rate limiting, caching/TTL behavior, parsing, concurrency, frequently re-skinned with Netflix domain (shows, playlists, watch history). The culture/Keeper Test round remains mandatory in every loop.
+>
+> **September 2026 technical screens** stayed on-theme: a movie playlist that serves the highest-scoring unserved title with live score updates and a thread-safety follow-up, a custom record parser whose grammar is left deliberately underspecified, and a key-value cache with per-entry time limits.
+>
+> **October-November 2026**: caches still lead the phone screen (auto-expiring and weight-limited variants), ads teams add a data modeling round to the onsite, and some early-career loops open with a two-part CodeSignal assessment that may include an AI-assisted section.
 
 ### Netflix System Design Coding
 
@@ -539,7 +692,7 @@ Netflix's custom set skews heavily toward caches and watch-history/domain re-ski
 | No. | Problem | Difficulty | Category |
 | --- | ------- | ---------- | -------- |
 | 1 | Simulate a TTL Cache with LRU Eviction | Medium-Hard | Design / Caching |
-| 2 | Implement a Weighted Eviction Cache, eviction by weight/score | Hard | Design / Caching |
+| 2 | Implement a Weighted Cache: capacity is a total weight budget rather than an entry count (still asked Nov 2026) | Hard | Design / Caching |
 | 3 | Implement a Versioned Key-Value Store | Hard | Design (Senior+) |
 | 4 | Implement Streaming Word Counter | Medium | Streaming aggregation |
 | 5 | Group users with overlapping last-K watched movies | Medium | Hashing / Sets |
@@ -553,7 +706,8 @@ Netflix's custom set skews heavily toward caches and watch-history/domain re-ski
 | 13 | Binary Array Partition, split binary array into 3 equal-value parts | Medium | Arrays |
 | 14 | Movie playlist with live score updates and no repeats per loop; get() returns the highest-scoring unserved title, then a thread-safety follow-up | Medium | Design / Concurrency |
 | 15 | Parse a custom record: four fixed fields, then a $[...]& free-form section with mapped keys, nested lists and duplicate keys; grammar left deliberately underspecified | Medium | Parsing |
-| 16 | In-memory key-value cache with a per-entry time limit on every write | Easy | Design / Caching |
+| 16 | In-memory key-value cache with a per-entry time limit on every write; the Nov 2026 version is built in parts, each extending the last | Easy-Medium | Design / Caching |
+| 17 | Command log with normal undo and undo filtered by tag | Medium | Design / Stacks (onsite, Oct 2026) |
 
 ### Netflix System Design
 
@@ -565,12 +719,24 @@ Netflix's custom set skews heavily toward caches and watch-history/domain re-ski
 | 4 | Design a real-time A/B testing platform | Experiment assignment + metrics |
 | 5 | Distributed counter abstraction | Based on Netflix's own Counter service, rising prompt |
 | 6 | "Reverse system design", deep-dive on a system you built | Plus security/DDoS and multi-region failover |
+| 7 | Design an ads frequency cap system | Per-user and per-ad limits inside a time window, low-latency checks, counting across devices (onsite, Nov 2026) |
+| 8 | Design a product sales page with checkout | Prices and inventory that change, overselling, idempotent payment (onsite, Oct 2026) |
+| 9 | Design a chatbot on top of the existing recommendation system | Turning a vague request into ranking constraints, grounding answers in the catalog (ML design, Oct 2026) |
+| 10 | Model the data for an ads demand platform | Advertiser -> campaign -> ad group -> ad, with creatives reused across ads (data modeling round, Nov 2026) |
 
 ---
 
 ## Google
 
-> **2025-2026 Trends**: Graphs appear in 76% of onsite loops at L4+. Sliding window and binary search on answer are top-tier patterns. Trie and Union-Find questions rising. Roughly 19% of reported problems are Hard. Follow-up questions are standard. **New in 2026**: AI-assisted "Code Comprehension" round piloting. Candidates read, debug, and optimize an existing codebase with **Gemini available** in a CoderPad-style environment (file explorer + editor + AI chat); interviewers explicitly score "AI fluency": prompt engineering, output validation, and debugging of AI output. Pilot started in H2 2026 for junior/mid-level roles on select US teams, with expansion to other teams and regions planned if it succeeds (context: Pichai's April 22, 2026 blog post that 75% of new Google code is AI-generated, up from 50% in fall 2025). **In-person round reinstated** for technical hires to combat AI-assisted cheating. Google Hiring Assessment (GHA) mandatory before the phone screen. The Googleyness & Leadership round is now part-technical. A design conversation about a real system you built, defended under scrutiny. **Third change, early-career only**: one traditional technical round is replaced by an open-ended engineering problem session, closer to a discussion of approach than a single correct answer. Reports emphasize deliberately ambiguous problem framing (you must derive the problem structure) and strict production-ready-code grading at L4. No system design round below L5. **Reported July-September 2026**: the code comprehension round is reaching L5 loops, not only junior and mid-level ones; an August 2026 L5 candidate describes it as unfamiliar, Gemini-generated code where you explain what it does, find the bug, and explain how you would refactor it. Late-September L4 reports describe a hybrid loop: two virtual rounds, recruiter feedback within a day, then two in-person rounds (one was a medium-hard stack problem). A September technical screen opened with about ten minutes of resume deep-dive (Kafka, Redis, a Go API gateway) before the coding problem.
+> **2025-2026 Trends**: Graphs appear in 76% of onsite loops at L4+. Sliding window and binary search on answer are top-tier patterns. Trie and Union-Find questions rising. Roughly 19% of reported problems are Hard. Follow-up questions are standard.
+>
+> **New in 2026**: an AI-assisted "Code Comprehension" round. Candidates read, debug, and optimize an existing codebase with **Gemini available** in a CoderPad-style environment (file explorer + editor + AI chat); interviewers explicitly score "AI fluency": prompt engineering, output validation, and debugging of AI output. It started with junior and mid-level roles on select US teams (context: Pichai's April 22, 2026 blog post that 75% of new Google code is AI-generated, up from 50% in fall 2025). **In-person round reinstated** for technical hires to combat AI-assisted cheating. Google Hiring Assessment (GHA) mandatory before the phone screen. The Googleyness & Leadership round is now part-technical: a design conversation about a real system you built, defended under scrutiny.
+>
+> **Third change, early-career only**: one traditional technical round is replaced by an open-ended engineering problem session, closer to a discussion of approach than a single correct answer. Reports emphasize deliberately ambiguous problem framing (you must derive the problem structure) and strict production-ready-code grading at L4. No system design round below L5.
+>
+> **Reported July-September 2026**: the code comprehension round is reaching L5 loops, not only junior and mid-level ones; an August 2026 L5 candidate describes it as unfamiliar, Gemini-generated code where you explain what it does, find the bug, and explain how you would refactor it. Late-September L4 reports describe a hybrid loop: two virtual rounds, recruiter feedback within a day, then two in-person rounds (one was a medium-hard stack problem). A September technical screen opened with about ten minutes of resume deep-dive (Kafka, Redis, a Go API gateway) before the coding problem.
+>
+> **October-December 2026**: the code comprehension format has [rolled out more broadly](https://www.businessinsider.com/google-interview-process-ai-gemini-coding-comprehension-software-engineer-2026-10) across the company, though Google still calls it a pilot. It can now appear at the phone screen: one October L5 report pairs a slide-free deep dive on a past project ("Technical Communication and Collaboration") with AI-assisted code comprehension on CoderPad. Experiences differ. Another October candidate got a medium and a hard algorithm problem and was told to finish pseudocode before touching the assistant. Intern rounds can end with three or four spoken questions about how you use AI.
 
 ### Google Arrays and Strings
 
@@ -598,6 +764,9 @@ Netflix's custom set skews heavily toward caches and watch-history/domain re-ski
 | 20 | [Amount of New Area Painted Each Day](https://leetcode.com/problems/amount-of-new-area-painted-each-day) | Hard |
 | 21 | [First Missing Positive](https://leetcode.com/problems/first-missing-positive) | Hard |
 | 22 | [Jump Game](https://leetcode.com/problems/jump-game) | Medium |
+| 23 | [Majority Element II](https://leetcode.com/problems/majority-element-ii) (phone screen, Nov 2026) | Medium |
+| 24 | [Range Sum Query 2D - Immutable](https://leetcode.com/problems/range-sum-query-2d-immutable) (phone screen, Nov 2026) | Medium |
+| 25 | [Subarrays with K Different Integers](https://leetcode.com/problems/subarrays-with-k-different-integers) (phone screen, Dec 2026) | Hard |
 
 ### Google Trees and Graphs
 
@@ -622,6 +791,11 @@ Netflix's custom set skews heavily toward caches and watch-history/domain re-ski
 | 17 | [Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow) | Medium |
 | 18 | [Longest Word in Dictionary](https://leetcode.com/problems/longest-word-in-dictionary) | Medium |
 | 19 | [Delete Leaves With a Given Value](https://leetcode.com/problems/delete-leaves-with-a-given-value) | Medium |
+| 20 | [Delete Nodes And Return Forest](https://leetcode.com/problems/delete-nodes-and-return-forest) (onsite, Nov 2026) | Medium |
+| 21 | [Binary Tree Level Order Traversal II](https://leetcode.com/problems/binary-tree-level-order-traversal-ii) (onsite, Nov 2026) | Medium |
+| 22 | [Lowest Common Ancestor of a Binary Tree III](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree-iii) (asked on an N-ary tree with parent pointers, onsite, Nov 2026) | Medium |
+| 23 | [Shortest Distance from All Buildings](https://leetcode.com/problems/shortest-distance-from-all-buildings) (phone screen, Nov 2026) | Hard |
+| 24 | [Sum of Distances in Tree](https://leetcode.com/problems/sum-of-distances-in-tree) (with a weighted-edge follow-up, Oct 2026) | Hard |
 
 ### Google Dynamic Programming
 
@@ -637,6 +811,7 @@ Netflix's custom set skews heavily toward caches and watch-history/domain re-ski
 | 8 | [Longest Arithmetic Subsequence of Given Difference](https://leetcode.com/problems/longest-arithmetic-subsequence-of-given-difference) | Medium |
 | 9 | [Maximum Number of Points with Cost](https://leetcode.com/problems/maximum-number-of-points-with-cost) | Medium |
 | 10 | [Count Square Submatrices with All Ones](https://leetcode.com/problems/count-square-submatrices-with-all-ones) | Medium |
+| 11 | [Russian Doll Envelopes](https://leetcode.com/problems/russian-doll-envelopes) (Oct 2026) | Hard |
 
 ### Google Binary Search and Special Topics
 
@@ -653,6 +828,8 @@ Netflix's custom set skews heavily toward caches and watch-history/domain re-ski
 | 9 | [Logger Rate Limiter](https://leetcode.com/problems/logger-rate-limiter) | Easy |
 | 10 | [Range Sum Query - Mutable](https://leetcode.com/problems/range-sum-query-mutable) | Medium |
 | 11 | [Count of Range Sum](https://leetcode.com/problems/count-of-range-sum) | Hard |
+| 12 | [Random Pick with Weight](https://leetcode.com/problems/random-pick-with-weight) (Oct 2026) | Medium |
+| 13 | [Design Spreadsheet](https://leetcode.com/problems/design-spreadsheet) (onsite, Oct 2026) | Medium |
 
 Segment tree / BIT problems are a Google-distinctive category rarely seen at other FAANG companies.
 
@@ -660,7 +837,7 @@ Segment tree / BIT problems are a Google-distinctive category rarely seen at oth
 
 | No. | Problem | Round | Description |
 | --- | ------- | ----- | ----------- |
-| 1 | Restaurant waitlist data structure | L4 phone screen | addGroup, group leaves anytime, seat best group for a table size by arrival order + size |
+| 1 | Restaurant waitlist data structure (still asked Nov 2026) | L4 phone screen | addGroup, group leaves anytime, seat best group for a table size by arrival order + size |
 | 2 | Number of lakes on an island | L4 phone screen | Grid of water/land; given one land coordinate, count enclosed lakes (flood-fill variant) |
 | 3 | Root an undirected acyclic graph as a binary tree | Phone screen | Nodes have <=3 edges; find a node that, when rooted, yields a valid binary tree |
 | 4 | Alternating-color tree root | Phone screen | Graph nodes colored black/white; choose root so colors alternate per layer |
@@ -683,6 +860,23 @@ Segment tree / BIT problems are a Google-distinctive category rarely seen at oth
 | 21 | Rectangle increments on a grid | Coding, Jul 2026 | Apply many inclusive rectangle +1 updates to an n x n grid and return final counts per cell; 2D difference array then prefix sums |
 | 22 | Three path tasks on a weighted binary grid | Senior onsite, Jul 2026 | Top-to-bottom reachability, deterministic enumeration of simple paths, then minimum-cost weighted path on a blocked grid (BFS, backtracking, Dijkstra) |
 | 23 | Timed train schedule reachability | In-person onsite, Oct 2026 | Trains are (from, to, departure, arrival). Decide whether you can get from station A to station B, where a train can only be boarded at or after you reach its departure station |
+| 24 | Minimum hand movements on a piano | Phone and onsite, Dec 2026 | Play notes in order; a resting hand covers any keys whose range fits inside the span. Initial placement is free, count the moves (greedy on the running minimum and maximum) |
+| 25 | Is this Mahjong hand a winner? | Phone screen, Dec 2026 | 14 single-suit tiles, values 1 to 9 with at most four of each; decide whether the whole hand forms a winning set (backtracking over counts) |
+| 26 | Move pieces past walls and around a circular board | Phone and onsite, Dec 2026 | L moves left and R moves right into empty cells and pieces cannot cross; decide whether one board can become another, then add walls and wraparound |
+| 27 | Super prime cut numbers | Intern phone screen, Dec 2026 | Primes below 10 qualify; a larger number qualifies if it is prime and still qualifies after dropping its last digit. Generate them instead of testing every number |
+| 28 | Stored ranges with point queries | Phone screen, Dec 2026 | add_range with inclusive ends, then answer whether a point is covered by any range |
+| 29 | Top K largest files in a directory tree | Onsite, Dec 2026 | The file system can be explored only through two supplied calls, and the size call raises an error on directories; traverse and keep a heap of size K |
+| 30 | Expand %key% placeholders | Phone and onsite, Nov 2026 | Replace every placeholder in a template with its mapped value |
+| 31 | Consolidate employee shifts | Phone and onsite, Nov 2026 | Given {name, start, end} half-open shifts, return the longest segments during which the set of on-call people does not change (sweep line) |
+| 32 | Server distances with failures and a failure radius | Phone screen, ML engineer, Nov 2026 | Unweighted server network: shortest distances, then the same when servers fail, then when a failure takes out everything within a radius (multi-source BFS) |
+| 33 | Swipe keyboard word matching | Onsite, Nov 2026 | The swiped string holds the intended letters in order mixed with letters the finger crossed; find the words that match |
+| 34 | Price lookup at query timestamps | Phone screen, Nov 2026 | Price changes sorted by time; return the price in effect at each query time (binary search, or a merge if queries are sorted) |
+| 35 | Assign people to apartments by housemate preference | Phone screen, Nov 2026 | Some people want housemates and some want to live alone; there are always enough rooms, but not always of the right kind |
+| 36 | Mean intersection over union of bounding boxes | Phone screen, Nov 2026 | Score predicted boxes against ground truth for one image |
+| 37 | Longest matrix path with momentum | Onsite, Oct 2026 | The first step may go only to an equal or lower height; the height allowed next depends on the step before it, so the state needs more than the cell |
+| 38 | Perfect wake numbers | Phone and onsite, Oct 2026 | No zero, no repeated digit, no interior digit smaller than both neighbors; validate one number, then count them |
+| 39 | Rebuild one parent sequence | Onsite, Oct 2026 | Merge several ordered sequences into one that contains every entity once and respects every relative order, or report a contradiction (topological sort) |
+| 40 | Plant connected crop regions | Onsite, Oct 2026 | Fill every cell of a garden with K crops in given counts so that each crop forms one connected region |
 
 ### Google System Design
 
@@ -697,12 +891,20 @@ Segment tree / BIT problems are a Google-distinctive category rarely seen at oth
 | 7 | Polite distributed web crawler for ~10B pages with periodic recrawl | Host-aware frontier, robots.txt, dedup, politeness limits (Senior, Aug 2026) |
 | 8 | Music recommendation system with an LLM agent in the loop | Candidate generation, ranking, feedback loops, cold start, diversity, offline and online evaluation (Aug 2026) |
 | 9 | Review ingestion platform that summarizes reviews with an LLM for an internal dashboard | Trust and safety, prompt injection, data sanitization, PII handling (in-person onsite, Oct 2026) |
+| 10 | Rate limiter for AI-agent billing tokens | The limited resource is model tokens, not requests, and true usage is known only after the call: reserve, then reconcile (onsite, Oct 2026) |
+| 11 | Customer service with a virtual agent and human escalation | Carrying the conversation across the handoff, agent routing and queues (onsite, Oct 2026) |
 
 ---
 
 ## Microsoft
 
-> **2025-2026 Trends**: Depth over speed. Higher proportion of backtracking and linked list problems (~29% linked lists). Design-heavy follow-ups standard. **New in 2026**: Process is stable but compressed. Codility/HackerRank-style OA (2 mediums) then 4 virtual onsite rounds usually on a single day; SDE2 loops = 2-3 DSA rounds + LLD + HLD + hiring-manager round. The **"As Appropriate" (AA) round** is formalized, run by Principal EMs, routing candidates into gap-probe / behavioral deep-dive / sell-Microsoft modes; ~85% of candidates reaching AA get offers, but it retains veto power. Behavioral "growth mindset" scoring is now level-banded (L60-62 vs L63-64 vs L65+). **AI-assisted coding rounds are org-specific, not universal**: mostly CoreAI/Copilot-adjacent teams, where you get a dev environment with GitHub Copilot and are evaluated on whether you validate suggestions, keep code readable, and debug incomplete AI output. Ask your recruiter whether your loop includes it. Post-2025 layoffs: junior SDE openings compressed; AI Engineer (Foundry), M365 Copilot Developer, and Azure Architect tracks expanded, adding ML fundamentals, RAG/grounding, multi-agent orchestration, and responsible-AI scenarios. **July-September 2026 reports**: in AI-assisted rounds candidates chose among GitHub Copilot, Claude, Claude Code and ChatGPT inside a HackerRank-linked session and were told not to paste the whole question into the assistant; a repository-based variant runs in a local IDE with Git and tests, and candidates lost time to cloning and AI-account setup. Senior screens can be short and concurrency-heavy (about 25 minutes to hand-code a bounded per-key ordered executor). Ads senior loops in September 2026 were three rounds: system design, one DSA problem, behavioral plus project deep dive. Teams working on AI trust ask a behavioral question on your view of AI tooling.
+> **2025-2026 Trends**: Depth over speed. Higher proportion of backtracking and linked list problems (~29% linked lists). Design-heavy follow-ups standard.
+>
+> **New in 2026**: Process is stable but compressed. Codility/HackerRank-style OA (2 mediums) then 4 virtual onsite rounds usually on a single day; SDE2 loops = 2-3 DSA rounds + LLD + HLD + hiring-manager round. The **"As Appropriate" (AA) round** is formalized, run by Principal EMs, routing candidates into gap-probe / behavioral deep-dive / sell-Microsoft modes; ~85% of candidates reaching AA get offers, but it retains veto power. Behavioral "growth mindset" scoring is now level-banded (L60-62 vs L63-64 vs L65+).
+>
+> **AI-assisted coding rounds are org-specific, not universal**: mostly CoreAI/Copilot-adjacent teams, where you get a dev environment with GitHub Copilot and are evaluated on whether you validate suggestions, keep code readable, and debug incomplete AI output. Ask your recruiter whether your loop includes it. An October 2026 CoreAI intern loop ran one traditional coding round, one AI-assisted round, and a system design plus behavioral round. Post-2025 layoffs: junior SDE openings compressed; AI Engineer (Foundry), M365 Copilot Developer, and Azure Architect tracks expanded, adding ML fundamentals, RAG/grounding, multi-agent orchestration, and responsible-AI scenarios.
+>
+> **July-September 2026 reports**: in AI-assisted rounds candidates chose among GitHub Copilot, Claude, Claude Code and ChatGPT inside a HackerRank-linked session and were told not to paste the whole question into the assistant; a repository-based variant runs in a local IDE with Git and tests, and candidates lost time to cloning and AI-account setup. Senior screens can be short and concurrency-heavy (about 25 minutes to hand-code a bounded per-key ordered executor). Ads senior loops in September 2026 were three rounds: system design, one DSA problem, behavioral plus project deep dive. Teams working on AI trust ask a behavioral question on your view of AI tooling.
 
 ### Microsoft Arrays and Strings
 
@@ -800,7 +1002,11 @@ Segment tree / BIT problems are a Google-distinctive category rarely seen at oth
 
 ## LinkedIn
 
-> **2025-2026 Trends**: The **AI-enabled coding interview is now part of the standard SWE loop**: one of the two coding rounds is replaced by an AI-assisted round on CoderPad with an AI chat panel (choice of models, typically Claude/Opus tiers). The AI **cannot edit code directly**: you paste and verify. Graded on a **4-point scale where 3 passes**, relative to other candidates; interviewers score whether you direct and verify the AI (prompt -> review -> run -> confirm), not whether you can avoid it. **Follow-ups are the real bar**: after working code, questioning pivots to concurrency/thread safety (most common), scaling behavior, malformed input, and production readiness. That's where candidates struggle. Loop: screening (often LC medium + SQL for some roles) -> onsite of 2 coding (1 AI-enabled) + system design + "craftsmanship" (code quality/engineering practices) + hiring manager. Staff loops: 3 DSA (up to LC Hard) + 2 system design + managerial. LinkedIn's classic tagged set still dominates, now wrapped with AI-era production follow-ups. **Reported Aug to Sep 2026**: an **elimination round** (two quick tree problems such as Maximum Depth of Binary Tree and Zigzag Level Order Traversal) now precedes the IC2 onsite; the onsite is system design + coding + AI coding + project deep dive ("Technical Communication") + hiring manager; and the AI round is a graded ladder of four escalating tasks on one problem (standard LRU, add TTL, extend again, make it thread-safe) where finishing two of four is common. Candidates report choosing Claude Opus from the CoderPad model menu.
+> **2025-2026 Trends**: The **AI-enabled coding interview is now part of the standard SWE loop**: one of the two coding rounds is replaced by an AI-assisted round on CoderPad with an AI chat panel (choice of models, typically Claude/Opus tiers). In most reports the AI answers in chat and you paste and verify; a few October 2026 reports describe it writing into the editor. Graded on a **4-point scale where 3 passes**, relative to other candidates; interviewers score whether you direct and verify the AI (prompt -> review -> run -> confirm), not whether you can avoid it. **Follow-ups are the real bar**: after working code, questioning pivots to concurrency/thread safety (most common), scaling behavior, malformed input, and production readiness. That's where candidates struggle. Loop: screening (often LC medium + SQL for some roles) -> onsite of 2 coding (1 AI-enabled) + system design + "craftsmanship" (code quality/engineering practices) + hiring manager. Staff loops: 3 DSA (up to LC Hard) + 2 system design + managerial. LinkedIn's classic tagged set still dominates, now wrapped with AI-era production follow-ups.
+>
+> **Reported Aug to Sep 2026**: an **elimination round** (two quick tree problems such as Maximum Depth of Binary Tree and Zigzag Level Order Traversal) now precedes the IC2 onsite; the onsite is system design + coding + AI coding + project deep dive ("Technical Communication") + hiring manager; and the AI round is a graded ladder of four escalating tasks on one problem (standard LRU, add TTL, extend again, make it thread-safe) where finishing two of four is common.
+>
+> **October 2026**: pick a fast model. An interviewer says the largest one is usually too slow to finish in time, and a candidate who planned at length before running the agent got through only part of the ladder. Interviewers check whether you reviewed the code by hand and whether it is ready for production.
 
 ### LinkedIn Data Structure Design
 
@@ -868,6 +1074,10 @@ Segment tree / BIT problems are a Google-distinctive category rarely seen at oth
 | 9 | LRU Cache ladder: standard LRU, then add TTL, then a third extension, then make it thread-safe | AI-Enabled Round | Four graded tasks on one problem in CoderPad with model choice (candidate picked Claude Opus); finishing 2 of 4 is typical, Aug 2026 |
 | 10 | Inverse-depth weighted sum of a nested integer list (Nested List Weight Sum II) with a one-pass DFS follow-up | Trees / Recursion | Phone screen, Sep 2026, second problem after the n-ary tree merge |
 | 11 | "Minimum Length Substring" | Strings / Sliding Window | IC2 onsite DSA round, Sep 2026 |
+| 12 | Distance to the nearest fire station, then residential pricing | AI-Enabled Round | Onsite, Oct 2026: one multi-source search beats a separate search from each station; follow-ups price each home by distance |
+| 13 | Scheduling problem built around an interval tree | AI-Enabled Round | Onsite, Aug 2026 |
+| 14 | Roll a die with given side probabilities | Probability / Data Coding | ML onsite, Oct 2026: follow-ups on corner cases, paired with an interval-merging problem |
+| 15 | Train-ride throughput in an amusement park | Simulation | Onsite, Oct 2026 |
 
 ### LinkedIn System Design
 
@@ -879,12 +1089,18 @@ Segment tree / BIT problems are a Google-distinctive category rarely seen at oth
 | 4 | Feed ranking, messaging, job-recommendation systems | Recurring domain themes |
 | 5 | Design Google Calendar | Architecture, scalability, design rationale (IC2 onsite, Sep 2026) |
 | 6 | Collect user activity events and answer queries over the last minute, hour and day | Time-windowed aggregation (onsite, Aug 2026) |
+| 7 | Design a pull request approval service | One repository first, then many: rule evaluation, caching and pre-warming (onsite, Oct 2026) |
+| 8 | Design CI job scheduling | Queues, isolation, retries, fairness between teams (onsite, Oct 2026) |
 
 ---
 
 ## OpenAI
 
-> **2025-2026 Trends**: Production over puzzles. Problems drawn from a fixed bank of ~8 core challenges with progressive difficulty layers, and the bank churns (Dependency Version Finder is a new entrant). Python strongly recommended. Coding bar is non-negotiable. Interviewers expect you to "fly through" problems, candidates report typing the whole 60 minutes. **New in 2026**: (1) **Agentic coding round (beta)**: you get an existing codebase and must add features scoped "too large and complex to tackle by hand," so you are *expected* to drive an AI coding agent. This is the **only live round** where AI use is permitted, every other interview strictly prohibits it. (The take-home is the one other carve-out, and only for Applied AI roles; see below.) Not all candidates get it while in beta. (2) The 48-hour take-home is now widely reported as a **paid work trial (~$1,000)** under NDA, scoped for ~3-6 hours of work and graded like a senior engineer's PR review, **"missing test coverage" is the single most-cited rejection reason**, and a design doc explaining tradeoffs is expected. AI tooling is allowed for Applied AI roles, restricted for Core Infra/Research. (3) Official candidate guide published: final loop is 4-6 hours with 4-6 people over 1-2 days; engineering criteria are explicitly "well-designed solutions, high-quality code, optimal performance, good test coverage." Loop = 2 coding + 1 system design + behavioral + hiring manager, plus a 45-min project presentation round (deep defense of a personal project). System design interviewers push 10x/100x/1000x scaling, fault tolerance, and idempotency. **Jul-Sep 2026 reports**: the coding bank has widened well past eight prompts; aggregated candidate reports list 30+ distinct coding problems with 2026 sightings. The grid disease-spread simulation is now the single most-reported prompt (60+ reports), and newer entrants include a turn-based combat OOP problem, a social network with temporal queries, an IPv4/CIDR iterator, a delayed-feedback binary search and a dependency-aware concurrent tool scheduler. Design prompts from the same window: Sora video-generation scheduling, a cloud IDE/devbox service, online chess with ELO matchmaking, and command dispatch for unreliable devices. Recruiter screens ask for your view on AGI and AI safety alongside "why OpenAI" and why you are leaving your current role.
+> **2025-2026 Trends**: Production over puzzles. Problems come from a rotating bank with progressive difficulty layers. Python strongly recommended. The coding bar is non-negotiable: interviewers expect you to "fly through" problems, and candidates report typing the whole 60 minutes.
+>
+> **New in 2026**: (1) **Agentic coding round (beta)**: you get an existing codebase and must add features scoped "too large and complex to tackle by hand", so you are *expected* to drive an AI coding agent. This is the live format where AI use is permitted; traditional coding rounds prohibit it. (The take-home is the other carve-out, for Applied AI roles; see below.) Since October 2026 some candidates are offered a choice for the technical screen: a traditional 60-minute interview or a 60-minute agentic one on an unfamiliar Python codebase. (2) The 48-hour take-home is now widely reported as a **paid work trial (~$1,000)** under NDA, scoped for ~3-6 hours of work and graded like a senior engineer's PR review, **"missing test coverage" is the single most-cited rejection reason**. A design doc explaining tradeoffs is expected. AI tooling is allowed for Applied AI roles, restricted for Core Infra/Research. (3) Official candidate guide published: final loop is 4-6 hours with 4-6 people over 1-2 days; engineering criteria are explicitly "well-designed solutions, high-quality code, optimal performance, good test coverage." Loop = 2 coding + 1 system design + behavioral + hiring manager, plus a 45-min project presentation round (deep defense of a personal project). System design interviewers push 10x/100x/1000x scaling, fault tolerance, and idempotency.
+>
+> **Jul-Sep 2026 reports**: the coding bank is wide. One public tracker lists 36 active coding prompts, 19 design prompts and 8 ML coding prompts as of December 2026. The grid disease-spread simulation is now the single most-reported prompt (60+ reports), and newer entrants include a turn-based combat OOP problem, a social network with temporal queries, an IPv4/CIDR iterator, a delayed-feedback binary search and a dependency-aware concurrent tool scheduler. Design prompts from the same window: Sora video-generation scheduling, a cloud IDE/devbox service, online chess with ELO matchmaking, and command dispatch for unreliable devices. Recruiter screens ask for your view on AGI and AI safety alongside "why OpenAI" and why you are leaving your current role.
 
 ### OpenAI Core Custom Problems
 
@@ -917,8 +1133,8 @@ These are unique to OpenAI and not standard LeetCode problems.
 | 23 | Social Network with Temporal Queries | Medium-Hard | Design / Snapshots | SocialNetwork class in three graded parts: follow/unfollow with snapshots, then follower/followee queries as of a past time, then recommendations. 18 reports through Aug 2026 |
 | 24 | IPv4 / CIDR Iterator | Medium | Iterator / Bit Manipulation | Multi-part Python iterator (`__init__`, `__iter__`, `__next__`) that walks IPv4 addresses forward from a start address, then CIDR ranges; each part unlocks after tests pass. 17 reports through Jul 2026 |
 | 25 | Toy Language: Type Inference and AST | Hard | Parsing / Type Systems | Variant of the toy interpreter: two graded parts in 60 or 75 min, build the AST then infer types. 32 reports through Jul 2026 |
-| 26 | Three-Card Game Ranking | Medium | OOP / Refactoring | Technical screen, Sep 2026: deal three cards per player from one shuffled deck, rank hands (three of a kind > pair > high card, with tie-breaks), then add a flush category above pair and refactor so the ranking rules stay centralized; deterministic dealing for tests expected |
-| 27 | Hidden Number with One-Call-Delayed Feedback | Hard | Binary Search (custom) | Find a hidden integer in [1, n] when `check(g)` returns the comparison result for the previous guess; first a correct delayed binary search, then minimize worst-case calls as a function of n. Reported Aug and Sep 2026 |
+| 26 | Three-Card Game Ranking | Medium | OOP / Refactoring | Technical screen, Sep 2026: deal three cards per player from one shuffled deck, rank hands (three of a kind > pair > high card, with tie-breaks), then add a flush category above pair and refactor so the ranking rules stay centralized; deterministic dealing for tests expected. A Nov 2026 version simulates the whole hand with fold rules |
+| 27 | Hidden Number with One-Call-Delayed Feedback | Hard | Binary Search (custom) | Find a hidden integer in [1, n] when `check(g)` returns the comparison result for the previous guess; first a correct delayed binary search, then minimize worst-case calls as a function of n. Reported Aug to Nov 2026 |
 | 28 | Dependency-Aware Concurrent Tool Scheduler | Hard | Concurrency / DAG | Technical screen, Aug 2026: validated per-agent tool-call DAGs, a global execution limit, fair ready queues, atomic state transitions, retries, failure propagation, cancellation and clean shutdown |
 | 29 | Lexicographically Smallest Topological Order | Medium | Graph | Deterministic topological sort of a dependency graph (smallest valid ordering, empty result on a cycle); handle duplicate edges and isolated nodes. Reported Aug and Sep 2026 |
 | 30 | Dynamic Human Labeling Task Scheduler | Medium-Hard | Design / Scheduling | Assign labeling tasks to human labelers as both arrive; two graded parts in 60 min. Reporters cite sheer code volume as the main difficulty. 3 reports through Jul 2026 |
@@ -930,7 +1146,13 @@ These are unique to OpenAI and not standard LeetCode problems.
 | 36 | Follow One-Way Links to the Endpoint (Oct 2026) | Hard | Graph / Cycle Detection | Follow links between nodes to the endpoint, or return the last node before a loop closes |
 | 37 | Cheapest Daily Shirt Colors (Oct 2026) | Hard | Dynamic Programming | Minimise the total cost of one colour per day with no colour on consecutive days, a [Paint House](https://leetcode.com/problems/paint-house) variant |
 | 38 | Microorganism Eating Simulation (Oct 2026) | Hard | Simulation | Organisms eat their neighbours in left-to-right rounds; return the largest survivor |
-| 39 | Plant Infection Grid (Sep 2026) | Hard | Simulation / BFS | Infection spreads across a grid with immune plants and expiring immunity; count the days until it stabilises |
+| 39 | Rectangle Board with Point Queries and Undo (Nov 2026) | Medium-Hard | Design / State | Place rectangles on a 2D board and answer which one covers a point, then add undo, then a replace operation; the difficulty is keeping the design open for the next part |
+| 40 | Alert Router with Nested Routes (Nov 2026) | Medium | Parsing / Trees | Alerts carry labels, routes carry matchers and child routes; return the receivers each alert reaches |
+| 41 | Elevator Simulation (Nov 2026) | Medium-Hard | Simulation | One elevator, discrete ticks; implement the single function that decides what the elevator does on each tick |
+| 42 | Vector Store with a Checkpointed Linked List (Oct 2026) | Hard | Data Structures | Onsite. An ordered, growable sequence read by index, backed by a linked list with checkpoints so reads do not walk the whole list |
+| 43 | Repair a Python Job Scheduler from Bug Reports (Oct 2026) | Hard | Debugging | For each report find the cause, write a test that reproduces it, then fix it |
+| 44 | Count Paths Visiting One Shop of Each Type (OA, Oct 2026) | Medium-Hard | Counting / DP | Count the routes that visit each of four shop types |
+| 45 | Android Rating Card in Jetpack Compose (Nov 2026) | Medium | Mobile UI | Pick stars, write a review, submit, then show a different confirmation state |
 
 **Progressive layers reported in 2026**: *Resumable Iterator* now runs up to 6 parts (lists -> multi-file with empty files -> async/coroutines -> 2D -> 3D iterators). *CD Directory Navigation* adds `~` home-dir handling and symlink resolution with cycle detection. *GPU Credit Allocation* uses half-open intervals `[start, expiration)`, consumes soonest-expiring first (heap/queue), and must answer balance queries at an arbitrary timestamp.
 
@@ -977,10 +1199,12 @@ These are unique to OpenAI and not standard LeetCode problems.
 | 16 | Design online chess with ELO-based matchmaking | Real-time move delivery, matchmaking queues, game-state persistence, reconnects; 19 reports through Aug 2026 |
 | 17 | Design a cloud IDE / devbox service (on-demand remote dev environments with automatic cleanup) | Lifecycle (create, connect, suspend, resume, idle shutdown), control plane, fast provisioning for large repos, persistent workspace vs ephemeral compute, isolation; 50 min design + 10 min questions; 16 reports through Sep 2026 |
 | 18 | Design a crossword / word-puzzle solver service | Dictionary indexing, constraint search, caching; 9 reports through Aug 2026 |
-| 19 | Design command dispatch and telemetry reconciliation for unreliable smart-grid devices | At-least-once delivery, acks, state reconciliation, offline devices; senior+ loops, Aug 2026 |
-| 20 | Design an image-sharing service with deduplication | Upload/download paths, content-hash dedup, CDN; reported Aug 2026 |
-| 21 | Design a real-time multiplayer typing race | Fair matchmaking for 2-8 players, typo freezes, live progress fan-out; reported Oct 2026 |
-| 22 | Design power-grid device monitoring over an unreliable public internet | Lost, delayed and duplicated status reports, idempotent ingestion, alerting; reported Sep 2026 |
+| 19 | Design command dispatch and telemetry reconciliation for unreliable smart-grid devices | At-least-once delivery, acks, state reconciliation, lost, delayed and duplicated status reports, offline devices; senior+ loops, Aug to Nov 2026 |
+| 20 | Design an image-sharing service with deduplication | Upload/download paths, content-hash dedup, CDN; reported Aug to Nov 2026 |
+| 21 | Design a real-time multiplayer typing race | Fair matchmaking for 2-8 players, typo freezes, live progress fan-out, players who disconnect; reported Oct and Nov 2026 |
+| 22 | Design a Steam-like game platform | Publisher uploads, purchases, large downloads and patches, refunds; reported Oct 2026 |
+| 23 | Design a log collection platform for IoT devices | Intermittent connectivity, buffering on the device, ingestion and query paths; reported Sep 2026 |
+| 24 | Design multi-region infrastructure provisioning (Terraform-like) | Desired vs actual state, plan and apply, dependency order, partial failure; reported Aug 2026 |
 
 ### OpenAI ML and AI Technical
 
@@ -1003,6 +1227,10 @@ These are unique to OpenAI and not standard LeetCode problems.
 | 15 | Shannon entropy of the softmax distribution from raw logits: numerically stable (log-sum-exp), then a streaming variant (Jul 2026) | Numerics / ML Coding |
 | 16 | Matrix prefix products with backprop, then parallelize with a Hillis-Steele scan; 75-min ML coding round in four graded parts (8 reports through Aug 2026) | ML Coding / Parallel Algorithms |
 | 17 | Debug a Transformer implementation, then implement a KV cache for decoding (MLE, Sep 2026) | ML Debugging / Inference |
+| 18 | Train a classifier on labels from unreliable annotators: estimate annotator quality, then use it (60-min notebook, Nov 2026) | ML Coding / Noisy Labels |
+| 19 | Simulate a point light source hitting a wall and explain why the hit positions follow a Cauchy distribution (Nov 2026) | Statistics / Simulation |
+| 20 | MNIST: bound the cross-entropy loss for a correct and an incorrect prediction, then implement the ACE calibration metric (Nov 2026) | Evaluation / Calibration |
+| 21 | Cross-entropy loss with a mask and label smoothing (Jul 2026) | ML Coding |
 
 **Transformer bug-fixing specifics**: planted bugs include position-embedding init, mask values, missing `loss.backward()`, and wrong `nn.Linear` dims; follow-up discussion covers KV-cache optimization.
 
@@ -1010,15 +1238,23 @@ These are unique to OpenAI and not standard LeetCode problems.
 
 ## Anthropic
 
-> **2025-2026 Trends**: CodeSignal OA (90 min) then a 4-6 hour onsite with 4-6 rounds. Python expected. Live rounds moved to **CodeSignal** (replacing Replit), screen-share via Google Meet, and code must actually run. **Split AI policy**: AI tools are prohibited in most live interviews (candidates have been dropped for AI use), but **explicitly permitted on the performance take-home**. **New since mid-2026**: some onsites run an AI-assisted round in a VS Code-like environment with Claude Code available. You explain what each of four pull requests solves, comment on each, then pick one and improve it; one August 2026 report says TypeScript was required. On October 28, 2026 engineering manager Felix Rieseberg said he has stopped using traditional coding interviews for his team, scanning resumes and portfolios for prototypes instead. That is a team practice, not stated company policy. Google/Stack Overflow are allowed in live coding. Anthropic reportedly uses LLMs to analyze OA submissions for test-gaming patterns.
+> **2025-2026 Trends**: CodeSignal OA (90 min) then a 4-6 hour onsite with 4-6 rounds. Python expected. Live rounds moved to **CodeSignal** (replacing Replit), screen-share via Google Meet, and code must actually run.
+>
+> **Split AI policy**: AI tools are prohibited in most live interviews (candidates have been dropped for AI use), but **explicitly permitted on the performance take-home**.
+>
+> **New since mid-2026**: some onsites run an AI-assisted round in a VS Code-like environment with Claude Code available. You explain what each of four pull requests solves, comment on each, then pick one and improve it; one August 2026 report says TypeScript was required. On October 28, 2026 engineering manager Felix Rieseberg said he has stopped using traditional coding interviews for his team, scanning resumes and portfolios for prototypes instead. That is a team practice, not stated company policy. Google/Stack Overflow are allowed in live coding. Anthropic reportedly uses LLMs to analyze OA submissions for test-gaming patterns.
 >
 > **The performance take-home has been redesigned three times because Claude kept beating it** (Anthropic engineering blog + TechCrunch, Jan 2026): V1 (2024) was a 4-hour simulated-accelerator optimization (multicore, SIMD, VLIW); V2 (mid-2025) was cut to 2 hours after Claude Opus 4 outperformed most humans; V3 (late 2025) is a fully redesigned Zachtronics-puzzle-style constrained instruction set where you minimize instruction count with **no built-in debugging tools, building your own tooling is part of the test**. In Anthropic's words, "we no longer had a way to distinguish between the output of our top candidates and our most capable model." The original is open-sourced at [anthropics/original_performance_takehome](https://github.com/anthropics/original_performance_takehome).
 >
-> **Transparent question bank**: recruiters tell you which prompt family you'll get days before the round; the live-coding bank is only ~6 questions. Scheduling emails describe "a pure programming problem solving interview which doesn't benefit from memorizing standard algorithms." **OA cutoff signals**: HR reportedly states 480 as the cutoff, but community reports put the realistic bar near 600. Candidates at 540-590 report not advancing, and near-perfect scores are still rejected under holistic review. **Values/Culture round (45 min)** is universal, identical across all roles and levels, and remains the #1 failure point. NOT behavioral/STAR. It evaluates holding complexity, admitting knowledge gaps, second-order reasoning, and intellectual honesty; scripted STAR stories are the top failure mode, and measured skepticism about the mission scores better than performed enthusiasm. Prep material: Core Views on AI Safety + the Responsible Scaling Policy. **Jul-Sep 2026 updates**: (1) A new phone-screen round, "Agents / Coding with LLMs", has you write code with an LLM as a building block: implement an agent loop with multi-step tool calling against the Anthropic API and prompt it through a task; the recruiter brief asks for conceptual familiarity with tool use and agent loops in the API. (2) The reapply wait after a rejection moved from six months to 12, no feedback is given, and team matching (the last stage before an offer) runs 2-8 weeks with little communication. (3) Values-round prompts reported Aug-Sep 2026: name the most important AI safety risk; would you delay a risky breakthrough; how you would react if your equity became worthless; a conflict about values; a strongly held view that proved wrong. Recruiter screens now ask what AI safety means to you and how AI could be misused.
+> **Transparent question bank**: recruiters tell you which prompt family you'll get days before the round; the live-coding bank is small (one public tracker lists 11 live coding prompts and 6 online assessments as of December 2026). Scheduling emails describe "a pure programming problem solving interview which doesn't benefit from memorizing standard algorithms."
+>
+> **OA cutoff signals**: HR reportedly states 480 as the cutoff, but community reports put the realistic bar near 600. Candidates at 540-590 report not advancing, and near-perfect scores are still rejected under holistic review.
+>
+> **Values/Culture round (45 min)** is universal, identical across all roles and levels, and remains the #1 failure point. It is not a behavioral/STAR round: it evaluates holding complexity, admitting knowledge gaps, second-order reasoning, and intellectual honesty; scripted STAR stories are the top failure mode, and measured skepticism about the mission scores better than performed enthusiasm. Prep material: Core Views on AI Safety + the Responsible Scaling Policy. **Jul-Sep 2026 updates**: (1) A new phone-screen round, "Agents / Coding with LLMs", has you write code with an LLM as a building block: implement an agent loop with multi-step tool calling against the Anthropic API and prompt it through a task; the recruiter brief asks for conceptual familiarity with tool use and agent loops in the API. (2) The reapply wait after a rejection moved from six months to 12, no feedback is given, and team matching (the last stage before an offer) runs 2-8 weeks with little communication. (3) Values-round prompts reported Aug-Sep 2026: name the most important AI safety risk; would you delay a risky breakthrough; how you would react if your equity became worthless; a conflict about values; a strongly held view that proved wrong. Recruiter screens now ask what AI safety means to you and how AI could be misused.
 
 ### Anthropic Core Custom Coding Problems
 
-These are Anthropic's own custom problems. Not LeetCode. Each has multiple difficulty layers added progressively.
+These are Anthropic's own problems, not LeetCode ones. Each has multiple difficulty layers added progressively.
 
 | No. | Problem | Difficulty | Category | Details |
 | --- | ------- | ---------- | -------- | ------- |
@@ -1045,7 +1281,11 @@ These are Anthropic's own custom problems. Not LeetCode. Each has multiple diffi
 | 21 | Cloud File Storage System (OA, through Jul 2026) | Medium | Progressive OA | Toy cloud storage simulation using only the standard library, four CodeSignal levels all visible from the start; sibling of the File System OA |
 | 22 | Streaming Token Usage Cost Calculator (Jul 2026) | Hard | Parsing / Numerics | Exact billing for LLM API requests with separate input and output token prices; treat streaming chunk deltas and non-streaming totals consistently, reject malformed counts, avoid floating-point drift, handle empty and very large workloads |
 | 23 | Distributed Sorting Around a Helper Contract (Aug 2026) | Hard | Distributed Systems | Onsite sibling of distributed mode/median: workers each hold a shard and a distributed-computation helper API whose signatures, data placement and delivery guarantees are deliberately unspecified. State assumptions, then cover partitioning, redistribution, local sort and merge, skew and duplicate handling, and failure behavior |
-| 24 | Review Four Pull Requests with Claude Code (Aug 2026) | Hard | AI-Assisted Code Review | Onsite: with an online VS Code environment, a GitHub-like site and Claude Code available, explain the problem each of four PRs solves and comment on it, then choose one and improve it. TypeScript required in the reported loop |
+| 24 | Review Four Pull Requests with Claude Code (Aug 2026) | Hard | AI-Assisted Code Review | Onsite: with an online VS Code environment, a GitHub-like site and Claude Code available, explain the problem each of four PRs solves and comment on it, then choose one and improve it. TypeScript required in the reported loops. An Oct 2026 report puts it at 55 minutes: decide which changes should be blocked and why, then fix one |
+| 25 | Repair a Stock-Trading Agent Loop (Oct 2026) | Medium-Hard | Agentic Coding | Starter code calls an LLM API with tool schemas and Python functions to answer questions about prices and purchase costs; find why it fails and fix it |
+| 26 | Fair Coin from an Unfair Coin (Nov 2026) | Medium | Probability | Produce a fair result from a coin of unknown bias, then build on it over four parts |
+| 27 | Hashtag Selector (frontend phone screen, Nov 2026) | Medium | Frontend | Autocomplete input: suggestions while typing, then picking one |
+| 28 | DNS Resolver (OA, Jun 2026) | Medium-Hard | Progressive OA | Four-level CodeSignal exercise in the same style as the banking and database assessments |
 
 **Progressive layers reported in 2026**: *Bank Ledger* now adds delayed cashback and spending-analytics levels. *LRU Cache* goes beyond the bugfix to demand durability, survive a process restart and restore usage order from disk. *Web Crawler* runs up to 7 follow-up levels: single-threaded BFS with `htmlParser.getUrls(url)` -> threads/processes/async -> a GIL discussion -> multi-machine scaling. *Greedy Tokenizer* uses longest-match tokenization against a vocabulary with unknown-token merging, and also appears as a code-review exercise. **Sep 2026 layers**: the *LRU Cache* durability step is now specified as a write-ahead log (on-disk format, write ordering relative to the in-memory update, recovery from a partially written record, compaction or snapshots with an atomic switch-over). *Web Crawler* adds a same-hostname constraint with URL fragments stripped before dedup; follow-ups ask why a thread-safe set can still be misused in a check-then-fetch sequence and why an empty work queue does not mean the crawl is finished. *Distributed Mode/Median* adds a full distributed sort while minimizing traffic across the 10 nodes.
 
@@ -1080,10 +1320,11 @@ These are Anthropic's own custom problems. Not LeetCode. Each has multiple diffi
 | 9 | Design a batch preprocessing service for LLM training data | Prioritization, Kubernetes elastic scaling |
 | 10 | Design evaluation pipelines and a red-teaming workflow | Safety as a first-class requirement |
 | 11 | Design distribution of model weights (hundreds of GB) from object storage to GPU workers; variant: stream one large file to 1000+ machines | Chunking, fan-out topology (tree or peer-to-peer), bandwidth limits, integrity checks; 16 reports through Aug 2026 |
-| 12 | Design a prompt playground like the Anthropic Console | Product scoping plus UI/UX plus backend: prompt versioning, streaming, usage tracking; 15 reports through Aug 2026 |
+| 12 | Design a prompt playground like the Anthropic Console | Product scoping plus UI/UX plus backend: prompt versioning, streaming, usage tracking. Oct and Nov 2026 follow-ups: the same prompt saved from two tabs, and access to cached content after a share link is revoked |
 | 13 | Schedule one-GPU small-model and eight-GPU large-model inference on a shared GPU pool | Gang reservations, cache-safe batching, deadline-aware queues, fairness, backpressure, overload handling, workload simulation (MLE technical screen, Aug-Sep 2026) |
 | 14 | Design a real-time one-to-one chat system (web only) | Connection fan-out, ordering, presence, persistence; 7 reports through Aug 2026 |
 | 15 | Performance-model a sharded matrix multiply | FLOPs vs bytes vs network per shard, roofline analysis, which resource binds first (ML system design round, Sep 2026) |
+| 16 | Design a telemetry system | Ingestion, aggregation and query paths, cardinality, cost (phone screen, Sep 2026) |
 
 Anthropic's design rounds treat the safety/moderation layer as a first-class requirement and focus on AI/ML workloads rather than "design Twitter."
 
@@ -1108,7 +1349,13 @@ Anthropic's design rounds treat the safety/moderation layer as a first-class req
 
 ## Palantir
 
-> **2025-2026 Trends**: Unique 4-round format (you get 3 of 4: Decomposition, System Design, Re-engineering/Debugging, Coding). Each round includes 20 min behavioral. Loop: screen -> 60-min CodePair -> 3x60-min onsite -> hiring manager. **The OA is a 3-part practical HackerRank (~90 min): one coding + one SQL + one REST API/pagination task**: not pure DSA. Graph/BFS/DFS and hash map problems dominate, wrapped in narrative prompts that require extracting requirements before coding. **AI use is strictly prohibited in interviews**: a notable divergence from the industry's 2026 drift toward AI-assisted rounds. **New in 2026**: decomposition prompts have gone AI/LLM-flavored (LLM claim summarization for an insurer, a shipment-rerouting agent, retailer demand forecasting) alongside the classics. Design rounds treat correctness and fault tolerance as first-class constraints, data integrity, access control, auditability, failure modes. **Meritocracy Fellowship** (launched 2025) is an alternative pipeline for high-school grads (SAT >= 1460 / ACT >= 33, $5,400/mo, 4 months); the first cohort took 22 fellows from 500+ applicants, "more than a handful" converted to full-time offers in December 2025, and the second cohort runs August to December 2026. Fellows who excel interview for full-time roles without a degree. **Reported Jul to Aug 2026**: the FDE technical screen can itself pair a short LeetCode-style exercise with a long-file debugging task (multiple bugs), the FDE loop runs one decomposition round before the onsite and a second inside it alongside coding and the Learning interview, and candidates report about five weeks between the hiring-manager round and a decision. The intern OA has moved to a 3-part business-logic build (grocery coupon system) where rounding and stacking order decide the hidden tests.
+> **2025-2026 Trends**: Unique 4-round format (you get 3 of 4: Decomposition, System Design, Re-engineering/Debugging, Coding). Each round includes 20 min behavioral. Loop: screen -> 60-min CodePair -> 3x60-min onsite -> hiring manager.
+>
+> **The OA is a 3-part practical HackerRank (~90 min): one coding + one SQL + one REST API/pagination task**: not pure DSA. Graph/BFS/DFS and hash map problems dominate, wrapped in narrative prompts that require extracting requirements before coding. **AI use is strictly prohibited in interviews**: a notable divergence from the industry's 2026 drift toward AI-assisted rounds.
+>
+> **New in 2026**: decomposition prompts have gone AI/LLM-flavored (LLM claim summarization for an insurer, a shipment-rerouting agent, retailer demand forecasting) alongside the classics. Design rounds treat correctness and fault tolerance as first-class constraints, data integrity, access control, auditability, failure modes. **Meritocracy Fellowship** (launched 2025) is an alternative pipeline for high-school grads (SAT >= 1460 / ACT >= 33, $5,400/mo, 4 months); the first cohort took 22 fellows from 500+ applicants, "more than a handful" converted to full-time offers in December 2025, and the second cohort runs August to December 2026. Fellows who excel interview for full-time roles without a degree.
+>
+> **Reported Jul to Aug 2026**: the FDE technical screen can itself pair a short LeetCode-style exercise with a long-file debugging task (multiple bugs), the FDE loop runs one decomposition round before the onsite and a second inside it alongside coding and the Learning interview, and candidates report about five weeks between the hiring-manager round and a decision. The intern OA has moved to a 3-part business-logic build (grocery coupon system) where rounding and stacking order decide the hidden tests.
 
 ### Palantir Coding Problems
 
@@ -1144,6 +1391,8 @@ Anthropic's design rounds treat the safety/moderation layer as a first-class req
 | 3 | Finest Food Outlets | REST API | Fetch restaurant data from a paginated endpoint, aggregate JSON |
 | 4 | Grocery coupon system (3 parts, FDE intern OA, Aug 2026) | Coding (multi-part) | Part 1: percentage coupons on items priced in integer cents, round each item discount to the nearest cent with round(); Part 2: item and category discounts stack multiplicatively, item first, 80% cap per item; Part 3: choose discounts under a 20-point budget (item = 2 points, category = 5) to maximize savings and output the selection |
 
+**Phone screens reported October and November 2026** (about 40 minutes of coding): a session manager that keeps load balanced across servers; daily portfolio totals that carry the last known price forward; positions where two given words appear within k of each other; merging intervals with decimal endpoints and listing the gaps; merging k sorted arrays.
+
 ### Palantir System Design
 
 Palantir system design ties directly to their product domain:
@@ -1173,7 +1422,9 @@ Palantir system design ties directly to their product domain:
 
 ## Tesla
 
-> **2025-2026 Trends**: Greedy + string manipulation heavily tested (Reorganize String is most-asked). Prefix sum / subarray problems common. For embedded/firmware roles, expect C/C++ and real-time constraints. OA is ~85-90 min, 3 problems on Codility. **New in 2026**: take-homes have been **replaced by a ~60-min practical CoderPad screen** for many teams, and Tesla is shifting back toward in-person onsites for stronger live signal. **Googling and documentation are allowed during coding rounds; LLM/Copilot use is at interviewer discretion**: evaluators explicitly watch whether you critically review code rather than paste blindly. Questions are team-tied rather than generic LeetCode: Autopilot/firmware/energy loops add domain exercises (sensor data parsing, state machines, scheduling). Autopilot loops of up to 7 rounds reported. Difficulty across ~47 tracked problems: 8 Easy / 33 Medium / 6 Hard, with arrays+sorting the highest volume. August to September 2026 reports skew toward backend design prompts (Supercharger backend, CDN, order fulfillment, blob storage for build artifacts, video sharing) plus a hiring-manager infrastructure walk-through: trace a change from monorepo commit to over-the-air vehicle update. Some final-round candidates are asked to submit an "Evidence of Excellence" write-up, a one-to-two page summary of their most significant technical achievement.
+> **2025-2026 Trends**: Greedy + string manipulation heavily tested (Reorganize String is most-asked). Prefix sum / subarray problems common. For embedded/firmware roles, expect C/C++ and real-time constraints. OA is ~85-90 min, 3 problems on Codility.
+>
+> **New in 2026**: take-homes have been **replaced by a ~60-min practical CoderPad screen** for many teams, and Tesla is shifting back toward in-person onsites for stronger live signal. **Googling and documentation are allowed during coding rounds; LLM/Copilot use is at interviewer discretion**: evaluators explicitly watch whether you critically review code rather than paste blindly. Questions are team-tied rather than generic LeetCode: Autopilot/firmware/energy loops add domain exercises (sensor data parsing, state machines, scheduling). Autopilot loops of up to 7 rounds reported. Difficulty across ~47 tracked problems: 8 Easy / 33 Medium / 6 Hard, with arrays+sorting the highest volume. August to September 2026 reports skew toward backend design prompts (Supercharger backend, CDN, order fulfillment, blob storage for build artifacts, video sharing) plus a hiring-manager infrastructure walk-through: trace a change from monorepo commit to over-the-air vehicle update. Some final-round candidates are asked to submit an "Evidence of Excellence" write-up, a one-to-two page summary of their most significant technical achievement.
 
 ### Tesla Algorithms
 
@@ -1252,7 +1503,13 @@ Domain-specific: interrupt-safe circular buffers in C, CAN bus protocol design, 
 
 ## Databricks
 
-> **2025-2026 Trends**: OA is 4 problems in 70 minutes on CodeSignal (2 easy, 2 medium), webcam-proctored, single browser, scored on a scale "resembling a credit score, up to 850" (~30% pass rate). Onsite is **fully virtual in 2026** and standardized: 2 algorithm rounds + a **dedicated 60-min concurrency/multithreading round** (unique among tech companies, "most companies wave at the topic; Databricks makes it an entire hour") + system design + behavioral; senior/staff sometimes get a second system design round. **Small question pool, deep follow-up variations**: candidates report the same core problems (SnapshotSet, Lazy Array, House Robber variants, Tic-Tac-Toe) recycled with escalating twists, including "now distribute this with Spark" follow-ups. ML and platform engineering interviews are increasingly intertwined post-acquisitions, feature-store and Spark-internals prompts now appear in generalist SWE loops. ~25% of candidates pivot teams post-onsite. **Reported Jun to Sep 2026**: the KV store with hit-counter or load statistics is now the most common phone screen; senior loops run phone screen plus five onsite rounds (two coding, System Programming, hiring manager, architecture); design rounds increasingly stop at API and schema level (chat system, bookseller) rather than scaling; and Databricks asks for references the day after the onsite, with one candidate who cleared the full loop rejected a week after reference checks.
+> **2025-2026 Trends**: OA is 4 problems in 70 minutes on CodeSignal (2 easy, 2 medium), webcam-proctored, single browser, scored on a scale "resembling a credit score, up to 850" (~30% pass rate). Onsite is **fully virtual in 2026** and standardized: 2 algorithm rounds + a **dedicated 60-min concurrency/multithreading round** (unique among tech companies, "most companies wave at the topic; Databricks makes it an entire hour") + system design + behavioral; senior/staff sometimes get a second system design round.
+>
+> **Small question pool, deep follow-up variations**: candidates report the same core problems (SnapshotSet, Lazy Array, House Robber variants, Tic-Tac-Toe) recycled with escalating twists, including "now distribute this with Spark" follow-ups. ML and platform engineering interviews are increasingly intertwined post-acquisitions, feature-store and Spark-internals prompts now appear in generalist SWE loops. ~25% of candidates pivot teams post-onsite.
+>
+> **Reported Jun to Sep 2026**: the KV store with hit-counter or load statistics is now the most common phone screen; senior loops run phone screen plus five onsite rounds (two coding, System Programming, hiring manager, architecture); design rounds increasingly stop at API and schema level (chat system, bookseller) rather than scaling; and Databricks asks for references the day after the onsite, with one candidate who cleared the full loop rejected a week after reference checks.
+>
+> **November 2026**: software engineering intern invites list an "AI-Assisted Algorithms" round, and solutions architect and forward-deployed loops include a vibe coding round where the assistant writes most of the code and you explain it.
 
 ### Databricks Algorithms and Design
 
@@ -1292,13 +1549,14 @@ Domain-specific: interrupt-safe circular buffers in C, CAN bus protocol design, 
 | 5 | Replaying shell commands, simulate history with `cp`/`ls`/`mv`/`!<index>` | Medium | Simulation (OA) |
 | 6 | SMS message splitting, split text with `<x/y>` suffixes, minimize count | Hard | Strings (OA) |
 | 7 | Lamps on a number line, interval coverage counting | Medium | Intervals (OA) |
-| 8 | Fibonacci Tree path finding. O(log n) connecting-path solution | Hard | Trees |
-| 9 | IP firewall ALLOW/DENY rules | Medium | Bit manipulation (phone screen) |
+| 8 | Path between two nodes of a k-th order Fibonacci tree given by its pre-order numbering, found in O(log n) without building the tree (still asked Oct 2026) | Hard | Trees |
+| 9 | IP firewall ALLOW/DENY rules over CIDR blocks (still asked Nov 2026) | Medium | Bit manipulation (phone screen) |
 | 10 | KV store with load stats: put/get plus averageGet/averagePut, extended to stats over the past 1 hour, 1 day and 1 week | Medium-Hard | Design (senior phone screen, Jul 2026) |
 | 11 | KV store with get_load(): QPS for get and put over a 5-minute window using system time; the edge case is dividing by min(server uptime, 300), not a fixed 300; follow-ups: 300-day windows (hierarchical buckets), sparse vs bursty traffic | Medium | Design (phone screen, Jun 2026; one candidate was rejected on that edge case) |
 | 12 | Encrypted file tree: given DirectoryNode/FileNode with is_encrypted flags, count encrypted vs unencrypted files, then pick file-level vs directory-level encryption calls to minimize total cost | Medium-Hard | Trees / Greedy (onsite, Jul 2026) |
 | 13 | Referral credit tracker: credits per account, query accounts above a threshold; follow-up: indirect referral chains (variant of the Revenue System problem) | Medium-Hard | Design (onsite, Sep 2026) |
 | 14 | Generic Tic-Tac-Toe on an N x M board with K in a row to win, checked after every move; Sep 2026 follow-up: automated play | Medium | Design (onsite, Jul and Sep 2026) |
+| 15 | Optimal commute on a city grid: home, office, blocked cells, and street cells reserved for one transport mode; find the best mode with a search per mode | Medium | Graph / BFS (phone and onsite, Oct 2026) |
 
 ### Databricks Concurrency (Dedicated Round)
 
@@ -1310,7 +1568,7 @@ Domain-specific: interrupt-safe circular buffers in C, CAN bus protocol design, 
 | 4 | [The Dining Philosophers](https://leetcode.com/problems/the-dining-philosophers) | Medium |
 | 5 | [Fizz Buzz Multithreaded](https://leetcode.com/problems/fizz-buzz-multithreaded) | Medium |
 
-Custom concurrency problems also reported: **multi-threaded logger** efficiently draining a message queue (classic prompt), thread-safe logger with disk flush, **rate limiter (token bucket)** with burst probing ("client sends 10x their limit in the first 100ms of the window"), producer-consumer with condition variables. A **concurrent file logger** (many threads writing to one file: locking, buffering, concurrent writes, then performance follow-ups) was the whole System Programming round in a July 2026 senior loop; the round still appears as "System Programming" on the schedule.
+Custom concurrency problems also reported: **multi-threaded logger** efficiently draining a message queue (classic prompt), thread-safe logger with disk flush, **rate limiter (token bucket)** with burst probing ("client sends 10x their limit in the first 100ms of the window"), producer-consumer with condition variables. A **concurrent file logger** (many threads writing to one file: locking, buffering, concurrent writes, then performance follow-ups) was the whole System Programming round in a July 2026 senior loop; the round still appears as "System Programming" on the schedule. The October and November 2026 version is a **durable log writer**: a library that thousands of threads call at once, where data must survive a crash. Expect questions on file I/O, batching writes to disk and when to acknowledge.
 
 ### Databricks System Design
 
@@ -1326,12 +1584,20 @@ Custom concurrency problems also reported: **multi-threaded logger** efficiently
 | 8 | Design a chat system: interfaces, API and DB schema, basic message flows, little scaling discussion | Reported in Jul and Sep 2026 onsites |
 | 9 | Design an online bookseller: browse/search, inventory, ordering, payment, order management | Architecture round, Jul 2026 senior loop |
 | 10 | Design a music playlist service | Phone-screen system design on the full-stack track, Jul 2026 |
+| 11 | Design a distributed file system | Create, list, put, get and delete for files and directories; metadata vs data path, replication (Nov 2026) |
+| 12 | Design an ad marketplace | Choose an ad provider per request, track clicks, enforce daily budgets (phone screen, Nov 2026) |
 
 ---
 
 ## Stripe
 
-> **2025-2026 Trends**: Stripe does NOT use traditional LeetCode-style interviews. Problems model real engineering work -- payment processing, debugging, API integration. Process spans 7-9 weeks. Unique rounds: Bug Squash (debug a GitHub repo with real issues), Integration (build with Stripe API), API Design (REST resource modeling, idempotency, versioning). Production code quality valued over algorithmic cleverness -- O(n^2) is fine if code is clean. Speed is NOT measured. **New in 2026**: the new-grad OA changed to a **single 60-minute multi-part question on HackerRank**: "measuring true coding ability with one question", with state-machine modeling and case-intensive hidden tests (some tracks still see 2 questions / 90 min). **Integration round rules clarified: web/docs search is allowed, but AI coding assistants are NOT permitted**; the round gives you a private GitHub repo + a real API, and you expose endpoints and handle paginated JSON. Bug Squash is unchanged as the signature round but now focuses sharply on financial-logic bugs: race conditions, missing idempotency checks, non-atomic check-then-act, and unvalidated refund logic, roughly 5-7 bugs in ~200 lines. **New since July 2026: Stripe runs a separate AI-assisted coding round** while the Integration round stays AI-free. Senior candidates report two AI-assisted phone screens where the model writes the code and you are scored on reviewing it and directing algorithm and class design; the onsite adds an "AI programming exercise" (the transaction risk rule parser) where you drive Claude Opus or a Codex-style agent, talk through every step, and write your own tests. One interviewer ended the round early once satisfied the model could carry the requirements. A Sep 2026 senior onsite was bug hunt + AI pairing + no-AI integration (BikeMap) + behavioral, with no system design and no LeetCode. Bug Squash now ships an IDE setup email: install the plugins beforehand, because one candidate lost 15 minutes to a VS Code debugger that would not start. The OA remains one multi-part problem in 60 minutes; the two problems in heavy rotation are the deployment window scheduler and data center routing.
+> **2025-2026 Trends**: Stripe does NOT use traditional LeetCode-style interviews. Problems model real engineering work -- payment processing, debugging, API integration. Process spans 7-9 weeks. Unique rounds: Bug Squash (debug a GitHub repo with real issues), Integration (build with Stripe API), API Design (REST resource modeling, idempotency, versioning). Production code quality valued over algorithmic cleverness -- O(n^2) is fine if code is clean. Speed is NOT measured.
+>
+> **New in 2026**: the new-grad OA changed to a **single 60-minute multi-part question on HackerRank**: "measuring true coding ability with one question", with state-machine modeling and case-intensive hidden tests (some tracks still see 2 questions / 90 min).
+>
+> **Integration round rules clarified: web/docs search is allowed, but AI coding assistants are NOT permitted**; the round gives you a private GitHub repo + a real API, and you expose endpoints and handle paginated JSON. Bug Squash is unchanged as the signature round but now focuses sharply on financial-logic bugs: race conditions, missing idempotency checks, non-atomic check-then-act, and unvalidated refund logic, roughly 5-7 bugs in ~200 lines.
+>
+> **New since July 2026: Stripe runs a separate AI-assisted coding round** while the Integration round stays AI-free. Senior candidates report two AI-assisted phone screens where the model writes the code and you are scored on reviewing it and directing algorithm and class design; the onsite adds an "AI programming exercise" (the transaction risk rule parser) where you drive Claude Opus or a Codex-style agent, talk through every step, and write your own tests. One interviewer ended the round early once satisfied the model could carry the requirements. A Sep 2026 senior onsite was bug hunt + AI pairing + no-AI integration (BikeMap) + behavioral, with no system design and no LeetCode. Bug Squash now ships an IDE setup email: install the plugins beforehand, because one candidate lost 15 minutes to a VS Code debugger that would not start. The OA remains one multi-part problem in 60 minutes; the two problems in heavy rotation are the deployment window scheduler and data center routing.
 
 ### Stripe Coding and Integration
 
@@ -1383,14 +1649,32 @@ Stripe avoids LeetCode; these are the closest **analogues** to reported Stripe p
 | 19 | requests 307 redirect bug | Bug Squash | Make the Python requests library resend a POST body after a 307: plain string, seekable BytesIO at offset 0, and a partially read stream with the cursor at 5. Root cause: the body stream is read to the end on the first send and never rewound. Sep 2026 |
 | 20 | BikeMap GeoJSON renderer | Integration (no AI) | Parse GeoJSON ride coordinates and print the first ten; POST a JSON body to the open-source staticmap API and save the PNG; then draw start and end markers with alternating-color path segments in ten-point groups. Replaces the paginated-API task in Aug and Sep 2026 loops |
 | 21 | Transaction risk rule parser | AI-Assisted Coding | Rule strings ("merchant name can't equal X") applied in order to transaction records with accept/block outcomes; part 2 adds Boolean fields and AND/OR (watch merchant names that contain "and" or "or"); part 3 adds parentheses and compound conditions. You write the tests yourself. Sep 2026 |
+| 22 | Request replay | Integration (no AI) | Five API requests run in order against a service: the first two return 200 and the next three fail. Debug each failure. One Java candidate never got past a 403 caused by authentication and lost the rest of the hour to HTTP and JSON library setup. Oct and Nov 2026 |
+| 23 | Incident monitor | OA | Read transaction logs and raise an alert when failed calls become too frequent, across several parts. Nov 2026 |
+| 24 | RBAC role resolver | Phone screen | Resolve a user's effective roles across an organization with nested workspaces. Nov 2026 |
+| 25 | Linked merchant matching | Phone screen | Group merchant records that share a name, email or phone number, directly or through another record. Nov 2026 |
+| 26 | Transaction fee calculator | Phone and onsite | Compute fees per transaction from CSV input as the rules grow. Nov 2026 |
+| 27 | Split tender payments | OA | One purchase paid with several methods, such as a gift card plus a card. Nov 2026 |
+| 28 | Payout scheduler and reserve calculator | Phone screen | Decide which payout each transaction belongs to; a second problem computes how much to hold back as a reserve. Nov 2026 |
+| 29 | Payment partner routing | OA | Pick a bank by country, currency and current availability. Nov 2026 |
+| 30 | Reliable LLM API call | OA | Wrap a chat API: retry failed calls, validate the response, and retry when validation fails. Nov 2026 |
+| 31 | Colander and Jackson Core bugs | Bug Squash | Colander: several validators run together and their errors must be combined correctly. Jackson Core: fix a planted parser bug. Oct and Nov 2026 |
 
-**System Design**: Stripe's webhook delivery system (reliability while minimizing duplicate delivery, idempotency, retries, exactly-once reasoning); distributed API rate limiter handling burst traffic; payment system with idempotency and exactly-once semantics; fraud-detection pipeline (Radar-like); multi-currency payment routing; design an HTTP server. Domain knowledge expected: PCI compliance, idempotency patterns, double-entry bookkeeping. An Aug 2026 senior loop asked for a metrics monitoring system simplified to counters; a Sep 2026 senior onsite had no system design round at all.
+**System Design**: Stripe's webhook delivery system (reliability while minimizing duplicate delivery, idempotency, retries, exactly-once reasoning); distributed API rate limiter handling burst traffic; payment system with idempotency and exactly-once semantics; fraud-detection pipeline (Radar-like); multi-currency payment routing; design an HTTP server. Domain knowledge expected: PCI compliance, idempotency patterns, double-entry bookkeeping. An Aug 2026 senior loop asked for a metrics monitoring system simplified to counters; a Sep 2026 senior onsite had no system design round at all. October and November 2026 loops asked for a ledger service, a feature flag SDK for internal teams, and checkout promotion codes limited to one per purchase.
 
 ---
 
 ## NVIDIA
 
-> **2025-2026 Trends**: Most strategically central tech company in 2026 due to AI infrastructure dominance. Emphasizes performance awareness over generalist coding. After solving baseline, expect follow-ups: "How does this behave under memory pressure? What's the cache miss profile? How would you parallelize across 10,000 threads?" C++ essential for systems/GPU roles; Python acceptable for ML/infra. Difficulty: 8 Easy, 29 Medium, 9 Hard across 46 tracked problems. **New in 2026**: loops are team-scoped with genuine-medium coding and a **"build from scratch" preference: interviewers prefer you avoid built-in library functions**. Recruiter screen -> 1-2 phone screens -> 4-6 interview virtual onsite over 6-8 weeks. Candidates report bespoke variants over tagged problems ("brushing up on NVIDIA classification problems on LeetCode wasn't particularly helpful"). Classic problems now get systems extensions. LRU Cache follow-ups ask you to make it thread-safe with a read-write lock (and why RW lock vs mutex), or relate it to GPU memory caching semantics. **AI-infra system design is the new senior bar**: batch inference APIs on GPU clusters, tensor+pipeline parallelism across H100s, and naming TensorRT-LLM/vLLM tradeoffs. New grad rounds increasingly mix one PyTorch problem + one LC medium. **Reported Apr to Sep 2026**: senior loops include a **code review round** (read a Python script, find the bugs) both inside the coding phone screen and as its own onsite round, plus a low-level design round (sync LDAP user data to Slack and email) and a 30-minute hiring-manager design chat. July 2026 reports describe OA problems framed as "realistic day-to-day tasks" rather than tagged LeetCode, a 45-minute resume walk-through before any coding, brain teasers in some loops, and processes of about two months with long gaps; some international teams still run a take-home exam followed by a full C/C++ interview day.
+> **2025-2026 Trends**: Most strategically central tech company in 2026 due to AI infrastructure dominance. Emphasizes performance awareness over generalist coding. After solving baseline, expect follow-ups: "How does this behave under memory pressure? What's the cache miss profile? How would you parallelize across 10,000 threads?" C++ essential for systems/GPU roles; Python acceptable for ML/infra. Difficulty: 8 Easy, 29 Medium, 9 Hard across 46 tracked problems.
+>
+> **New in 2026**: loops are team-scoped with genuine-medium coding and a **"build from scratch" preference: interviewers prefer you avoid built-in library functions**. Recruiter screen -> 1-2 phone screens -> a 4-6 interview final stage over 6-8 weeks.
+>
+> **In-person interview required**: [NVIDIA's hiring page](https://www.nvidia.com/en-us/about-nvidia/careers/how-we-hire/) says you complete an onsite interview at an NVIDIA office before you can be considered for an offer, and that unapproved tools such as ChatGPT lead to disqualification. Interns typically have phone interviews only. Candidates report bespoke variants over tagged problems ("brushing up on NVIDIA classification problems on LeetCode wasn't particularly helpful"). Classic problems now get systems extensions: LRU Cache follow-ups ask you to make it thread-safe with a read-write lock (and why RW lock vs mutex), or relate it to GPU memory caching semantics.
+>
+> **AI-infra system design is the new senior bar**: batch inference APIs on GPU clusters, tensor+pipeline parallelism across H100s, and naming TensorRT-LLM/vLLM tradeoffs. New grad rounds increasingly mix one PyTorch problem + one LC medium.
+>
+> **Reported Apr to Sep 2026**: senior loops include a **code review round** (read a Python script, find the bugs) both inside the coding phone screen and as its own onsite round, plus a low-level design round (sync LDAP user data to Slack and email) and a 30-minute hiring-manager design chat. July 2026 reports describe OA problems framed as "realistic day-to-day tasks" rather than tagged LeetCode, a 45-minute resume walk-through before any coding, brain teasers in some loops, and processes of about two months with long gaps; some international teams still run a take-home exam followed by a full C/C++ interview day.
 
 ### NVIDIA Algorithms
 
@@ -1473,7 +1757,11 @@ Stripe avoids LeetCode; these are the closest **analogues** to reported Stripe p
 
 ## Uber
 
-> **2025-2026 Trends**: Interviews reflect product domain -- routing, dispatch, surge pricing map to graph traversal, streaming aggregation, sliding-window patterns. OA: 4 problems in 70-90 minutes on CodeSignal (easy/medium arrays + harder graph/DP), followed by a 4-6 round onsite. Code readability explicitly evaluated. L5A (Senior): 5 rounds total with elimination Round 0 (LeetCode Medium). Difficulty: 7% Easy, 73% Medium, 20% Hard. **New in 2026**: **machine-coding / LLD rounds are the differentiator at senior levels**: coding is the primary gate while system-design quality decides leveling (L5a/L5b/Senior/Staff). Original non-LeetCode problems appear in "Hack2Hire" assessments. Questions cluster into four families: graphs/BFS-DFS, sliding window/two pointers, heaps/streaming, and cache/design, with domain-flavored twists (quadtrees for geo points, rate limiters, autocomplete) rather than pure textbook problems. Frequent themes: Uber Eats cart pricing, geo heatmaps, surge, restaurant recommendation. No evidence Uber allows AI tools in interviews as of October 2026. **Reported Jun to Sep 2026**: the mid-level onsite is often four 45-minute rounds (two coding, system design, and a hiring manager who also asks a coding question), and every coding problem comes with three escalating follow-ups (return the assignment not the count, allow preemption, stream the input, replace the origin with a rider, make the points move, use road distance). Senior loops add a **Bar Raiser** round on architecture depth, technical influence and ownership. Intern and graduate OAs now arrive as **three HackerRank problems** (reports of 105 minutes in North America and 65 minutes in India) instead of the four-problem CodeSignal set, and candidates with strong OA scores still receive interview-capacity waitlist emails.
+> **2025-2026 Trends**: Interviews reflect product domain -- routing, dispatch, surge pricing map to graph traversal, streaming aggregation, sliding-window patterns. OA: 4 problems in 70-90 minutes on CodeSignal (easy/medium arrays + harder graph/DP), followed by a 4-6 round onsite. Code readability explicitly evaluated. L5A (Senior): 5 rounds total with elimination Round 0 (LeetCode Medium). Difficulty: 7% Easy, 73% Medium, 20% Hard.
+>
+> **New in 2026**: **machine-coding / LLD rounds are the differentiator at senior levels**: coding is the primary gate while system-design quality decides leveling (L5a/L5b/Senior/Staff). Original non-LeetCode problems appear in "Hack2Hire" assessments. Questions cluster into four families: graphs/BFS-DFS, sliding window/two pointers, heaps/streaming, and cache/design, with domain-flavored twists (quadtrees for geo points, rate limiters, autocomplete) rather than pure textbook problems. Frequent themes: Uber Eats cart pricing, geo heatmaps, surge, restaurant recommendation. AI is off by default: [Uber's guide](https://jobs.uber.com/en/uber-interview-guide/backend-engineering-interview-guide/) says tools such as ChatGPT and code completion are not allowed unless your recruiter says otherwise, and that some technical interviews provide an AI agent in the coding environment.
+>
+> **Reported Jun to Sep 2026**: the mid-level onsite is often four 45-minute rounds (two coding, system design, and a hiring manager who also asks a coding question), and every coding problem comes with three escalating follow-ups (return the assignment not the count, allow preemption, stream the input, replace the origin with a rider, make the points move, use road distance). Senior loops add a **Bar Raiser** round on architecture depth, technical influence and ownership. Intern and graduate OAs now arrive as **three HackerRank problems** (reports of 105 minutes in North America and 65 minutes in India) instead of the four-problem CodeSignal set, and candidates with strong OA scores still receive interview-capacity waitlist emails.
 
 ### Uber Algorithms
 
@@ -1502,6 +1790,7 @@ Stripe avoids LeetCode; these are the closest **analogues** to reported Stripe p
 | 21 | [First Unique Number](https://leetcode.com/problems/first-unique-number) (phone screen, Jun 2026; Aug 2026 variant "earliest ID seen exactly once" with IDs up to about one million and a constant-time query follow-up: pop repeated IDs from the queue front, amortized) | Medium |
 | 22 | [My Calendar I](https://leetcode.com/problems/my-calendar-i) (onsite DSA round, Jun 2026) | Medium |
 | 23 | [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin) (Aug 2026 onsite; follow-ups: arbitrary rider location, tens of millions of moving points, road-network distance instead of straight-line; quickselect asked after the size-K heap) | Medium |
+| 24 | [Construct Quad Tree](https://leetcode.com/problems/construct-quad-tree) (Dec 2026) | Medium |
 
 ### Uber Custom Problems (Machine Coding)
 
@@ -1525,6 +1814,9 @@ Stripe avoids LeetCode; these are the closest **analogues** to reported Stripe p
 | 16 | Robot path with charging cells: minimize (charging cells used, max battery required, total moves) lexicographically; Dijkstra over (row, col, battery) states | Hard | Graph / Dijkstra (senior phone screen, Aug 2026) |
 | 17 | Cheapest round trip: outbound prices A[i], return prices B[j] with j > i; follow-up: departure and return at least 3 days apart (suffix minimum, O(n)) | Medium | Arrays (hiring-manager round, Aug 2026) |
 | 18 | Intern OA trio: min delivery cost between cities (abs charge difference, or cost 1 to a unique nearest city); last truck to leave a 1-D lane after velocity-swapping collisions; k-th employee reached when data broadcasts down an org tree in ascending child order | Medium | OA (Jul 2026) |
+| 19 | Parking lot with spot compatibility rules: park(vehicle), unpark(license_plate), check_car(license_plate) | Medium | Design (Oct 2026) |
+| 20 | Minimum of a strictly convex function you can only call: integer interval first, then a bounded 2D rectangle | Medium-Hard | Ternary / Binary Search (phone screen, Oct 2026) |
+| 21 | Distinct travelers per three-city sequence from an unsorted trip log of (traveler, timestamp, destination) | Medium | Hashing / Sorting (ML onsite, Dec 2026) |
 
 ### Uber System Design
 
@@ -1534,7 +1826,7 @@ Stripe avoids LeetCode; these are the closest **analogues** to reported Stripe p
 | 2 | Design Real-Time Surge Pricing Engine | Millions of GPS pings/sec, supply vs demand, 30-second multiplier |
 | 3 | Design Location Tracking System | Millions of location updates/sec for drivers and riders |
 | 4 | Design Notification System at Scale | Push notifications, SMS, emails for ride updates |
-| 5 | Design ETA Prediction Service | ML-based arrival time estimation |
+| 5 | Design ETA Prediction Service | ML-based arrival time estimation; still asked as an ML design round in Dec 2026 |
 | 6 | Design a simplified global food-delivery marketplace | Merchant registration + restaurant management; Uber Eats cart pricing |
 | 7 | Design a backend for a daily puzzle platform | Reported 2026 prompt |
 | 8 | Model-drift monitoring for pricing; real-time analytics dashboard for city ops | ML / analytics |
@@ -1546,7 +1838,11 @@ Stripe avoids LeetCode; these are the closest **analogues** to reported Stripe p
 
 ## ByteDance / TikTok
 
-> **2025-2026 Trends**: Among the most technically demanding interviews. Baseline is Medium, Hard is frequent. 2-3 problems per round (vs 1-2 at Google/Meta) -- speed matters. Interviewers write their own problems and progressively mutate them mid-round. Compile-ready, bug-free code expected (not pseudocode). Acceptance rate estimated at 1-2%. Max 2 applications allowed. **New in 2026**: the OA was overhauled, switched from HackerRank to **CodeSignal**, multiple-choice questions removed entirely, now **4 pure coding problems in 70-90 min** (down from ~120 in 2025), with strict proctoring (camera on, screen share, no leaving the window). **AI tools are explicitly banned** in coding assessments and technical interviews, violations mean immediate disqualification. Questions are increasingly scenario-wrapped (file systems, server infrastructure, data pipelines) instead of abstract puzzles, with live coding blended into system-design thinking. New OA emphasis on combinatorics. The hiring-manager round can include an LC-Hard DP under a strict clock, one candidate reported "two LeetCode hard DP questions in one hour." Fresh-grad rounds still include CS trivia (OS, networking, DB). August to September 2026 reports show infrastructure fundamentals mixed into technical rounds: REST versus WebSocket versus server-sent events for an agent runtime that streams progress, Kafka retained-log versus work-queue delivery semantics, virtual memory beyond physical RAM, and whether a MySQL to MongoDB migration is justified.
+> **2025-2026 Trends**: Among the most technically demanding interviews. Baseline is Medium, Hard is frequent. 2-3 problems per round (vs 1-2 at Google/Meta) -- speed matters. Interviewers write their own problems and progressively mutate them mid-round. Compile-ready, bug-free code expected (not pseudocode). Acceptance rate estimated at 1-2%. Max 2 applications allowed.
+>
+> **New in 2026**: the OA was overhauled, switched from HackerRank to **CodeSignal**, multiple-choice questions removed entirely, now **4 pure coding problems in 70-90 min** (down from ~120 in 2025), with strict proctoring (camera on, screen share, no leaving the window). **AI tools are explicitly banned** in coding assessments and technical interviews, violations mean immediate disqualification. Questions are increasingly scenario-wrapped (file systems, server infrastructure, data pipelines) instead of abstract puzzles, with live coding blended into system-design thinking. New OA emphasis on combinatorics. The hiring-manager round can include an LC-Hard DP under a strict clock, one candidate reported "two LeetCode hard DP questions in one hour." Fresh-grad rounds still include CS trivia (OS, networking, DB).
+>
+> August to September 2026 reports show infrastructure fundamentals mixed into technical rounds: REST versus WebSocket versus server-sent events for an agent runtime that streams progress, Kafka retained-log versus work-queue delivery semantics, virtual memory beyond physical RAM, and whether a MySQL to MongoDB migration is justified. One TikTok technical screen in July 2026 was announced as AI-assisted in the candidate's own IDE, the only exception to the ban reported so far.
 
 ### ByteDance Algorithms
 
@@ -1666,6 +1962,8 @@ Stripe avoids LeetCode; these are the closest **analogues** to reported Stripe p
 | 26 | Redact document phrases via a supplied mapping | Medium | String Replacement |
 | 27 | Allocate an order from the oldest inventory batches | Medium | Greedy / FIFO (no input mutation, reference-ID tie-break) |
 | 28 | Render wrapped paragraphs inside one text box | Medium | String Simulation (Text Justification family) |
+| 29 | Format text into a fixed number of lines, then lay it out in columns of a set width | Medium | String Simulation (phone screen, Oct 2026) |
+| 30 | Iterator that reads continuously across a list of sound tracks, moving on when one runs out | Medium | Iterator / Design (phone screen, Oct 2026) |
 
 **Custom problems**: Boxes and Candies (custom optimization, paired with Alien Dictionary in a phone round); reservation-window merging (Merge Intervals reskinned as overlapping guest bookings); binary tree path sums with a depth constraint.
 
@@ -1684,7 +1982,9 @@ Stripe avoids LeetCode; these are the closest **analogues** to reported Stripe p
 
 ## DoorDash
 
-> **2025-2026 Trends**: DoorDash **publicly announced it is rebuilding its engineering interviews around AI**. The new format is a **60-min AI-assisted working session on your own machine/IDE**: Cursor, Claude Code, or Codex free tiers suffice, and all agent features are allowed. You're evaluated on pragmatic tradeoffs, turning ambiguity into a plan, minimal-repro validation, and narrating your reasoning. **The AI policy is transitional**: traditional algorithm rounds still ban AI use, while the new working-session round mandates it. 2026 loop: **CodeCraft** round (build a small business module from requirements, then extend as requirements are added), a dedicated **Debugging** round (find subtle bugs in an unfamiliar codebase, uninitialized maps, null pointers), System Design (60-75 min, logistics-centric), and Behavioral. Hiring has been decentralized since ~2025, so round mix varies by team. July to September 2026 reports: the CodeCraft exercise now doubles as the technical screen for some candidates, the onsite AI round is labeled "AI Code Craft" and in at least one loop ran inside a HackerRank-style environment rather than the candidate's own IDE, the debugging round is consistently a round-robin router bug followed by implementing consistent hashing, and behavioral rounds ask how you use AI tools day to day and how you choose a model for a task.
+> **2025-2026 Trends**: DoorDash **publicly announced it is rebuilding its engineering interviews around AI**. The new format is a **60-min AI-assisted working session on your own machine/IDE**: Cursor, Claude Code, or Codex free tiers suffice, and all agent features are allowed. You're evaluated on pragmatic tradeoffs, turning ambiguity into a plan, minimal-repro validation, and narrating your reasoning. **The AI policy is transitional**: traditional algorithm rounds still ban AI use, while the new working-session round mandates it. 2026 loop: **CodeCraft** round (build a small business module from requirements, then extend as requirements are added), a dedicated **Debugging** round (find subtle bugs in an unfamiliar codebase, uninitialized maps, null pointers), System Design (60-75 min, logistics-centric), and Behavioral. Hiring has been decentralized since ~2025, so round mix varies by team.
+>
+> July to September 2026 reports: the CodeCraft exercise now doubles as the technical screen for some candidates, the onsite AI round is labeled "AI Code Craft" and in at least one loop ran inside a HackerRank-style environment rather than the candidate's own IDE, the debugging round is consistently a round-robin router bug followed by implementing consistent hashing, and behavioral rounds ask how you use AI tools day to day and how you choose a model for a task.
 
 ### DoorDash Algorithms
 
@@ -1722,6 +2022,12 @@ Stripe avoids LeetCode; these are the closest **analogues** to reported Stripe p
 | 7 | Round-robin order router, then consistent hashing | Debugging | Fix a broken round-robin selector, write invariants and deterministic tests, then implement consistent hashing (Jul to Sep 2026) |
 | 8 | Random worker allocator, last-element case | Debugging | Array-backed random pick with swap-remove; the planted bug is the removed element being last (Sep 2026) |
 | 9 | Dasher daily pay with double rate in peak windows | Coding | Interval merging with weighted rates from order events; follow-up on upstream API failures (backoff with jitter, circuit breaker) (Jun to Sep 2026) |
+| 10 | Bootstrap API | CodeCraft | One endpoint combines several internal services; decide which dependencies are critical, and degrade gracefully when the others fail (Oct to Dec 2026) |
+| 11 | Warehouse order prioritization API | CodeCraft (technical screen) | For a warehouse, return the two orders to collect first by earliest ETA, calling external services for the data (Nov 2026) |
+| 12 | Card grid from an API | CodeCraft (frontend screen) | Call a mock API and match a supplied mockup, with loading and error states (Nov 2026) |
+| 13 | Live Dasher tracking over server-sent events | AI Code Craft | Build a frontend feature on a starter Node backend with a coding agent; graded on prompts, model choice, tests and how you would split the pull requests (Oct and Nov 2026) |
+| 14 | Real-time prediction system | AI Code Craft (ML) | Design and build a small system that has to run on your own machine by the end (Nov 2026) |
+| 15 | Restaurant order system | Debugging | Eight unit tests, about six failing; the prompt describes the symptoms (Dec 2026) |
 
 ### DoorDash System Design
 
@@ -1733,10 +2039,13 @@ Stripe avoids LeetCode; these are the closest **analogues** to reported Stripe p
 | 4 | Design an order status notification system; item review & rating system | Fan-out, storage |
 | 5 | Ingest donations and serve rolling 3-day totals | Streaming aggregation |
 | 6 | Payment consistency | Idempotency keys, reconciliation/audit trails, webhook handling, async decoupling to prevent double charges |
-| 7 | Design a donation service with reliable payment and payout tracking | Collect funds, pay out to charities, handle failures (Sep 2026) |
+| 7 | Design a donation service with reliable payment and payout tracking | Ten charities, a three-day drive, an outside payment processor, retries without double charges (Sep to Dec 2026) |
 | 8 | Make a courier pay workflow resilient to downstream failures | Retries, backoff with jitter, circuit breaker, dead-letter queue (Aug 2026) |
 | 9 | Design an alert notification service for downstream consumers | Producer events delivered independently to each matching consumer (Aug 2026) |
 | 10 | Design food reviews with votes and reviewer rewards | Race-safe single upvote per user, reward issuance, review and vote separation (Jul to Sep 2026, most repeated prompt) |
+| 11 | Design a job scheduler | One-off and recurring jobs, worker pool, missed runs (onsite, Nov 2026) |
+| 12 | Design Instagram | Feed fan-out when a celebrity account posts (Nov 2026) |
+| 13 | Design a customer-facing ordering chatbot | Building a cart from conversation, guardrails, evaluation after training (ML design, Nov 2026) |
 
 ---
 
@@ -1891,6 +2200,8 @@ Stripe avoids LeetCode; these are the closest **analogues** to reported Stripe p
 ## Rippling
 
 > **2025-2026 Trends**: Rippling grades the same loop two ways. AI use is optional in every round, you may bring any IDE and any tool, and the rubric changes with your choice: AI-assisted work is judged against AI-assisted expectations (more scope, tests, and a defense of the output), unaided work against the traditional bar. Decide before the loop which mode shows you better and practice that mode. Loop: recruiter (30 min) -> technical phone screen (60 min, CodePair or your own IDE with screen share; one base problem plus two follow-ups in about 45 min) -> hiring manager screen (60 min, some teams ask for a slide walkthrough of a past project) -> virtual onsite: a **90-minute build-then-retrospect round** (about 45 min implementing a component or small service against requirements, then an honest self-critique of your own code), a 60-min LeetCode-style round of progressive difficulty, system design (60 min) and a values conversation. Four to six weeks typical, two weeks achievable. Almost every coding prompt is a multi-part, stateful class modeled on Rippling's own domains (payroll, expenses, delivery billing), and reports dated June to September 2026 add rate histories, deferred rounding and rules-as-data on top of the older variants. Candidates who treat the AI as the solver rather than a tool are rejected even when the code runs.
+>
+> **October-November 2026**: the onsite coding round is now most often an employee app where a salary change must take effect on a future date, and several candidates say the discussion of when the change applies used up their time.
 
 ### Rippling Coding Problems
 
@@ -1900,7 +2211,7 @@ Stripe avoids LeetCode; these are the closest **analogues** to reported Stripe p
 | 2 | Bill deliveries with historical rates and deferred rounding: rates change over time, duplicate protection, exact accumulation | Hard | Design / Numeric (Sep 2026 report) |
 | 3 | Expense rules engine: evaluate corporate-card expenses against nested boolean rules supplied as data, then extend to trip-level rules | Hard | Design / Predicate Composition (Sep 2026 report) |
 | 4 | Camel Cards: compare two five-card numeric hands, then find the best and worst completion of a partial hand | Medium | OOP / Sorting (AI-assisted phone screen) |
-| 5 | Configurable in-memory logger with keyword search, paired with card ranking | Medium | Design (AI-allowed round, Apr 2026) |
+| 5 | Configurable in-memory logger with keyword search, paired with card ranking; the Nov 2026 version uses pluggable handlers | Medium | Design (AI-allowed round, Apr 2026) |
 | 6 | Peak concurrent drivers in a 24-hour window from overlapping delivery intervals, with tie-breaking | Medium | Sweep Line / Intervals |
 | 7 | Driver payroll system: time-series aggregation over shifts, complexity analysis | Medium | Design / Aggregation |
 | 8 | Article vote tracker: per-user upvote, downvote and no-vote, detect flips, report the last three flips | Medium | Design / Hash Map |
@@ -1908,6 +2219,8 @@ Stripe avoids LeetCode; these are the closest **analogues** to reported Stripe p
 | 10 | Employee org tree level calculation, then an optimized tree under a height constraint | Hard | Trees (OA) |
 | 11 | Flatten a nested array with a custom ordering, top-level elements first | Medium | Recursion (frontend screen, Apr 2026) |
 | 12 | Song play analytics: unique users by play count, recent unique songs per user | Medium | Hash Map / Design |
+| 13 | Future-dated salary changes in an HR app: schedule the change, show it in the history, merge same-day updates field by field | Medium-Hard | Full-stack / AI-optional (onsite, Oct and Nov 2026) |
+| 14 | Task manager: filter, sort and deduplicate task records, then schedule them | Medium | Design (phone screen, Nov 2026) |
 
 ### Rippling LeetCode Practice (Mapped to Reported Topics)
 
@@ -1934,9 +2247,52 @@ Stripe avoids LeetCode; these are the closest **analogues** to reported Stripe p
 | 4 | Employee access management system | RBAC, audit trail (low-level design) |
 | 5 | File-sharing system | Permissions, versioning |
 | 6 | Shopping recommendation engine | Ranking, freshness |
-| 4 | Low-latency hotel room availability under concurrent booking | Correctness under contention, read latency (Jul 2026) |
-| 5 | Payment-count dashboard that scales from one reader to high traffic | Aggregation, caching, separating reads from writes (Jul 2026) |
-| 6 | Tunable, explainable recurring-transaction detector | Noisy subscription data, precision and recall knobs (Jul 2026) |
+| 7 | Low-latency hotel room availability under concurrent booking | Correctness under contention, read latency (Jul 2026) |
+| 8 | Payment-count dashboard that scales from one reader to high traffic | Aggregation, caching, separating reads from writes (Jul 2026) |
+| 9 | Tunable, explainable recurring-transaction detector | Noisy subscription data, precision and recall knobs (Jul 2026) |
+| 10 | Ad and product event aggregator | About a billion events a day, enrichment with location, minute-level dashboards, weekly queries in 500 ms at p99 (onsite, Oct and Nov 2026) |
+
+---
+
+## More Companies: Questions Reported October to December 2026
+
+Short lists for companies without a full section on this page. Each row comes from dated candidate reports.
+
+| No. | Company | Question | Category | Round and Date |
+| --- | ------- | -------- | -------- | -------------- |
+| 1 | **Pinterest** | [Bus Routes](https://leetcode.com/problems/bus-routes), [Optimal Account Balancing](https://leetcode.com/problems/optimal-account-balancing), [Target Sum](https://leetcode.com/problems/target-sum), [Count and Say](https://leetcode.com/problems/count-and-say) | LeetCode | Phone and onsite, Oct to Dec 2026 |
+| 2 | **Pinterest** | Violation records: count unique pins by policy and date range | Design / Hashing | Phone and onsite, Nov 2026 |
+| 3 | **Pinterest** | Assign the nearest eligible elevator to each passenger and simulate assignments over time | Simulation / Heaps | Phone and onsite, Dec 2026 |
+| 4 | **Pinterest** | Delete a subtree in a forest stored as a parent-index array | Trees / Arrays | Phone and onsite, Oct 2026 |
+| 5 | **Pinterest** | Add and multiply sparse matrices given as (row, col, value) triples | Hashing | ML phone screen, Nov 2026 |
+| 6 | **Pinterest** | Design a leaderboard by category; design bulk updates for a product catalog; design ad event tracking | System Design | Onsite, Oct to Dec 2026 |
+| 7 | **Reddit** | Filter comment subtrees in a dictionary of comments keyed by id | Trees / Hash Map | Phone and onsite, Nov 2026 |
+| 8 | **Reddit** | Report chain: build the org chart from [manager, report, ...] lists, then answer chain queries | Trees | Phone and onsite, Nov 2026 |
+| 9 | **Reddit** | Merge overlapping chat windows returned by an API that gives the messages around an id | Intervals | Phone and onsite, Nov 2026 |
+| 10 | **Reddit** | Tennis score game, then print the score the way tennis does | OOP / Simulation | Phone and onsite, Oct 2026 |
+| 11 | **Reddit** | Design live chat for major events; design comment ranking; design a BigQuery agent | System Design | Onsite, Oct and Nov 2026 |
+| 12 | **Roblox** | Most frequent call stack from enter and return trace logs | Stack / Hashing | Phone and onsite, Nov 2026 |
+| 13 | **Roblox** | Match-three grid: clear runs of three or more, apply gravity, repeat | Matrix / Simulation | Phone and onsite, Oct 2026 |
+| 14 | **Roblox** | Sliding-window rate limiter, first global, then per user and per experience | Design / Queue | Phone and onsite, Oct 2026 |
+| 15 | **Roblox** | Design a like and favorite system; design a resource loader for a game client | System Design | Phone and onsite, Nov 2026 |
+| 16 | **Coinbase** | Fill a block with transactions to maximize fees under a size limit | Greedy / Knapsack | Phone and onsite, Oct 2026 |
+| 17 | **Coinbase** | Decide on every frame whether a Flappy Bird style player should jump | Simulation | Online assessment, Oct 2026 |
+| 18 | **Coinbase** | Design order flow for a crypto brokerage that routes to several exchanges | System Design | Onsite, Oct 2026 |
+| 19 | **Datadog** | Match a live stream of log lines against registered queries | Streaming / Hashing | Phone and onsite, Nov 2026 |
+| 20 | **Datadog** | Build a Snowflake query client with your own coding agent | AI-Assisted Coding | Phone and onsite, Nov 2026 |
+| 21 | **Datadog** | Design a personal finance app that syncs linked accounts | System Design | Phone and onsite, Nov 2026 |
+| 22 | **Robinhood** | Referral leaderboard where downstream referrals count toward the original referrer | Trees / Hash Map | Phone and onsite, Nov 2026 |
+| 23 | **Robinhood** | Fractional shares: fill customer orders from a small inventory and trade only whole shares on the exchange | Simulation | Phone and onsite, Nov 2026 |
+| 24 | **Robinhood** | iOS: place orders one at a time with retries | Concurrency (Swift) | Onsite, Nov 2026 |
+| 25 | **Robinhood** | Design a job scheduler; design real-time stock prices with history charts | System Design | Phone and onsite, Oct and Nov 2026 |
+| 26 | **Snap** | Allocate and release ids from 0 to N-1 | Design | Phone screen, Nov 2026 |
+| 27 | **Snap** | Org chart and skip-level pairs | AI-Assisted Coding / Trees | ML onsite, Nov 2026 |
+| 28 | **Snap** | Design a CI/CD system with separate control and data planes; design harmful content detection with a tight latency budget | System Design | Onsite, Oct 2026 |
+| 29 | **Instacart** | Evaluate variable assignments that reference each other, then add arithmetic, cycles and conflicting values | Graphs / Parsing | Onsite, Oct 2026 |
+| 30 | **Instacart** | Cart totals with percentage and buy-some-get-some offers, then sort items by aisle with frozen goods last | Design / Sorting | Onsite, Oct 2026 |
+| 31 | **Harvey** | Spreadsheet with formulas and automatic dependency updates | Graphs / Design | Phone and onsite, Dec 2026 |
+| 32 | **Harvey** | Highlight exact source phrases inside a generated document | Strings / Intervals | Phone and onsite, Nov 2026 |
+| 33 | **Harvey** | Design an LLM gateway that prioritizes some products over others; design bulk Q&A over 100k documents | System Design | Onsite, Nov and Dec 2026 |
 
 ---
 
@@ -2020,7 +2376,7 @@ Concurrency follow-ups are now standard at LinkedIn, Anthropic, Databricks, xAI,
 
 | No. | Question | Difficulty | Companies |
 | --- | -------- | ---------- | --------- |
-| 1 | [K-Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin) | Medium | OpenAI, Google |
+| 1 | [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin) | Medium | OpenAI, Google |
 | 2 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements) | Medium | OpenAI, Google, Amazon, Anthropic |
 | 3 | [Word Ladder](https://leetcode.com/problems/word-ladder) | Hard | OpenAI, Google, Amazon |
 | 4 | [Time Based Key-Value Store](https://leetcode.com/problems/time-based-key-value-store) | Medium | OpenAI, Databricks |
@@ -2041,6 +2397,9 @@ These recur across OpenAI, Anthropic, Mistral, DeepMind, xAI, Perplexity, and NV
 | 6 | Implement beam search | xAI, Perplexity |
 | 7 | Implement a request batching / inference engine | xAI, Cohere, Together AI |
 | 8 | Implement KL divergence / cross-entropy from first principles | OpenAI |
+| 9 | Online softmax entropy and prefix matrix products with backpropagation | OpenAI |
+| 10 | Data-parallel and fully sharded matrix multiplication over a simulated device communicator | xAI |
+| 11 | Speculative edits: use the original file as the draft when a model rewrites code | xAI |
 
 ---
 

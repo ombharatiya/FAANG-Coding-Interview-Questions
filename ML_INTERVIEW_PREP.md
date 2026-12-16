@@ -268,7 +268,7 @@ The ML interview process at top tech companies typically spans 1.5-2.5 months an
    - ML Fundamentals round (theory, algorithms, statistics)
    - Applied ML & Product Sense round (applying ML to Meta products)
    - ML System Design round (end-to-end system)
-   - Coding round (data structures & algorithms). Since October 2025 Meta has been swapping one coding round for a 60-minute AI-enabled CoderPad round on E5 to E7 SWE and M2 loops: a multi-file codebase with failing tests, an embedded model you pick (GPT-5, Claude, Gemini or Llama), scored on problem solving, code quality, verification and communication
+   - Coding round (data structures & algorithms). Since October 2025 Meta has been replacing a coding round with a 60-minute AI-native CoderPad round in SWE and EM loops: a multi-file codebase with failing tests, a built-in model you pick (Claude, ChatGPT, Gemini or Meta's own), scored on problem solving, code quality, verification and communication. Check the name with your recruiter: some ML candidates had an "AI coding" round that was ordinary algorithms with no assistant
    - Behavioral round (using Meta's core values framework)
 
 **Key Focus Areas:**
@@ -310,7 +310,7 @@ The ML interview process at top tech companies typically spans 1.5-2.5 months an
 - Technical depth in ML algorithms
 - Coding skills and problem-solving approach
 - System design capabilities
-- Leadership principles, 16 in total (Customer Obsession, Ownership, Invent and Simplify, Dive Deep, Have Backbone; Disagree and Commit, etc.). GenAI tools are banned during Amazon interviews unless explicitly permitted, and detected use is disqualifying
+- Leadership principles, 16 in total (Customer Obsession, Ownership, Invent and Simplify, Dive Deep, Have Backbone; Disagree and Commit, etc.). GenAI tools are banned during live Amazon interviews unless explicitly permitted, and detected use is disqualifying
 - Communication and stakeholder management
 
 ### Microsoft ML Interview Process
@@ -450,6 +450,11 @@ Below are actual ML interview questions recently asked at top tech companies, or
 13. **Design a system for automated code review and optimization using LLMs.** (GitHub/Microsoft, 2025)
 14. **Design an AI assistant that can help debug software issues by analyzing logs and code.** (Google, 2025)
 15. **Design a system to identify potentially harmful content in generative AI outputs.** (OpenAI, 2025)
+16. **Detect weapon sales in ads or marketplace posts. Define the policy target before the model.** (Meta, November 2026)
+17. **Detect copyright infringement in uploaded images or video.** (Meta, November 2026)
+18. **Predict trip duration for ride-hailing from a start and an end point.** (Uber, December 2026)
+19. **Design an ads ranking system and defend every block of it.** (Snap, November 2026)
+20. **Build a conversational assistant on top of an existing recommendation system.** (Netflix, October 2026)
 
 <a name="ml-coding-questions-2025-updates"></a>
 
@@ -470,6 +475,14 @@ Below are actual ML interview questions recently asked at top tech companies, or
 13. **Create an implementation of online learning for a logistic regression model.** (Google, 2025)
 14. **Implement a custom attention mechanism for a specific NLP task.** (Microsoft, 2025)
 15. **Build a simple but efficient pipeline for handling time series forecasting with missing values.** (Amazon, 2025)
+16. **Train a classifier when the labels come from unreliable annotators: estimate each annotator's quality, then use it.** (OpenAI, 60-minute notebook round, November 2026)
+17. **Compute softmax entropy from raw logits in a numerically stable way, then update it online as logits stream in.** (OpenAI, November 2026)
+18. **Prefix products of a list of matrices and their backward pass.** (OpenAI, 75-minute research round, November 2026)
+19. **Simulate a point light source hitting a wall and explain why the hit positions follow a Cauchy distribution.** (OpenAI, November 2026)
+20. **Bound the cross-entropy loss on MNIST for a correct and an incorrect prediction, then implement a calibration metric.** (OpenAI, phone screen, November 2026)
+21. **Implement data-parallel and fully sharded matrix multiplication over a simulated device communicator.** (xAI, phone screen, October 2026)
+22. **Scaled dot-product attention, then the forward pass of a multi-head layer.** (Meta, November 2026)
+23. **Predict which posts get clicked from impression data: features, model, evaluation, in one notebook.** (Reddit, October 2026)
 
 <a name="llm-specific-interview-questions-2025-updates"></a>
 
@@ -510,6 +523,9 @@ Below are actual ML interview questions recently asked at top tech companies, or
 15. **Implement beam search, top-k, and top-p decoding algorithms.** (OpenAI, NVIDIA, 2026)
 16. **Explain GRPO and RL with verifiable rewards. Why did reasoning-model training move from learned reward models to rule-based verifiers for math and code, and where does that stop working?** (AI labs, 2026)
 17. **Walk through the RLHF pipeline and name where it usually fails: preference data quality, reward hacking, KL drift, over-refusal after safety training.** (AI labs, 2026)
+18. **Classifier logits differ by a tiny amount between batched and one-at-a-time inputs. Why, and what would you do about it?** (Meta, ML onsite, October 2026)
+19. **Design an agent memory system. What is stored, when is it recalled, and how is it corrected or deleted?** (Perplexity, November 2026)
+20. **A coding agent rewrites a whole file to change one variable name. Speed it up by using the original file as the draft for speculative decoding.** (xAI, phone screen, October 2026)
 
 <a name="mlops-questions-2025-updates"></a>
 
@@ -539,17 +555,21 @@ Major companies are transforming their ML interview process in 2026:
 
 | Company | AI in coding rounds |
 |---------|---------------------|
-| Meta | One 60-min CoderPad round with models embedded, now reaching SWE and EM roles up through E7/M2 |
-| Google | Pilot. Gemini supplied in-round on selected teams, and AI fluency is scored |
+| Meta | A 60-min CoderPad round with a built-in assistant you are expected to use, in SWE and EM loops; some loops have two |
+| Google | Code comprehension round with Gemini, rolled out more broadly since October 2026 though still called a pilot; AI fluency is scored |
 | LinkedIn | One coding round replaced by an AI-enabled round, scored 1-4 where 3 passes |
-| DoorDash | A 60-min AI-assisted working session in your own IDE |
-| Amazon | Prohibited. Detected use of unauthorised GenAI is disqualifying |
-| Google DeepMind, ByteDance, Palantir | Prohibited in technical rounds |
+| DoorDash | A 60-min working session in your own IDE with a real coding agent |
+| Stripe, Atlassian, Bloomberg, Datadog | One or more rounds with an assistant, announced in advance |
+| Amazon | Prohibited in live rounds, and detected use is disqualifying. Some SDE online assessments include a task with a built-in assistant |
+| Google DeepMind, ByteDance, Palantir, NVIDIA, Snowflake | Prohibited in technical rounds |
 | AI-native startups such as Cursor and Sierra | Allowed and expected |
+
+   The [AI-round preparation guide](./FAANG-Recent-Questions.md#how-to-prepare-for-ai-assisted-interview-rounds-2026-guide) covers how each format is graded and how to practice.
+
 2. **Reasoning Labs**: Ambiguous ML challenges with no single correct answer. Evaluates thinking clarity, uncertainty handling, and ethical awareness.
 3. **AI Reasoning Challenge**: Candidates analyze AI-generated outputs (explanations, logs, summaries) and identify flaws, suggest improvements, and design verification experiments.
-4. **Ethics and Safety Rounds**: Now standalone at many companies. Sample: "detecting gender bias in LLMs" or "balancing accuracy with safety in dialogue models."
-5. **Dedicated MLOps Block**: A 45-minute MLOps interview testing data drift monitoring, pipeline debugging, and production reliability is now standard.
+4. **Ethics and Safety Questions**: Usually folded into the behavioral or values round rather than run as a separate interview. Sample: "detecting gender bias in LLMs" or "balancing accuracy with safety in dialogue models."
+5. **MLOps Questions**: Data drift monitoring, pipeline debugging and production reliability, either as their own round or inside ML system design, depending on the team.
 
 <a name="advanced-ml--ai-topics-2025-updates"></a>
 
